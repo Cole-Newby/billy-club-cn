@@ -16,8 +16,9 @@ si.com
 sports.yahoo.com
 nytimes.com
 theathletic.com
-apnews.com
 reuters.com
+# apnews.com is left out: it blocks Claude's web tools, so its pages can't be read or cited.
+# AP stories republished on the sites above are fine.
 
 # Buffalo coverage
 buffalonews.com
