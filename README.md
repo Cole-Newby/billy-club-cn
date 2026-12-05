@@ -71,6 +71,21 @@ GitHub Actions: deploy.yml → GitHub Pages (validates again, then publishes)
 - **Token use.** Scripts do the bulk work, the agent researches odds only once a day (unless a game
   was just played), and it has a budget of about 8 searches and 10 page reads per run.
 
+## One-time setup (already done)
+
+- **GitHub Pages:** Settings → Pages → Source: GitHub Actions. The site is
+  https://cole-newby.github.io/billy-club-cn/ and only `main` may deploy to it.
+- **Cloud scheduled task:** "Billy Club CN: data refresh" at
+  https://claude.ai/code/routines/trig_01HemBHTSVzb81RcNm6phqHS. It runs on schedule
+  `CRON_TZ=America/Chicago 5 8,20 * * *` (8:05 AM and 8:05 PM Central, through daylight saving
+  changes) with model Sonnet 5.5, no connectors, and this repository on the Default cloud
+  environment. Its prompt says to follow `agent/ROUTINE.md`.
+- **Claude's GitHub access:** GitHub is connected to Claude, limited to this repository.
+- **Cloud environment network:** Limited, with "Allow package managers" on and every site in
+  `agent/allowed-domains.txt` listed in "Allowed domains" (as `site.com` and `*.site.com`). If you
+  add a site to `allowed-domains.txt`, add it there too: edit the scheduled task → Cloud
+  environment → hover over Default → settings icon.
+
 ## Day-to-day operations
 
 - **Change what the agent focuses on:** edit `agent/brief.md` (and `agent/ROUTINE.md` for process

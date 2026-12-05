@@ -50,7 +50,11 @@ it keeps the old file and says why. **Never edit these three files by hand.**
 - **Injury notes** (`data/roster-notes.json`): update during game weeks when the official injury
   report or game status has changed (practice reports Wednesday to Saturday, inactives on game
   day). Otherwise leave it alone.
-- **News** (`data/news.json`): every run, look for Bills news from roughly the last 36 hours.
+- **News** (`data/news.json`): look for Bills news from roughly the last 36 hours whenever
+  `news.updatedAt` is more than 6 hours old, which is normally every run.
+
+Whatever you decide here, **every run still ends with steps 5–7** (finalize, validate, push), even
+if only the ESPN timestamps changed. That's how the site records the refresh.
 
 ### 3. Research
 
