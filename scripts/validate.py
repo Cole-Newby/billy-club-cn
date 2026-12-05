@@ -268,34 +268,38 @@ def load_all(read):
 
 
 def check_all(docs):
-    errs, warns = [], []
+    errs, warns, ok = [], [], set()
     for name in common.DATA_FILES:
         if docs.get(name) is not None:
-            errs += check_file(name, docs[name])
-    if errs:
-        return errs, warns
+            file_errs = check_file(name, docs[name])
+            errs += file_errs
+            if not file_errs:
+                ok.add(name)
 
-    roster = {p["name"].lower(): p for p in docs["roster"]["players"]}
-    notes = {n["name"].lower(): n for n in docs["roster-notes"]["notes"]}
-    for n in docs["roster-notes"]["notes"]:
-        if n["name"].lower() not in roster:
-            errs.append(f"roster-notes: {n['name']} isn't on the roster (copy names exactly from data/roster.json)")
-    for t in docs["news"]["threads"]:
-        p = roster.get(t["player"].lower())
-        if not p:
-            errs.append(f"news: {t['player']} isn't on the roster (copy names exactly from data/roster.json)")
-            continue
-        status = (notes.get(t["player"].lower()) or {}).get("status") or p["status"]
-        if t["status"] != status:
-            warns.append(f"news: {t['player']} is '{t['status']}' in the thread but '{status}' on the roster")
-
-    us = next((r for r in docs["standings"]["afc"] if r["us"]), None)
-    if us and us["record"] != docs["team"]["team"]["record"]:
-        warns.append(f"standings shows the Bills at {us['record']} but team.json says {docs['team']['team']['record']}")
-    known = {r["abbr"] for r in docs["standings"]["afc"]}
-    for a in docs["odds"]["afc"]:
-        if a["abbr"] not in known:
-            warns.append(f"odds.afc: {a['abbr']} isn't in the AFC standings table, so its odds won't show")
+    # Cross-file checks run for every pair of files that passed on their own.
+    if "roster" in ok:
+        roster = {p["name"].lower(): p for p in docs["roster"]["players"]}
+        notes = {n["name"].lower(): n for n in docs["roster-notes"]["notes"]} if "roster-notes" in ok else {}
+        for key in notes:
+            if key not in roster:
+                errs.append(f"roster-notes: {notes[key]['name']} isn't on the roster (copy names exactly from data/roster.json)")
+        for t in (docs["news"]["threads"] if "news" in ok else []):
+            p = roster.get(t["player"].lower())
+            if not p:
+                errs.append(f"news: {t['player']} isn't on the roster (copy names exactly from data/roster.json)")
+                continue
+            status = (notes.get(t["player"].lower()) or {}).get("status") or p["status"]
+            if t["status"] != status:
+                warns.append(f"news: {t['player']} is '{t['status']}' in the thread but '{status}' on the roster")
+    if {"standings", "team"} <= ok:
+        us = next((r for r in docs["standings"]["afc"] if r["us"]), None)
+        if us and us["record"] != docs["team"]["team"]["record"]:
+            warns.append(f"standings shows the Bills at {us['record']} but team.json says {docs['team']['team']['record']}")
+    if {"standings", "odds"} <= ok:
+        known = {r["abbr"] for r in docs["standings"]["afc"]}
+        for a in docs["odds"]["afc"]:
+            if a["abbr"] not in known:
+                warns.append(f"odds.afc: {a['abbr']} isn't in the AFC standings table, so its odds won't show")
     return errs, warns
 
 
@@ -375,11 +379,14 @@ def main():
         e, w = check_all(docs)
         errs += e
         warns += w
-    if not errs and a.against:
-        prev, _ = load_all(git_reader(a.against))
-        e, w = compare(docs, prev)
-        errs += e
-        warns += w
+        if a.against:
+            prev, _ = load_all(git_reader(a.against))
+            try:
+                e, w = compare(docs, prev)
+            except (KeyError, TypeError, ValueError) as ex:  # a malformed file was already reported above
+                e, w = [f"couldn't compare with {a.against}: {ex!r}"], []
+            errs += e
+            warns += w
     if not errs and a.check_links:
         e, w = check_links(docs)
         errs += e
