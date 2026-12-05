@@ -1,0 +1,44 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "data/meta.json: refresh log and per-section freshness. Maintained by scripts/finalize.py; the site shows lastSuccess as the last refresh time.",
+ "type": "object",
+ "required": ["schedule", "lastAttempt", "lastSuccess", "lastResult", "lastMessage", "date", "staleAfterHours", "sections"],
+ "additionalProperties": false,
+ "properties": {
+  "schedule": {"type": "string", "maxLength": 80},
+  "lastAttempt": {"$ref": "common.schema.json#/$defs/timestamp"},
+  "lastSuccess": {"$ref": "common.schema.json#/$defs/timestamp"},
+  "lastResult": {"type": "string", "enum": ["ok", "partial", "failed"]},
+  "lastMessage": {"type": "string", "maxLength": 300},
+  "date": {"$ref": "common.schema.json#/$defs/date"},
+  "staleAfterHours": {
+   "type": "object",
+   "additionalProperties": {"type": "number", "minimum": 1, "maximum": 400}
+  },
+  "sections": {
+   "type": "object",
+   "required": ["team", "roster", "standings", "odds", "news", "roster-notes"],
+   "additionalProperties": false,
+   "properties": {
+    "team": {"$ref": "#/$defs/section"},
+    "roster": {"$ref": "#/$defs/section"},
+    "standings": {"$ref": "#/$defs/section"},
+    "odds": {"$ref": "#/$defs/section"},
+    "news": {"$ref": "#/$defs/section"},
+    "roster-notes": {"$ref": "#/$defs/section"}
+   }
+  }
+ },
+ "$defs": {
+  "section": {
+   "type": "object",
+   "required": ["updatedAt", "status"],
+   "additionalProperties": false,
+   "properties": {
+    "updatedAt": {"type": ["string", "null"], "format": "date-time"},
+    "status": {"type": "string", "enum": ["fresh", "stale"]},
+    "note": {"type": ["string", "null"], "maxLength": 300}
+   }
+  }
+ }
+}

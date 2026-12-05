@@ -1,0 +1,56 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "data/odds.json: playoff odds blended by the agent from published models. Percentages are 0-100. Offseason: odds fields null and 'take' explains why.",
+ "type": "object",
+ "required": ["updatedAt", "playoffs", "division", "firstSeed", "expectedSeed", "seedDist", "swing", "take", "method", "afc", "afcNote", "sources"],
+ "additionalProperties": false,
+ "properties": {
+  "updatedAt": {"$ref": "common.schema.json#/$defs/timestamp"},
+  "playoffs": {"$ref": "common.schema.json#/$defs/pct"},
+  "division": {"$ref": "common.schema.json#/$defs/pct"},
+  "firstSeed": {"$ref": "common.schema.json#/$defs/pct"},
+  "expectedSeed": {"type": ["number", "null"], "minimum": 1, "maximum": 7},
+  "seedDist": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "object",
+    "required": ["seed", "pct"],
+    "additionalProperties": false,
+    "properties": {
+     "seed": {"type": "string", "enum": ["1", "2", "3", "4", "5", "6", "7", "Out"]},
+     "pct": {"type": "number", "minimum": 0, "maximum": 100}
+    }
+   }
+  },
+  "swing": {
+   "type": ["object", "null"],
+   "required": ["game", "metric", "ifWin", "ifLose"],
+   "additionalProperties": false,
+   "properties": {
+    "game": {"type": "string", "maxLength": 60},
+    "metric": {"type": "string", "maxLength": 40},
+    "ifWin": {"$ref": "common.schema.json#/$defs/pct"},
+    "ifLose": {"$ref": "common.schema.json#/$defs/pct"}
+   }
+  },
+  "take": {"type": "string", "minLength": 20, "maxLength": 700},
+  "method": {"type": "string", "maxLength": 400},
+  "afc": {
+   "type": "array",
+   "maxItems": 16,
+   "items": {
+    "type": "object",
+    "required": ["abbr"],
+    "additionalProperties": false,
+    "properties": {
+     "abbr": {"type": "string", "pattern": "^[A-Z]{2,4}$"},
+     "playoffPct": {"$ref": "common.schema.json#/$defs/pct"},
+     "firstSeedPct": {"$ref": "common.schema.json#/$defs/pct"}
+    }
+   }
+  },
+  "afcNote": {"type": ["string", "null"], "maxLength": 160},
+  "sources": {"$ref": "common.schema.json#/$defs/sources"}
+ }
+}

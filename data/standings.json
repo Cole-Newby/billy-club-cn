@@ -1,0 +1,82 @@
+{
+ "updatedAt": "2026-12-05T04:19:19Z",
+ "note": "Seeds and records: ESPN standings, Dec 4",
+ "afc": [
+  {
+   "seed": 1,
+   "abbr": "BUF",
+   "team": "Buffalo Bills",
+   "record": "10-1",
+   "us": true
+  },
+  {
+   "seed": 2,
+   "abbr": "KC",
+   "team": "Kansas City Chiefs",
+   "record": "9-3",
+   "us": false
+  },
+  {
+   "seed": 3,
+   "abbr": "JAX",
+   "team": "Jacksonville Jaguars",
+   "record": "8-3",
+   "us": false
+  },
+  {
+   "seed": 4,
+   "abbr": "CIN",
+   "team": "Cincinnati Bengals",
+   "record": "8-3",
+   "us": false
+  },
+  {
+   "seed": 5,
+   "abbr": "DEN",
+   "team": "Denver Broncos",
+   "record": "8-3",
+   "us": false
+  },
+  {
+   "seed": 6,
+   "abbr": "PIT",
+   "team": "Pittsburgh Steelers",
+   "record": "7-4",
+   "us": false
+  },
+  {
+   "seed": 7,
+   "abbr": "NE",
+   "team": "New England Patriots",
+   "record": "6-5",
+   "us": false
+  },
+  {
+   "seed": 8,
+   "abbr": "CLE",
+   "team": "Cleveland Browns",
+   "record": "6-5",
+   "us": false
+  },
+  {
+   "seed": 9,
+   "abbr": "HOU",
+   "team": "Houston Texans",
+   "record": "5-6",
+   "us": false
+  },
+  {
+   "seed": 10,
+   "abbr": "LV",
+   "team": "Las Vegas Raiders",
+   "record": "5-7",
+   "us": false
+  }
+ ],
+ "sources": [
+  {
+   "label": "ESPN: NFL standings",
+   "url": "https://www.espn.com/nfl/standings"
+  }
+ ]
+}

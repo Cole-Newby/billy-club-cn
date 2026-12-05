@@ -1,0 +1,7 @@
+# Per-run scratch output from the data scripts
+.run/
+__pycache__/
+*.tmp
+
+# Local editor/preview settings
+.claude/

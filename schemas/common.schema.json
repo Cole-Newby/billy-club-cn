@@ -1,0 +1,22 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Shared definitions referenced by the other schemas",
+ "$defs": {
+  "timestamp": {"type": "string", "format": "date-time"},
+  "date": {"type": "string", "format": "date"},
+  "pct": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+  "status": {"type": "string", "enum": ["active", "questionable", "out"]},
+  "link": {"type": "string", "format": "https-url", "maxLength": 500},
+  "source": {
+   "type": "object",
+   "required": ["label", "url"],
+   "additionalProperties": false,
+   "properties": {
+    "label": {"type": "string", "minLength": 2, "maxLength": 120},
+    "url": {"$ref": "#/$defs/link"},
+    "note": {"type": ["string", "null"], "maxLength": 200}
+   }
+  },
+  "sources": {"type": "array", "maxItems": 30, "items": {"$ref": "#/$defs/source"}}
+ }
+}

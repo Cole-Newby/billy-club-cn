@@ -1,0 +1,36 @@
+# Sites the update agent may cite (subdomains included).
+# scripts/validate.py rejects any odds, news or roster-note link to a site not on this list,
+# and the cloud environment's network allowlist should contain the same sites (see README).
+# Only the site owner edits this file; the scheduled agent never does.
+
+# Team and league
+buffalobills.com
+nfl.com
+
+# National sports media and wire services
+espn.com
+cbssports.com
+foxsports.com
+nbcsports.com
+si.com
+sports.yahoo.com
+nytimes.com
+theathletic.com
+apnews.com
+reuters.com
+
+# Buffalo coverage
+buffalonews.com
+buffalorumblings.com
+wgrz.com
+wkbw.com
+wivb.com
+
+# Playoff models and stats
+lindysfive.com
+pro-football-reference.com
+sumersports.com
+
+# Betting markets (used only as one input to the odds, never as advice)
+vegasinsider.com
+actionnetwork.com

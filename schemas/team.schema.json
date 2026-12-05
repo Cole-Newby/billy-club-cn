@@ -1,0 +1,67 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "data/team.json: record, next game and schedule. Written by scripts/fetch_espn.py from ESPN's feeds.",
+ "type": "object",
+ "required": ["updatedAt", "season", "week", "team", "nextGame", "schedule", "sources"],
+ "additionalProperties": false,
+ "properties": {
+  "updatedAt": {"$ref": "common.schema.json#/$defs/timestamp"},
+  "season": {"type": "integer", "minimum": 2020, "maximum": 2100},
+  "week": {"type": ["integer", "null"], "minimum": 1, "maximum": 23},
+  "team": {
+   "type": "object",
+   "required": ["record"],
+   "additionalProperties": false,
+   "properties": {
+    "record": {"type": "string", "pattern": "^\\d{1,2}-\\d{1,2}(-\\d{1,2})?$"},
+    "division": {"type": ["string", "null"], "maxLength": 40},
+    "divRecord": {"type": ["string", "null"], "pattern": "^\\d{1,2}-\\d{1,2}(-\\d{1,2})?$"},
+    "confRecord": {"type": ["string", "null"], "pattern": "^\\d{1,2}-\\d{1,2}(-\\d{1,2})?$"},
+    "pf": {"type": ["integer", "null"], "minimum": 0},
+    "pa": {"type": ["integer", "null"], "minimum": 0},
+    "streak": {"type": ["string", "null"], "maxLength": 8},
+    "coach": {"type": ["string", "null"], "maxLength": 60},
+    "currentSeed": {"type": ["integer", "null"], "minimum": 1, "maximum": 16}
+   }
+  },
+  "nextGame": {
+   "type": ["object", "null"],
+   "required": ["opponent", "opp", "home"],
+   "additionalProperties": false,
+   "properties": {
+    "label": {"type": ["string", "null"], "maxLength": 40},
+    "opponent": {"type": "string", "maxLength": 60},
+    "opp": {"type": "string", "pattern": "^[A-Z]{2,4}$"},
+    "oppRecord": {"type": ["string", "null"], "maxLength": 10},
+    "home": {"type": "boolean"},
+    "kickoff": {"type": ["string", "null"], "format": "date-time"},
+    "tv": {"type": ["string", "null"], "maxLength": 30},
+    "venue": {"type": ["string", "null"], "maxLength": 80}
+   }
+  },
+  "schedule": {
+   "type": "array",
+   "minItems": 17,
+   "maxItems": 23,
+   "items": {
+    "type": "object",
+    "required": ["wk"],
+    "additionalProperties": false,
+    "properties": {
+     "wk": {"type": "integer", "minimum": 1, "maximum": 23},
+     "bye": {"type": "boolean"},
+     "date": {"type": ["string", "null"], "maxLength": 20},
+     "kickoff": {"type": ["string", "null"], "format": "date-time"},
+     "home": {"type": "boolean"},
+     "opp": {"type": "string", "pattern": "^[A-Z]{2,4}$"},
+     "oppName": {"type": ["string", "null"], "maxLength": 60},
+     "oppRecord": {"type": ["string", "null"], "maxLength": 10},
+     "tv": {"type": ["string", "null"], "maxLength": 30},
+     "venue": {"type": ["string", "null"], "maxLength": 80},
+     "result": {"type": ["string", "null"], "pattern": "^[WLT] \\d{1,3}-\\d{1,3}$"}
+    }
+   }
+  },
+  "sources": {"$ref": "common.schema.json#/$defs/sources"}
+ }
+}

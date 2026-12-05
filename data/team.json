@@ -1,0 +1,246 @@
+{
+ "updatedAt": "2026-12-05T04:19:19Z",
+ "season": 2026,
+ "week": 13,
+ "team": {
+  "record": "10-1",
+  "division": "1st in AFC East",
+  "divRecord": "2-1",
+  "confRecord": "7-1",
+  "pf": 326,
+  "pa": 218,
+  "streak": "W7",
+  "currentSeed": 1,
+  "coach": "Joe Brady"
+ },
+ "nextGame": {
+  "label": "Week 13",
+  "opponent": "New England Patriots",
+  "opp": "NE",
+  "oppRecord": "6-5",
+  "home": false,
+  "kickoff": "2026-12-06T21:25:00Z",
+  "tv": "CBS",
+  "venue": "Gillette Stadium"
+ },
+ "schedule": [
+  {
+   "wk": 1,
+   "date": "Sun, Sep 13",
+   "kickoff": "2026-09-13T17:00:00Z",
+   "home": false,
+   "opp": "HOU",
+   "oppName": "Houston Texans",
+   "oppRecord": null,
+   "tv": "CBS",
+   "venue": "Reliant Stadium",
+   "result": "W 36-31"
+  },
+  {
+   "wk": 2,
+   "date": "Thu, Sep 17",
+   "kickoff": "2026-09-18T00:15:00Z",
+   "home": true,
+   "opp": "DET",
+   "oppName": "Detroit Lions",
+   "oppRecord": null,
+   "tv": "Prime Video",
+   "venue": "Highmark Stadium",
+   "result": "W 41-31"
+  },
+  {
+   "wk": 3,
+   "date": "Sun, Sep 27",
+   "kickoff": "2026-09-27T17:00:00Z",
+   "home": true,
+   "opp": "LAC",
+   "oppName": "Los Angeles Chargers",
+   "oppRecord": null,
+   "tv": "Fox",
+   "venue": "Highmark Stadium",
+   "result": "W 24-16"
+  },
+  {
+   "wk": 4,
+   "date": "Sun, Oct 4",
+   "kickoff": "2026-10-04T17:00:00Z",
+   "home": true,
+   "opp": "NE",
+   "oppName": "New England Patriots",
+   "oppRecord": null,
+   "tv": "CBS",
+   "venue": "Highmark Stadium",
+   "result": "L 26-29"
+  },
+  {
+   "wk": 5,
+   "date": "Mon, Oct 12",
+   "kickoff": "2026-10-13T00:15:00Z",
+   "home": false,
+   "opp": "LAR",
+   "oppName": "Los Angeles Rams",
+   "oppRecord": null,
+   "tv": "ESPN",
+   "venue": "SoFi Stadium",
+   "result": "W 37-34"
+  },
+  {
+   "wk": 6,
+   "date": "Sun, Oct 18",
+   "kickoff": "2026-10-18T20:25:00Z",
+   "home": false,
+   "opp": "LV",
+   "oppName": "Las Vegas Raiders",
+   "oppRecord": null,
+   "tv": "CBS",
+   "venue": "Allegiant Stadium",
+   "result": "W 33-30"
+  },
+  {
+   "wk": 7,
+   "bye": true
+  },
+  {
+   "wk": 8,
+   "date": "Sun, Nov 1",
+   "kickoff": "2026-11-01T18:00:00Z",
+   "home": true,
+   "opp": "BAL",
+   "oppName": "Baltimore Ravens",
+   "oppRecord": null,
+   "tv": "CBS",
+   "venue": "Highmark Stadium",
+   "result": "W 36-10"
+  },
+  {
+   "wk": 9,
+   "date": "Mon, Nov 9",
+   "kickoff": "2026-11-10T01:15:00Z",
+   "home": false,
+   "opp": "MIN",
+   "oppName": "Minnesota Vikings",
+   "oppRecord": null,
+   "tv": "ESPN",
+   "venue": "U.S. Bank Stadium",
+   "result": "W 23-6"
+  },
+  {
+   "wk": 10,
+   "date": "Sun, Nov 15",
+   "kickoff": "2026-11-15T18:00:00Z",
+   "home": false,
+   "opp": "NYJ",
+   "oppName": "New York Jets",
+   "oppRecord": null,
+   "tv": "CBS",
+   "venue": "MetLife Stadium",
+   "result": "W 31-12"
+  },
+  {
+   "wk": 11,
+   "date": "Sun, Nov 22",
+   "kickoff": "2026-11-22T18:00:00Z",
+   "home": true,
+   "opp": "MIA",
+   "oppName": "Miami Dolphins",
+   "oppRecord": null,
+   "tv": "CBS",
+   "venue": "Highmark Stadium",
+   "result": "W 26-9"
+  },
+  {
+   "wk": 12,
+   "date": "Thu, Nov 26",
+   "kickoff": "2026-11-27T01:20:00Z",
+   "home": true,
+   "opp": "KC",
+   "oppName": "Kansas City Chiefs",
+   "oppRecord": null,
+   "tv": "NBC",
+   "venue": "Highmark Stadium",
+   "result": "W 13-10"
+  },
+  {
+   "wk": 13,
+   "date": "Sun, Dec 6",
+   "kickoff": "2026-12-06T21:25:00Z",
+   "home": false,
+   "opp": "NE",
+   "oppName": "New England Patriots",
+   "oppRecord": "6-5",
+   "tv": "CBS",
+   "venue": "Gillette Stadium",
+   "result": null
+  },
+  {
+   "wk": 14,
+   "date": "Sun, Dec 13",
+   "kickoff": "2026-12-14T01:20:00Z",
+   "home": false,
+   "opp": "GB",
+   "oppName": "Green Bay Packers",
+   "oppRecord": "6-5",
+   "tv": "NBC",
+   "venue": "Lambeau Field",
+   "result": null
+  },
+  {
+   "wk": 15,
+   "date": "Sat, Dec 19",
+   "kickoff": "2026-12-20T01:20:00Z",
+   "home": true,
+   "opp": "CHI",
+   "oppName": "Chicago Bears",
+   "oppRecord": "9-2",
+   "tv": "CBS",
+   "venue": "Highmark Stadium",
+   "result": null
+  },
+  {
+   "wk": 16,
+   "date": "Fri, Dec 25",
+   "kickoff": "2026-12-25T21:30:00Z",
+   "home": false,
+   "opp": "DEN",
+   "oppName": "Denver Broncos",
+   "oppRecord": "8-3",
+   "tv": "Netflix",
+   "venue": "Empower Field at Mile High",
+   "result": null
+  },
+  {
+   "wk": 17,
+   "date": "Sun, Jan 3",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "home": false,
+   "opp": "MIA",
+   "oppName": "Miami Dolphins",
+   "oppRecord": "1-10",
+   "tv": "CBS",
+   "venue": "Hard Rock Stadium",
+   "result": null
+  },
+  {
+   "wk": 18,
+   "date": "Sun, Jan 10",
+   "kickoff": null,
+   "home": true,
+   "opp": "NYJ",
+   "oppName": "New York Jets",
+   "oppRecord": "4-8",
+   "tv": null,
+   "venue": "Highmark Stadium",
+   "result": null
+  }
+ ],
+ "sources": [
+  {
+   "label": "ESPN: Bills schedule and results",
+   "url": "https://www.espn.com/nfl/team/schedule/_/name/buf/buffalo-bills"
+  },
+  {
+   "label": "ESPN: NFL standings",
+   "url": "https://www.espn.com/nfl/standings"
+  }
+ ]
+}

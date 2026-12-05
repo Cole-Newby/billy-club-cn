@@ -1,0 +1,19 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "data/history.json: one row per day (US Central date) for the odds trend chart. Maintained by scripts/finalize.py.",
+ "type": "array",
+ "maxItems": 400,
+ "items": {
+  "type": "object",
+  "required": ["date"],
+  "additionalProperties": false,
+  "properties": {
+   "date": {"$ref": "common.schema.json#/$defs/date"},
+   "record": {"type": ["string", "null"], "maxLength": 10},
+   "playoffs": {"$ref": "common.schema.json#/$defs/pct"},
+   "division": {"$ref": "common.schema.json#/$defs/pct"},
+   "firstSeed": {"$ref": "common.schema.json#/$defs/pct"},
+   "expectedSeed": {"type": ["number", "null"], "minimum": 1, "maximum": 7}
+  }
+ }
+}

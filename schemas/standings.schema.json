@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "data/standings.json: the AFC playoff picture (seeds 1-10). Written by scripts/fetch_espn.py.",
+ "type": "object",
+ "required": ["updatedAt", "afc", "sources"],
+ "additionalProperties": false,
+ "properties": {
+  "updatedAt": {"$ref": "common.schema.json#/$defs/timestamp"},
+  "note": {"type": ["string", "null"], "maxLength": 160},
+  "afc": {
+   "type": "array",
+   "minItems": 7,
+   "maxItems": 16,
+   "items": {
+    "type": "object",
+    "required": ["seed", "abbr", "team", "record", "us"],
+    "additionalProperties": false,
+    "properties": {
+     "seed": {"type": "integer", "minimum": 1, "maximum": 16},
+     "abbr": {"type": "string", "pattern": "^[A-Z]{2,4}$"},
+     "team": {"type": "string", "maxLength": 60},
+     "record": {"type": "string", "pattern": "^\\d{1,2}-\\d{1,2}(-\\d{1,2})?$"},
+     "us": {"type": "boolean"}
+    }
+   }
+  },
+  "sources": {"$ref": "common.schema.json#/$defs/sources"}
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "data/roster-notes.json: injury details and practice notes the agent adds on top of the ESPN roster. A note may correct a player's status only with a source.",
+ "type": "object",
+ "required": ["updatedAt", "notes"],
+ "additionalProperties": false,
+ "properties": {
+  "updatedAt": {"$ref": "common.schema.json#/$defs/timestamp"},
+  "notes": {
+   "type": "array",
+   "maxItems": 40,
+   "items": {
+    "type": "object",
+    "required": ["name", "note", "source", "url", "asOf"],
+    "additionalProperties": false,
+    "properties": {
+     "name": {"type": "string", "minLength": 3, "maxLength": 60},
+     "note": {"type": "string", "minLength": 3, "maxLength": 160},
+     "injury": {"type": "string", "maxLength": 40},
+     "status": {"$ref": "common.schema.json#/$defs/status"},
+     "designation": {"type": "string", "maxLength": 30},
+     "source": {"type": "string", "minLength": 2, "maxLength": 80},
+     "url": {"$ref": "common.schema.json#/$defs/link"},
+     "asOf": {"$ref": "common.schema.json#/$defs/date"}
+    }
+   }
+  }
+ }
+}

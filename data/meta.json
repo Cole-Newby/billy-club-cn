@@ -1,0 +1,48 @@
+{
+ "schedule": "Twice daily, about 8 AM and 8 PM Central",
+ "staleAfterHours": {
+  "team": 18,
+  "roster": 18,
+  "standings": 18,
+  "odds": 36,
+  "news": 36,
+  "roster-notes": 120
+ },
+ "lastAttempt": "2026-12-05T04:19:20Z",
+ "sections": {
+  "team": {
+   "updatedAt": "2026-12-05T04:19:19Z",
+   "status": "fresh",
+   "note": null
+  },
+  "roster": {
+   "updatedAt": "2026-12-05T04:19:19Z",
+   "status": "fresh",
+   "note": null
+  },
+  "standings": {
+   "updatedAt": "2026-12-05T04:19:19Z",
+   "status": "fresh",
+   "note": null
+  },
+  "odds": {
+   "updatedAt": "2026-12-05T04:02:07Z",
+   "status": "fresh",
+   "note": null
+  },
+  "news": {
+   "updatedAt": "2026-12-05T04:02:07Z",
+   "status": "fresh",
+   "note": null
+  },
+  "roster-notes": {
+   "updatedAt": "2026-12-05T04:02:07Z",
+   "status": "fresh",
+   "note": null
+  }
+ },
+ "lastSuccess": "2026-12-05T04:19:20Z",
+ "lastResult": "ok",
+ "lastMessage": "Moved to GitHub Pages. Roster, schedule and standings refreshed from ESPN; odds and news carried over from the Dec. 4 update.",
+ "date": "2026-12-04"
+}

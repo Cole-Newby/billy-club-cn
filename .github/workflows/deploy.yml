@@ -1,0 +1,65 @@
+name: Deploy site
+
+# Publishes the site (index.html, data/ and agent/brief.md) to GitHub Pages.
+# Runs on every push to main and when promote-data.yml starts it after a data refresh.
+# If validation fails, nothing is deployed and the live site keeps its last good version.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # The agent publishes through promote-data.yml, never straight to main. If an agent
+      # commit lands on main anyway and touches anything outside data/, refuse to deploy.
+      - name: Refuse agent commits outside data/
+        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        run: |
+          bad=""
+          for c in $(git rev-list "${{ github.event.before }}..${{ github.sha }}"); do
+            if [ "$(git show -s --format=%ae "$c")" = "agent@billyclubcn.invalid" ]; then
+              outside=$(git diff-tree --no-commit-id --name-only -r "$c" | grep -v '^data/' || true)
+              [ -n "$outside" ] && bad="$bad $c:$outside"
+            fi
+          done
+          if [ -n "$bad" ]; then
+            echo "::error::An agent commit changed files outside data/:$bad"
+            exit 1
+          fi
+
+      - name: Validate data
+        run: python3 scripts/validate.py
+
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/agent
+          cp index.html _site/
+          cp -r data _site/data
+          cp agent/brief.md _site/agent/brief.md
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

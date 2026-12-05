@@ -1,0 +1,528 @@
+{
+ "updatedAt": "2026-12-05T04:19:19Z",
+ "players": [
+  {
+   "number": 17,
+   "name": "Josh Allen",
+   "pos": "QB",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 11,
+   "name": "Kyle Allen",
+   "pos": "QB",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 70,
+   "name": "Alec Anderson",
+   "pos": "OT",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 13,
+   "name": "Skyler Bell",
+   "pos": "WR",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 74,
+   "name": "Jude Bowry",
+   "pos": "OT",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 79,
+   "name": "Spencer Brown",
+   "pos": "OT",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 0,
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 4,
+   "name": "James Cook III",
+   "pos": "RB",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 63,
+   "name": "Austin Corbett",
+   "pos": "C",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 53,
+   "name": "Lloyd Cushenberry III",
+   "pos": "C",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 7,
+   "name": "Ray Davis",
+   "pos": "RB",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 73,
+   "name": "Dion Dawkins",
+   "pos": "OT",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 19,
+   "name": "Greg Dortch",
+   "pos": "WR",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 68,
+   "name": "Tylan Grable",
+   "pos": "OT",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 85,
+   "name": "Jackson Hawes",
+   "pos": "TE",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 26,
+   "name": "Ty Johnson",
+   "pos": "RB",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 86,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 88,
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 83,
+   "name": "Keleki Latu",
+   "pos": "TE",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 66,
+   "name": "Connor McGovern",
+   "pos": "C",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 2,
+   "name": "DJ Moore",
+   "pos": "WR",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 10,
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 14,
+   "name": "Tyrell Shavers",
+   "pos": "WR",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 64,
+   "name": "O'Cyrus Torrence",
+   "pos": "G",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 23,
+   "name": "Dee Alford",
+   "pos": "CB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 44,
+   "name": "Joe Andreessen",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 47,
+   "name": "Christian Benford",
+   "pos": "CB",
+   "unit": "Defense",
+   "status": "questionable",
+   "designation": "Questionable"
+  },
+  {
+   "number": 8,
+   "name": "Terrel Bernard",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 24,
+   "name": "Cole Bishop",
+   "pos": "S",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 90,
+   "name": "DeWayne Carter",
+   "pos": "DT",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 9,
+   "name": "Bradley Chubb",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 51,
+   "name": "Mike Danna",
+   "pos": "DE",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 52,
+   "name": "Kaleb Elarms-Orr",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 28,
+   "name": "Sam Franklin Jr.",
+   "pos": "S",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 97,
+   "name": "Greg Gaines",
+   "pos": "DT",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 1,
+   "name": "Maxwell Hairston",
+   "pos": "CB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 3,
+   "name": "Damar Hamlin",
+   "pos": "S",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 37,
+   "name": "Jordan Hancock",
+   "pos": "CB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 55,
+   "name": "Michael Hoecht",
+   "pos": "DE",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 22,
+   "name": "Amani Hooker",
+   "pos": "S",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 21,
+   "name": "Davison Igbinosun",
+   "pos": "CB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 94,
+   "name": "Landon Jackson",
+   "pos": "DE",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 29,
+   "name": "Jalon Kilgore",
+   "pos": "S",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 91,
+   "name": "Ed Oliver",
+   "pos": "DT",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 99,
+   "name": "TJ Parker",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 15,
+   "name": "Greg Rousseau",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 98,
+   "name": "T.J. Sanders",
+   "pos": "DT",
+   "unit": "Defense",
+   "status": "questionable",
+   "designation": "Questionable"
+  },
+  {
+   "number": 56,
+   "name": "Javon Solomon",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 45,
+   "name": "Shaq Thompson",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 96,
+   "name": "Deone Walker",
+   "pos": "DT",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 27,
+   "name": "Tre'Davious White",
+   "pos": "CB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 42,
+   "name": "Dorian Williams",
+   "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 16,
+   "name": "Tyler Bass",
+   "pos": "PK",
+   "unit": "Special Teams",
+   "status": "active"
+  },
+  {
+   "number": 39,
+   "name": "Tommy Doman Jr.",
+   "pos": "P",
+   "unit": "Special Teams",
+   "status": "active"
+  },
+  {
+   "number": 69,
+   "name": "Reid Ferguson",
+   "pos": "LS",
+   "unit": "Special Teams",
+   "status": "active"
+  },
+  {
+   "number": 92,
+   "name": "Zane Durant",
+   "pos": "DT",
+   "unit": "Reserve",
+   "status": "out",
+   "designation": "IR"
+  },
+  {
+   "number": 5,
+   "name": "Joshua Palmer",
+   "pos": "WR",
+   "unit": "Reserve",
+   "status": "out",
+   "designation": "IR"
+  },
+  {
+   "number": 60,
+   "name": "Ar'maj Reed-Adams",
+   "pos": "G",
+   "unit": "Reserve",
+   "status": "out",
+   "designation": "IR"
+  },
+  {
+   "number": 43,
+   "name": "Dorian Strong",
+   "pos": "CB",
+   "unit": "Reserve",
+   "status": "out",
+   "designation": "Out"
+  },
+  {
+   "number": 65,
+   "name": "Nick Broeker",
+   "pos": "G",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 67,
+   "name": "Travis Clayton",
+   "pos": "OT",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 33,
+   "name": "Te'Cory Couch",
+   "pos": "CB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 20,
+   "name": "Frank Gore Jr.",
+   "pos": "RB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 89,
+   "name": "Stephen Gosnell",
+   "pos": "WR",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 49,
+   "name": "Keonta Jenkins",
+   "pos": "LB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": null,
+   "name": "Kader Kohou",
+   "pos": "CB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": null,
+   "name": "Brock Lampe",
+   "pos": "FB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 84,
+   "name": "Ja'Mori Maclin",
+   "pos": "WR",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 72,
+   "name": "Phidarian Mathis",
+   "pos": "DT",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 81,
+   "name": "Trent Sherfield",
+   "pos": "WR",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 25,
+   "name": "Geno Stone",
+   "pos": "S",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": null,
+   "name": "Clayton Tune",
+   "pos": "QB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 41,
+   "name": "Kani Walker",
+   "pos": "CB",
+   "unit": "Practice Squad",
+   "status": "active"
+  }
+ ],
+ "sources": [
+  {
+   "label": "ESPN: Bills roster",
+   "url": "https://www.espn.com/nfl/team/roster/_/name/buf/buffalo-bills"
+  }
+ ]
+}
