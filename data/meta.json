@@ -8,20 +8,20 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-05T04:19:20Z",
+ "lastAttempt": "2026-12-05T05:12:48Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-05T04:19:19Z",
+   "updatedAt": "2026-12-05T05:12:35Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-05T04:19:19Z",
+   "updatedAt": "2026-12-05T05:12:35Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-05T04:19:19Z",
+   "updatedAt": "2026-12-05T05:12:35Z",
    "status": "fresh",
    "note": null
   },
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-05T04:19:20Z",
+ "lastSuccess": "2026-12-05T05:12:48Z",
  "lastResult": "ok",
- "lastMessage": "Moved to GitHub Pages. Roster, schedule and standings refreshed from ESPN; odds and news carried over from the Dec. 4 update.",
+ "lastMessage": "ESPN feeds re-synced; odds, injury notes and news unchanged",
  "date": "2026-12-04"
 }
