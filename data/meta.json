@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-06T02:06:14Z",
+ "lastAttempt": "2026-12-06T14:06:30Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-06T02:05:43Z",
+   "updatedAt": "2026-12-06T14:06:05Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-06T02:05:43Z",
+   "updatedAt": "2026-12-06T14:06:05Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-06T02:05:43Z",
+   "updatedAt": "2026-12-06T14:06:05Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-05T14:06:40Z",
    "status": "fresh",
-   "note": "Not due; kept Dec 5 AM odds"
+   "note": "Lindy's Five unchanged from Dec 5; kept prior odds"
   },
   "news": {
    "updatedAt": "2026-12-06T02:10:00Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verified items; kept prior threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-05T04:02:07Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-06T02:06:14Z",
+ "lastSuccess": "2026-12-06T14:06:30Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; news updated with Allen/Cook stats; odds and injury notes unchanged",
- "date": "2026-12-05"
+ "lastMessage": "ESPN refresh only; odds, injury notes and news unchanged (nothing new verified before kickoff)",
+ "date": "2026-12-06"
 }
