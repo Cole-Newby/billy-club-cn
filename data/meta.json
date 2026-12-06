@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-05T14:06:40Z",
+ "lastAttempt": "2026-12-06T02:06:14Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-05T14:06:03Z",
+   "updatedAt": "2026-12-06T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-05T14:06:03Z",
+   "updatedAt": "2026-12-06T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-05T14:06:03Z",
+   "updatedAt": "2026-12-06T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-05T14:06:40Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due; kept Dec 5 AM odds"
   },
   "news": {
-   "updatedAt": "2026-12-05T04:02:07Z",
+   "updatedAt": "2026-12-06T02:10:00Z",
    "status": "fresh",
-   "note": "No newer Bills news found beyond Dec 4 threads; kept previous"
+   "note": null
   },
   "roster-notes": {
    "updatedAt": "2026-12-05T04:02:07Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-05T14:06:40Z",
+ "lastSuccess": "2026-12-06T02:06:14Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; odds re-verified (Lindy's Five unchanged at 69% No. 1 seed); news and injury notes unchanged",
+ "lastMessage": "ESPN refresh; news updated with Allen/Cook stats; odds and injury notes unchanged",
  "date": "2026-12-05"
 }

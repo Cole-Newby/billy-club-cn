@@ -1,139 +1,156 @@
 {
- "updatedAt": "2026-12-05T04:02:07Z",
- "threads": [
-  {
-   "player": "James Cook III",
-   "number": 4,
-   "pos": "RB",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 4",
-   "messages": [
+  "updatedAt": "2026-12-06T02:10:00Z",
+  "threads": [
     {
-     "day": "Nov 27",
-     "text": "Tied his career high with 32 carries as Buffalo ran for 166 yards in the rain.",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/what-they-re-saying-nfl-media-reacts-to-the-bills-walkoff-thanksgiving-night-victory-over-the-kansas-city-chiefs"
+      "player": "James Cook III",
+      "number": 4,
+      "pos": "RB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 4",
+      "messages": [
+        {
+          "day": "Nov 27",
+          "text": "Tied his career high with 32 carries as Buffalo ran for 166 yards in the rain.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/what-they-re-saying-nfl-media-reacts-to-the-bills-walkoff-thanksgiving-night-victory-over-the-kansas-city-chiefs"
+        },
+        {
+          "day": "Dec 4",
+          "text": "Missed Thursday's practice with an illness, then practiced fully Friday. No game designation.",
+          "source": "BuffaloBills.com injury report",
+          "url": "https://www.buffalobills.com/team/injury-report/"
+        },
+        {
+          "day": "Dec 3",
+          "text": "Second among NFL running backs with 1,177 rushing yards and tied for third with 11 rushing TDs; had 32 carries for 117 yards and a TD vs. the Chiefs. Has four fumbles, two lost.",
+          "source": "NBC Sports Boston via Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-bills-week-13-preview-090502043.html"
+        }
+      ],
+      "bottomLine": "Cleared to play Sunday with a chance to own the record outright."
     },
     {
-     "day": "Dec 4",
-     "text": "Missed Thursday's practice with an illness, then practiced fully Friday. No game designation.",
-     "source": "BuffaloBills.com injury report",
-     "url": "https://www.buffalobills.com/team/injury-report/"
-    }
-   ],
-   "bottomLine": "Cleared to play Sunday with a chance to own the record outright."
-  },
-  {
-   "player": "Josh Allen",
-   "number": 17,
-   "pos": "QB",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 4",
-   "messages": [
-    {
-     "day": "Dec 4",
-     "text": "Not on this week's injury report. Called Sunday a division game against \"a team that's already beat us this year.\"",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/an-incredible-chess-match-how-buffalo-matches-up-with-the-new-england-patriots-ahead-of-week-13"
-    }
-   ],
-   "bottomLine": "Two straight games with red-zone turnovers; ball security inside the 20 is the thing to watch."
-  },
-  {
-   "player": "Christian Benford",
-   "number": 47,
-   "pos": "CB",
-   "status": "questionable",
-   "designation": "Questionable",
-   "updated": "Dec 4",
-   "messages": [
-    {
-     "day": "Dec 4",
-     "text": "Limited Wednesday through Friday with a groin injury and listed questionable for Sunday.",
-     "source": "BuffaloBills.com injury report",
-     "url": "https://www.buffalobills.com/team/injury-report/"
+      "player": "Josh Allen",
+      "number": 17,
+      "pos": "QB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 4",
+      "messages": [
+        {
+          "day": "Dec 4",
+          "text": "Not on this week's injury report. Called Sunday a division game against \"a team that's already beat us this year.\"",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/an-incredible-chess-match-how-buffalo-matches-up-with-the-new-england-patriots-ahead-of-week-13"
+        },
+        {
+          "day": "Dec 3",
+          "text": "Has thrown an interception in five straight games (5 TD, 7 INT, 73.5 rating in that span) and has 11 on the season; Buffalo has 18 giveaways, fifth-most in the NFL.",
+          "source": "NBC Sports Boston via Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-bills-week-13-preview-090502043.html"
+        }
+      ],
+      "bottomLine": "Two straight games with red-zone turnovers; ball security inside the 20 is the thing to watch."
     },
     {
-     "day": "Dec 4",
-     "text": "Has missed the last two games. Rookie Davison Igbinosun and Maxwell Hairston played nearly every defensive snap in Week 12.",
-     "source": "Buffalo Rumblings",
-     "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
-    }
-   ],
-   "bottomLine": "A real game-time decision; the backup corners held up against Mahomes."
-  },
-  {
-   "player": "Dalton Kincaid",
-   "number": 86,
-   "pos": "TE",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 4",
-   "messages": [
-    {
-     "day": "Dec 4",
-     "text": "Full practice Wednesday through Friday with thumb and ankle injuries. No game designation.",
-     "source": "BuffaloBills.com injury report",
-     "url": "https://www.buffalobills.com/team/injury-report/"
+      "player": "Christian Benford",
+      "number": 47,
+      "pos": "CB",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 4",
+      "messages": [
+        {
+          "day": "Dec 4",
+          "text": "Limited Wednesday through Friday with a groin injury and listed questionable for Sunday.",
+          "source": "BuffaloBills.com injury report",
+          "url": "https://www.buffalobills.com/team/injury-report/"
+        },
+        {
+          "day": "Dec 4",
+          "text": "Has missed the last two games. Rookie Davison Igbinosun and Maxwell Hairston played nearly every defensive snap in Week 12.",
+          "source": "Buffalo Rumblings",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
+        }
+      ],
+      "bottomLine": "A real game-time decision; the backup corners held up against Mahomes."
     },
     {
-     "day": "Dec 4",
-     "text": "O'Cyrus Torrence (ankle) was also full all week and is off the questionable list.",
-     "source": "Buffalo Rumblings",
-     "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
-    }
-   ],
-   "bottomLine": "Upgraded from questionable last week to no designation; expected to play Sunday."
-  },
-  {
-   "player": "T.J. Sanders",
-   "number": 98,
-   "pos": "DT",
-   "status": "questionable",
-   "designation": "Questionable",
-   "updated": "Dec 4",
-   "messages": [
-    {
-     "day": "Dec 4",
-     "text": "Limited all week with a shoulder injury and listed questionable for Sunday.",
-     "source": "BuffaloBills.com injury report",
-     "url": "https://www.buffalobills.com/team/injury-report/"
+      "player": "Dalton Kincaid",
+      "number": 86,
+      "pos": "TE",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 4",
+      "messages": [
+        {
+          "day": "Dec 4",
+          "text": "Full practice Wednesday through Friday with thumb and ankle injuries. No game designation.",
+          "source": "BuffaloBills.com injury report",
+          "url": "https://www.buffalobills.com/team/injury-report/"
+        },
+        {
+          "day": "Dec 4",
+          "text": "O'Cyrus Torrence (ankle) was also full all week and is off the questionable list.",
+          "source": "Buffalo Rumblings",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
+        }
+      ],
+      "bottomLine": "Upgraded from questionable last week to no designation; expected to play Sunday."
     },
     {
-     "day": "Dec 4",
-     "text": "ESPN's Rotowire feed also lists him questionable.",
-     "source": "ESPN injuries",
-     "url": "https://www.espn.com/nfl/team/injuries/_/name/buf/buffalo-bills"
+      "player": "T.J. Sanders",
+      "number": 98,
+      "pos": "DT",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 4",
+      "messages": [
+        {
+          "day": "Dec 4",
+          "text": "Limited all week with a shoulder injury and listed questionable for Sunday.",
+          "source": "BuffaloBills.com injury report",
+          "url": "https://www.buffalobills.com/team/injury-report/"
+        },
+        {
+          "day": "Dec 4",
+          "text": "ESPN's Rotowire feed also lists him questionable.",
+          "source": "ESPN injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/buf/buffalo-bills"
+        }
+      ],
+      "bottomLine": "New England leans on Rhamondre Stevenson, so interior depth matters if he sits."
     }
-   ],
-   "bottomLine": "New England leans on Rhamondre Stevenson, so interior depth matters if he sits."
-  }
- ],
- "sources": [
-  {
-   "label": "ESPN: Bills injuries",
-   "note": "Rotowire data",
-   "url": "https://www.espn.com/nfl/team/injuries/_/name/buf/buffalo-bills"
-  },
-  {
-   "label": "BuffaloBills.com: Week 13 injury report",
-   "note": "Bills and Patriots, Dec. 2-4",
-   "url": "https://www.buffalobills.com/team/injury-report/"
-  },
-  {
-   "label": "Buffalo Rumblings: Week 13 Friday injury report",
-   "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
-  },
-  {
-   "label": "BuffaloBills.com: How Buffalo matches up with New England",
-   "note": "Dec. 4",
-   "url": "https://www.buffalobills.com/news/an-incredible-chess-match-how-buffalo-matches-up-with-the-new-england-patriots-ahead-of-week-13"
-  },
-  {
-   "label": "BuffaloBills.com: Media reacts to Thanksgiving win",
-   "url": "https://www.buffalobills.com/news/what-they-re-saying-nfl-media-reacts-to-the-bills-walkoff-thanksgiving-night-victory-over-the-kansas-city-chiefs"
-  }
- ]
+  ],
+  "sources": [
+    {
+      "label": "ESPN: Bills injuries",
+      "note": "Rotowire data",
+      "url": "https://www.espn.com/nfl/team/injuries/_/name/buf/buffalo-bills"
+    },
+    {
+      "label": "BuffaloBills.com: Week 13 injury report",
+      "note": "Bills and Patriots, Dec. 2-4",
+      "url": "https://www.buffalobills.com/team/injury-report/"
+    },
+    {
+      "label": "Buffalo Rumblings: Week 13 Friday injury report",
+      "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
+    },
+    {
+      "label": "BuffaloBills.com: How Buffalo matches up with New England",
+      "note": "Dec. 4",
+      "url": "https://www.buffalobills.com/news/an-incredible-chess-match-how-buffalo-matches-up-with-the-new-england-patriots-ahead-of-week-13"
+    },
+    {
+      "label": "BuffaloBills.com: Media reacts to Thanksgiving win",
+      "url": "https://www.buffalobills.com/news/what-they-re-saying-nfl-media-reacts-to-the-bills-walkoff-thanksgiving-night-victory-over-the-kansas-city-chiefs"
+    },
+    {
+      "label": "NBC Sports Boston via Yahoo: Patriots-Bills Week 13 preview",
+      "note": "Dec. 3",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-bills-week-13-preview-090502043.html"
+    }
+  ]
 }
