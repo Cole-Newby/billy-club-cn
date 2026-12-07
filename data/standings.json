@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T02:06:05Z",
- "note": "Seeds and records: ESPN standings, Dec 6",
+ "updatedAt": "2026-12-07T14:06:54Z",
+ "note": "Seeds and records: ESPN standings, Dec 7",
  "afc": [
   {
    "seed": 1,
@@ -25,8 +25,8 @@
   },
   {
    "seed": 4,
-   "abbr": "CIN",
-   "team": "Cincinnati Bengals",
+   "abbr": "PIT",
+   "team": "Pittsburgh Steelers",
    "record": "8-4",
    "us": false
   },
@@ -39,9 +39,9 @@
   },
   {
    "seed": 6,
-   "abbr": "PIT",
-   "team": "Pittsburgh Steelers",
-   "record": "7-4",
+   "abbr": "CIN",
+   "team": "Cincinnati Bengals",
+   "record": "8-4",
    "us": false
   },
   {
@@ -62,7 +62,7 @@
    "seed": 9,
    "abbr": "HOU",
    "team": "Houston Texans",
-   "record": "5-6",
+   "record": "5-7",
    "us": false
   },
   {

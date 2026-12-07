@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:10:00Z",
+  "updatedAt": "2026-12-07T14:10:00Z",
   "playoffs": 99.8,
   "division": 99,
   "firstSeed": 61,
@@ -45,7 +45,7 @@
     "metric": "No. 1 seed"
   },
   "take": "Down since Saturday: Buffalo's 26-24 loss to New England dropped the No. 1 seed estimate from 69% to about 61% in Lindy's Five, though a playoff berth and the division are still near-certain at 10-2. Kansas City (18%) and Denver (13%) gained ground. Sunday night at Green Bay is the next swing game.",
-  "method": "Lindy's Five simulation (page read Dec. 7, after Week 13) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
+  "method": "Lindy's Five simulation (page re-read Dec. 7 AM; figures unchanged, after Week 13) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
   "afc": [
     {
       "abbr": "BUF",
