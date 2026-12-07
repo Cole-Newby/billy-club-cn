@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-06T14:06:05Z",
+ "updatedAt": "2026-12-07T02:06:05Z",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "team": {
-  "record": "10-1",
+  "record": "10-2",
   "division": "1st in AFC East",
-  "divRecord": "2-1",
-  "confRecord": "7-1",
-  "pf": 326,
-  "pa": 218,
-  "streak": "W7",
+  "divRecord": "2-2",
+  "confRecord": "7-2",
+  "pf": 350,
+  "pa": 244,
+  "streak": "L1",
   "currentSeed": 1,
   "coach": "Joe Brady"
  },
  "nextGame": {
-  "label": "Week 13",
-  "opponent": "New England Patriots",
-  "opp": "NE",
-  "oppRecord": "6-5",
+  "label": "Week 14",
+  "opponent": "Green Bay Packers",
+  "opp": "GB",
+  "oppRecord": "7-5",
   "home": false,
-  "kickoff": "2026-12-06T21:25:00Z",
-  "tv": "CBS",
-  "venue": "Gillette Stadium"
+  "kickoff": "2026-12-14T01:20:00Z",
+  "tv": "NBC",
+  "venue": "Lambeau Field"
  },
  "schedule": [
   {
@@ -167,10 +167,10 @@
    "home": false,
    "opp": "NE",
    "oppName": "New England Patriots",
-   "oppRecord": "6-5",
+   "oppRecord": null,
    "tv": "CBS",
    "venue": "Gillette Stadium",
-   "result": null
+   "result": "L 24-26"
   },
   {
    "wk": 14,
@@ -179,7 +179,7 @@
    "home": false,
    "opp": "GB",
    "oppName": "Green Bay Packers",
-   "oppRecord": "6-5",
+   "oppRecord": "7-5",
    "tv": "NBC",
    "venue": "Lambeau Field",
    "result": null
@@ -191,7 +191,7 @@
    "home": true,
    "opp": "CHI",
    "oppName": "Chicago Bears",
-   "oppRecord": "9-2",
+   "oppRecord": "10-2",
    "tv": "CBS",
    "venue": "Highmark Stadium",
    "result": null
@@ -203,7 +203,7 @@
    "home": false,
    "opp": "DEN",
    "oppName": "Denver Broncos",
-   "oppRecord": "8-3",
+   "oppRecord": "9-3",
    "tv": "Netflix",
    "venue": "Empower Field at Mile High",
    "result": null
@@ -215,7 +215,7 @@
    "home": false,
    "opp": "MIA",
    "oppName": "Miami Dolphins",
-   "oppRecord": "1-10",
+   "oppRecord": "1-11",
    "tv": "CBS",
    "venue": "Hard Rock Stadium",
    "result": null

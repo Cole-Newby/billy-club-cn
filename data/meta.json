@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-06T14:06:30Z",
+ "lastAttempt": "2026-12-07T02:06:38Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-06T14:06:05Z",
+   "updatedAt": "2026-12-07T02:06:05Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-06T14:06:05Z",
+   "updatedAt": "2026-12-07T02:06:05Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-06T14:06:05Z",
+   "updatedAt": "2026-12-07T02:06:05Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-05T14:06:40Z",
+   "updatedAt": "2026-12-07T02:10:00Z",
    "status": "fresh",
-   "note": "Lindy's Five unchanged from Dec 5; kept prior odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-06T02:10:00Z",
    "status": "fresh",
-   "note": "No new verified items; kept prior threads"
+   "note": "No readable post-game sources; kept prior threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-05T04:02:07Z",
    "status": "fresh",
-   "note": null
+   "note": "Post-game report not verified; kept Dec 4 notes"
   }
  },
- "lastSuccess": "2026-12-06T14:06:30Z",
+ "lastSuccess": "2026-12-07T02:06:38Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh only; odds, injury notes and news unchanged (nothing new verified before kickoff)",
+ "lastMessage": "Odds refreshed after Week 13 loss to NE (No.1 seed 69%->61%); ESPN data updated",
  "date": "2026-12-06"
 }

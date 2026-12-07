@@ -1,109 +1,104 @@
 {
-  "updatedAt": "2026-12-05T14:06:40Z",
-  "playoffs": 99.9,
-  "division": 99.5,
-  "firstSeed": 69,
-  "expectedSeed": 1.5,
+  "updatedAt": "2026-12-07T02:10:00Z",
+  "playoffs": 99.8,
+  "division": 99,
+  "firstSeed": 61,
+  "expectedSeed": 1.6,
   "seedDist": [
     {
-      "pct": 69,
+      "pct": 61,
       "seed": "1"
     },
     {
-      "pct": 20,
+      "pct": 24,
       "seed": "2"
     },
     {
-      "pct": 7,
+      "pct": 8,
       "seed": "3"
     },
     {
-      "pct": 3,
+      "pct": 4,
       "seed": "4"
     },
     {
-      "pct": 0.6,
+      "pct": 1.8,
       "seed": "5"
     },
     {
-      "pct": 0.2,
+      "pct": 0.7,
       "seed": "6"
     },
     {
-      "pct": 0.1,
+      "pct": 0.3,
       "seed": "7"
     },
     {
-      "pct": 0.1,
+      "pct": 0.2,
       "seed": "Out"
     }
   ],
   "swing": {
-    "game": "Sun at New England",
-    "ifLose": 52,
-    "ifWin": 76,
+    "game": "Sun at Green Bay",
+    "ifLose": 45,
+    "ifWin": 70,
     "metric": "No. 1 seed"
   },
-  "take": "Up since the last update on Nov. 25: the 13-10 Thanksgiving win over Kansas City moved Buffalo to 10-1 with the head-to-head tiebreaker, and the No. 1 seed estimate rose from 53% to 69%. Sunday's game at New England is the next swing; the Patriots start Tommy DeVito with Drake Maye out. Buffalo's final report lists only Christian Benford and T.J. Sanders as questionable.",
-  "method": "Lindy's Five 10,000-run simulation (through Dec. 3 games) is the main input; no 2026 Week 13 NFL Next Gen Stats article was found. Seed distribution, expected seed and the win/lose swing are Claude's estimates from that model and the ESPN standings (Dec. 4); the injury report did not change the numbers.",
+  "take": "Down since Saturday: Buffalo's 26-24 loss to New England dropped the No. 1 seed estimate from 69% to about 61% in Lindy's Five, though a playoff berth and the division are still near-certain at 10-2. Kansas City (18%) and Denver (13%) gained ground. Sunday night at Green Bay is the next swing game.",
+  "method": "Lindy's Five simulation (page read Dec. 7, after Week 13) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
   "afc": [
     {
       "abbr": "BUF",
-      "playoffPct": 99.9,
-      "firstSeedPct": 69
+      "playoffPct": 99.8,
+      "firstSeedPct": 61
     },
     {
       "abbr": "KC",
-      "playoffPct": 99.5,
-      "firstSeedPct": 11
-    },
-    {
-      "abbr": "JAX",
       "playoffPct": 99,
-      "firstSeedPct": 9
-    },
-    {
-      "abbr": "CIN",
-      "playoffPct": 98,
-      "firstSeedPct": 7
+      "firstSeedPct": 18
     },
     {
       "abbr": "DEN",
       "playoffPct": 98,
+      "firstSeedPct": 13
+    },
+    {
+      "abbr": "JAX",
+      "playoffPct": 98,
       "firstSeedPct": 5
     },
     {
+      "abbr": "CIN",
+      "playoffPct": 92,
+      "firstSeedPct": 2
+    },
+    {
       "abbr": "PIT",
-      "playoffPct": 86,
-      "firstSeedPct": 0.5
+      "playoffPct": 80,
+      "firstSeedPct": 1
     },
     {
       "abbr": "NE",
-      "playoffPct": 58,
+      "playoffPct": 67,
       "firstSeedPct": 0.5
     },
     {
       "abbr": "CLE",
-      "playoffPct": 31,
+      "playoffPct": 45,
       "firstSeedPct": 0
     },
     {
       "abbr": "HOU",
-      "playoffPct": 23,
+      "playoffPct": 17,
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "Odds: Lindy's Five, through Dec. 3 games",
+  "afcNote": "Odds: Lindy's Five, after Week 13",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "10,000 simulations, through Dec. 3 games",
+      "note": "Read Dec. 7, after Week 13",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
-    },
-    {
-      "label": "ESPN: AFC playoff standings",
-      "note": "Dec. 4",
-      "url": "https://www.espn.com/nfl/standings/_/view/playoff"
     }
   ]
 }

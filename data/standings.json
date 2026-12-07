@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-06T14:06:05Z",
+ "updatedAt": "2026-12-07T02:06:05Z",
  "note": "Seeds and records: ESPN standings, Dec 6",
  "afc": [
   {
    "seed": 1,
    "abbr": "BUF",
    "team": "Buffalo Bills",
-   "record": "10-1",
+   "record": "10-2",
    "us": true
   },
   {
    "seed": 2,
-   "abbr": "KC",
-   "team": "Kansas City Chiefs",
+   "abbr": "DEN",
+   "team": "Denver Broncos",
    "record": "9-3",
    "us": false
   },
@@ -20,21 +20,21 @@
    "seed": 3,
    "abbr": "JAX",
    "team": "Jacksonville Jaguars",
-   "record": "8-3",
+   "record": "8-4",
    "us": false
   },
   {
    "seed": 4,
    "abbr": "CIN",
    "team": "Cincinnati Bengals",
-   "record": "8-3",
+   "record": "8-4",
    "us": false
   },
   {
    "seed": 5,
-   "abbr": "DEN",
-   "team": "Denver Broncos",
-   "record": "8-3",
+   "abbr": "KC",
+   "team": "Kansas City Chiefs",
+   "record": "9-3",
    "us": false
   },
   {
@@ -48,14 +48,14 @@
    "seed": 7,
    "abbr": "NE",
    "team": "New England Patriots",
-   "record": "6-5",
+   "record": "7-5",
    "us": false
   },
   {
    "seed": 8,
    "abbr": "CLE",
    "team": "Cleveland Browns",
-   "record": "6-5",
+   "record": "7-5",
    "us": false
   },
   {

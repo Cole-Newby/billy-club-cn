@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:06:05Z",
+ "updatedAt": "2026-12-07T02:06:05Z",
  "players": [
   {
    "number": 17,
@@ -34,7 +34,8 @@
    "name": "Jude Bowry",
    "pos": "OT",
    "unit": "Offense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 79,
@@ -48,7 +49,8 @@
    "name": "Keon Coleman",
    "pos": "WR",
    "unit": "Offense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 4,
@@ -188,15 +190,15 @@
    "name": "Christian Benford",
    "pos": "CB",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "active"
   },
   {
    "number": 8,
    "name": "Terrel Bernard",
    "pos": "LB",
    "unit": "Defense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 24,
@@ -224,7 +226,8 @@
    "name": "Mike Danna",
    "pos": "DE",
    "unit": "Defense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 52,
@@ -301,7 +304,8 @@
    "name": "Jalon Kilgore",
    "pos": "S",
    "unit": "Defense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 91,
@@ -329,8 +333,8 @@
    "name": "T.J. Sanders",
    "pos": "DT",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 56,
