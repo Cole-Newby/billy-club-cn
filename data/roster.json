@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:05:42Z",
+ "updatedAt": "2026-12-08T14:05:54Z",
  "players": [
   {
    "number": 17,
@@ -330,8 +330,8 @@
    "name": "T.J. Sanders",
    "pos": "DT",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 56,

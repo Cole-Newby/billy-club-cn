@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T14:10:00Z",
+  "updatedAt": "2026-12-08T14:15:00Z",
   "playoffs": 99.8,
   "division": 99,
-  "firstSeed": 61,
-  "expectedSeed": 1.6,
+  "firstSeed": 60,
+  "expectedSeed": 1.7,
   "seedDist": [
     {
-      "pct": 61,
+      "pct": 60,
       "seed": "1"
     },
     {
@@ -22,15 +22,15 @@
       "seed": "4"
     },
     {
-      "pct": 1.8,
+      "pct": 2.4,
       "seed": "5"
     },
     {
-      "pct": 0.7,
+      "pct": 1,
       "seed": "6"
     },
     {
-      "pct": 0.3,
+      "pct": 0.4,
       "seed": "7"
     },
     {
@@ -44,27 +44,27 @@
     "ifWin": 70,
     "metric": "No. 1 seed"
   },
-  "take": "Down since Saturday: Buffalo's 26-24 loss to New England dropped the No. 1 seed estimate from 69% to about 61% in Lindy's Five, though a playoff berth and the division are still near-certain at 10-2. Kansas City (18%) and Denver (13%) gained ground. Sunday night at Green Bay is the next swing game.",
-  "method": "Lindy's Five simulation (page re-read Dec. 7 AM; figures unchanged, after Week 13) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
+  "take": "Little changed since Monday: Lindy's Five has Buffalo at 60% for the No. 1 seed (61% yesterday) and still near-certain for the playoffs and division at 10-2. Kansas City (19%) and Denver (13%) remain the closest chasers. Sunday night at Green Bay is the next swing game.",
+  "method": "Lindy's Five simulation (page read Dec. 8 AM, through 193 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
   "afc": [
     {
       "abbr": "BUF",
       "playoffPct": 99.8,
-      "firstSeedPct": 61
+      "firstSeedPct": 60
     },
     {
       "abbr": "KC",
       "playoffPct": 99,
-      "firstSeedPct": 18
+      "firstSeedPct": 19
     },
     {
       "abbr": "DEN",
-      "playoffPct": 98,
+      "playoffPct": 99,
       "firstSeedPct": 13
     },
     {
       "abbr": "JAX",
-      "playoffPct": 98,
+      "playoffPct": 99,
       "firstSeedPct": 5
     },
     {
@@ -74,30 +74,30 @@
     },
     {
       "abbr": "PIT",
-      "playoffPct": 80,
+      "playoffPct": 91,
       "firstSeedPct": 1
     },
     {
       "abbr": "NE",
-      "playoffPct": 67,
+      "playoffPct": 66,
       "firstSeedPct": 0.5
     },
     {
       "abbr": "CLE",
-      "playoffPct": 45,
+      "playoffPct": 44,
       "firstSeedPct": 0
     },
     {
       "abbr": "HOU",
-      "playoffPct": 17,
+      "playoffPct": 7,
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "Odds: Lindy's Five, after Week 13",
+  "afcNote": "Odds: Lindy's Five, through Week 13",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Read Dec. 7, after Week 13",
+      "note": "Read Dec. 8, through 193 games",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     }
   ]

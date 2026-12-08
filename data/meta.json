@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-08T02:06:38Z",
+ "lastAttempt": "2026-12-08T14:06:44Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-08T02:05:42Z",
+   "updatedAt": "2026-12-08T14:05:54Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-08T02:05:42Z",
+   "updatedAt": "2026-12-08T14:05:54Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-08T02:05:42Z",
+   "updatedAt": "2026-12-08T14:05:54Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-07T14:10:00Z",
+   "updatedAt": "2026-12-08T14:15:00Z",
    "status": "fresh",
    "note": null
   },
   "news": {
    "updatedAt": "2026-12-08T02:06:32Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verifiable news found; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-05T04:02:07Z",
    "status": "fresh",
-   "note": null
+   "note": "Official Week 14 report not yet published; kept previous notes"
   }
  },
- "lastSuccess": "2026-12-08T02:06:38Z",
+ "lastSuccess": "2026-12-08T14:06:44Z",
  "lastResult": "ok",
- "lastMessage": "Postgame news after 24-26 loss at NE; odds/injury notes unchanged",
- "date": "2026-12-07"
+ "lastMessage": "Odds refreshed from Lindy's Five (BUF No.1 seed 61->60%); ESPN data updated",
+ "date": "2026-12-08"
 }
