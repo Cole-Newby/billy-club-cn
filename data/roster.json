@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:06:54Z",
+ "updatedAt": "2026-12-08T02:05:42Z",
  "players": [
   {
    "number": 17,
@@ -34,8 +34,7 @@
    "name": "Jude Bowry",
    "pos": "OT",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 79,
@@ -49,8 +48,7 @@
    "name": "Keon Coleman",
    "pos": "WR",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 4,
@@ -226,8 +224,7 @@
    "name": "Mike Danna",
    "pos": "DE",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 52,
@@ -304,8 +301,7 @@
    "name": "Jalon Kilgore",
    "pos": "S",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 91,
@@ -326,7 +322,8 @@
    "name": "Greg Rousseau",
    "pos": "LB",
    "unit": "Defense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 98,

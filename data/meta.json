@@ -8,20 +8,20 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-07T14:07:12Z",
+ "lastAttempt": "2026-12-08T02:06:38Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-07T14:06:54Z",
+   "updatedAt": "2026-12-08T02:05:42Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-07T14:06:54Z",
+   "updatedAt": "2026-12-08T02:05:42Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-07T14:06:54Z",
+   "updatedAt": "2026-12-08T02:05:42Z",
    "status": "fresh",
    "note": null
   },
@@ -31,18 +31,18 @@
    "note": null
   },
   "news": {
-   "updatedAt": "2026-12-06T02:10:00Z",
+   "updatedAt": "2026-12-08T02:06:32Z",
    "status": "fresh",
-   "note": "No new verifiable Bills news found; kept Dec 6 threads"
+   "note": null
   },
   "roster-notes": {
    "updatedAt": "2026-12-05T04:02:07Z",
    "status": "fresh",
-   "note": "No new official injury report found; kept previous notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-07T14:07:12Z",
+ "lastSuccess": "2026-12-08T02:06:38Z",
  "lastResult": "ok",
- "lastMessage": "ESPN data refreshed; Lindy's Five odds re-checked, unchanged",
+ "lastMessage": "Postgame news after 24-26 loss at NE; odds/injury notes unchanged",
  "date": "2026-12-07"
 }
