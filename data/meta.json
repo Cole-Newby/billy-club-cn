@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-08T14:06:44Z",
+ "lastAttempt": "2026-12-09T02:06:10Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-08T14:05:54Z",
+   "updatedAt": "2026-12-09T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-08T14:05:54Z",
+   "updatedAt": "2026-12-09T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-08T14:05:54Z",
+   "updatedAt": "2026-12-09T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-08T14:15:00Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept Tuesday's odds"
   },
   "news": {
-   "updatedAt": "2026-12-08T02:06:32Z",
+   "updatedAt": "2026-12-09T02:10:00Z",
    "status": "fresh",
-   "note": "No new verifiable news found; kept previous threads"
+   "note": null
   },
   "roster-notes": {
    "updatedAt": "2026-12-05T04:02:07Z",
    "status": "fresh",
-   "note": "Official Week 14 report not yet published; kept previous notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-08T14:06:44Z",
+ "lastSuccess": "2026-12-09T02:06:10Z",
  "lastResult": "ok",
- "lastMessage": "Odds refreshed from Lindy's Five (BUF No.1 seed 61->60%); ESPN data updated",
+ "lastMessage": "ESPN refresh; added Rousseau and Torrence injury news",
  "date": "2026-12-08"
 }
