@@ -8,27 +8,27 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-10T02:06:10Z",
+ "lastAttempt": "2026-12-10T14:06:18Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-10T02:05:34Z",
+   "updatedAt": "2026-12-10T14:05:50Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-10T02:05:34Z",
+   "updatedAt": "2026-12-10T14:05:50Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-10T02:05:34Z",
+   "updatedAt": "2026-12-10T14:05:50Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-09T14:10:00Z",
+   "updatedAt": "2026-12-10T14:05:50Z",
    "status": "fresh",
-   "note": "Not due on PM run; kept Dec 9 odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-10T02:05:34Z",
@@ -36,13 +36,13 @@
    "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-10T02:05:34Z",
+   "updatedAt": "2026-12-10T14:05:50Z",
    "status": "fresh",
    "note": null
   }
  },
- "lastSuccess": "2026-12-10T02:06:10Z",
+ "lastSuccess": "2026-12-10T14:06:18Z",
  "lastResult": "ok",
- "lastMessage": "Rousseau/Torrence Wednesday practice updates; odds kept (verified Dec 9 AM)",
- "date": "2026-12-09"
+ "lastMessage": "Odds re-verified (unchanged); Sanders injury note updated; ESPN data refreshed",
+ "date": "2026-12-10"
 }
