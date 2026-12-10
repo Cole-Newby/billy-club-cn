@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-09T14:06:08Z",
+ "lastAttempt": "2026-12-10T02:06:10Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-09T14:05:42Z",
+   "updatedAt": "2026-12-10T02:05:34Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-09T14:05:42Z",
+   "updatedAt": "2026-12-10T02:05:34Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-09T14:05:42Z",
+   "updatedAt": "2026-12-10T02:05:34Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-09T14:10:00Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept Dec 9 odds"
   },
   "news": {
-   "updatedAt": "2026-12-09T02:10:00Z",
+   "updatedAt": "2026-12-10T02:05:34Z",
    "status": "fresh",
-   "note": "No new verifiable Bills news found; kept Tuesday's threads"
+   "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-05T04:02:07Z",
+   "updatedAt": "2026-12-10T02:05:34Z",
    "status": "fresh",
-   "note": "Week 14 injury report not yet published; kept Dec 4 notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-09T14:06:08Z",
+ "lastSuccess": "2026-12-10T02:06:10Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; Lindy's Five odds re-verified unchanged (60% No. 1 seed)",
+ "lastMessage": "Rousseau/Torrence Wednesday practice updates; odds kept (verified Dec 9 AM)",
  "date": "2026-12-09"
 }

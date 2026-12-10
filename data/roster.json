@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:05:42Z",
+ "updatedAt": "2026-12-10T02:05:34Z",
  "players": [
   {
    "number": 17,
@@ -195,8 +195,7 @@
    "name": "Terrel Bernard",
    "pos": "LB",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "active"
   },
   {
    "number": 24,
@@ -330,8 +329,7 @@
    "name": "T.J. Sanders",
    "pos": "DT",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "active"
   },
   {
    "number": 56,

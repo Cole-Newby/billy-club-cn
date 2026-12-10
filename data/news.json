@@ -1,153 +1,175 @@
 {
- "updatedAt": "2026-12-09T02:10:00Z",
- "threads": [
-  {
-   "player": "Greg Rousseau",
-   "number": 15,
-   "pos": "LB",
-   "status": "questionable",
-   "designation": "Questionable",
-   "updated": "Dec 7",
-   "messages": [
+  "updatedAt": "2026-12-10T02:05:34Z",
+  "threads": [
     {
-     "day": "Dec 7",
-     "text": "Hurt his knee against New England, briefly went to the medical tent and returned. He has 12 sacks, second-most in the NFL.",
-     "source": "Yahoo Sports (Democrat and Chronicle)",
-     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+      "player": "Greg Rousseau",
+      "number": 15,
+      "pos": "LB",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 9",
+      "messages": [
+        {
+          "day": "Dec 7",
+          "text": "Hurt his knee against New England, briefly went to the medical tent and returned. He has 12 sacks, second-most in the NFL.",
+          "source": "Yahoo Sports (Democrat and Chronicle)",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+        },
+        {
+          "day": "Dec 7",
+          "text": "Said he \"banged up my knee a little bit\"; his status for Sunday night at Green Bay is in question.",
+          "source": "Yahoo Sports (Heavy)",
+          "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
+        },
+        {
+          "day": "Dec 9",
+          "text": "Did not practice Wednesday and was the only Bill who sat out; coach Joe Brady gave no timeline and said the team will reassess Thursday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
+        }
+      ],
+      "bottomLine": "Missed Wednesday's practice with the knee injury; Thursday's report is the next signal for Green Bay."
     },
     {
-     "day": "Dec 7",
-     "text": "Said he \"banged up my knee a little bit\"; his status for Sunday night at Green Bay is in question.",
-     "source": "Yahoo Sports (Heavy)",
-     "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
-    }
-   ],
-   "bottomLine": "Knee injury leaves the top pass rusher's status for Green Bay unsettled until the practice reports."
-  },
-  {
-   "player": "O'Cyrus Torrence",
-   "number": 64,
-   "pos": "G",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 7",
-   "messages": [
-    {
-     "day": "Dec 7",
-     "text": "Played all 61 offensive snaps despite an ankle injury dating to the Nov. 15 win over the Jets.",
-     "source": "Yahoo Sports (Democrat and Chronicle)",
-     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+      "player": "O'Cyrus Torrence",
+      "number": 64,
+      "pos": "G",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 9",
+      "messages": [
+        {
+          "day": "Dec 7",
+          "text": "Played all 61 offensive snaps despite an ankle injury dating to the Nov. 15 win over the Jets.",
+          "source": "Yahoo Sports (Democrat and Chronicle)",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+        },
+        {
+          "day": "Dec 7",
+          "text": "Was seen wearing a walking boot on his right foot after the game.",
+          "source": "Yahoo Sports (Democrat and Chronicle)",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+        },
+        {
+          "day": "Dec 9",
+          "text": "Was participating in some capacity at Wednesday's practice, per SI, after the walking boot Sunday.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
+        }
+      ],
+      "bottomLine": "Back at practice in some capacity after the boot; the participation level isn't confirmed yet."
     },
     {
-     "day": "Dec 7",
-     "text": "Was seen wearing a walking boot on his right foot after the game.",
-     "source": "Yahoo Sports (Democrat and Chronicle)",
-     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-    }
-   ],
-   "bottomLine": "Walking boot after the loss makes his availability one to watch this week."
-  },
-  {
-   "player": "Josh Allen",
-   "number": 17,
-   "pos": "QB",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 6",
-   "messages": [
-    {
-     "day": "Dec 6",
-     "text": "Went 18-of-31 for 217 yards and 2 TDs and led Buffalo with 70 rushing yards on 8 carries in the 26-24 loss at New England.",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+      "player": "Josh Allen",
+      "number": 17,
+      "pos": "QB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 6",
+      "messages": [
+        {
+          "day": "Dec 6",
+          "text": "Went 18-of-31 for 217 yards and 2 TDs and led Buffalo with 70 rushing yards on 8 carries in the 26-24 loss at New England.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 6",
+          "text": "Stopped twice on QB sneaks from the 1-yard line, turning the ball over on downs. Said \"Just didn't get a good enough push on my end.\"",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
+        }
+      ],
+      "bottomLine": "Big yardage day, but the failed goal-line sneaks decided a one-score loss."
     },
     {
-     "day": "Dec 6",
-     "text": "Stopped twice on QB sneaks from the 1-yard line, turning the ball over on downs. Said \"Just didn't get a good enough push on my end.\"",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
-    }
-   ],
-   "bottomLine": "Big yardage day, but the failed goal-line sneaks decided a one-score loss."
-  },
-  {
-   "player": "James Cook III",
-   "number": 4,
-   "pos": "RB",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 6",
-   "messages": [
-    {
-     "day": "Dec 6",
-     "text": "Ran 15 times for 53 yards, with only 21 yards in the first half.",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+      "player": "James Cook III",
+      "number": 4,
+      "pos": "RB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 6",
+      "messages": [
+        {
+          "day": "Dec 6",
+          "text": "Ran 15 times for 53 yards, with only 21 yards in the first half.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 6",
+          "text": "His 5-yard TD run gave Buffalo a 24-23 lead with 11:27 left in the fourth quarter. It was his 11th straight game with a rushing TD.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+        }
+      ],
+      "bottomLine": "The rushing-TD streak is at 11 games, but the run game was quiet early."
     },
     {
-     "day": "Dec 6",
-     "text": "His 5-yard TD run gave Buffalo a 24-23 lead with 11:27 left in the fourth quarter. It was his 11th straight game with a rushing TD.",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-    }
-   ],
-   "bottomLine": "The rushing-TD streak is at 11 games, but the run game was quiet early."
-  },
-  {
-   "player": "Dalton Kincaid",
-   "number": 86,
-   "pos": "TE",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 6",
-   "messages": [
+      "player": "Dalton Kincaid",
+      "number": 86,
+      "pos": "TE",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 6",
+      "messages": [
+        {
+          "day": "Dec 6",
+          "text": "Caught a 7-yard TD for Buffalo's first points of the second half.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+        }
+      ],
+      "bottomLine": "Played and scored; no injury was mentioned in the team's recap."
+    },
     {
-     "day": "Dec 6",
-     "text": "Caught a 7-yard TD for Buffalo's first points of the second half.",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+      "player": "Ed Oliver",
+      "number": 91,
+      "pos": "DT",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 6",
+      "messages": [
+        {
+          "day": "Dec 6",
+          "text": "Had 1.5 sacks as Buffalo recorded six against New England.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+        }
+      ],
+      "bottomLine": "The pass rush got home six times, but it didn't prevent the loss."
     }
-   ],
-   "bottomLine": "Played and scored; no injury was mentioned in the team's recap."
-  },
-  {
-   "player": "Ed Oliver",
-   "number": 91,
-   "pos": "DT",
-   "status": "active",
-   "designation": null,
-   "updated": "Dec 6",
-   "messages": [
+  ],
+  "sources": [
     {
-     "day": "Dec 6",
-     "text": "Had 1.5 sacks as Buffalo recorded six against New England.",
-     "source": "BuffaloBills.com",
-     "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+      "label": "BuffaloBills.com: Patriots 26, Bills 24 recap",
+      "note": "Dec. 6",
+      "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+    },
+    {
+      "label": "BuffaloBills.com: Bills reflect on second loss to the Patriots",
+      "note": "Dec. 6",
+      "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
+    },
+    {
+      "label": "Yahoo Sports: Bills vs. Packers injury update",
+      "note": "Dec. 7",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+    },
+    {
+      "label": "Yahoo Sports (Heavy): Rousseau injury news",
+      "note": "Dec. 7",
+      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
+    },
+    {
+      "label": "Yahoo Sports: Rousseau won't practice Wednesday",
+      "note": "Dec. 9",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
+    },
+    {
+      "label": "SI.com: Week 14 Bills injury news",
+      "note": "Dec. 9",
+      "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
     }
-   ],
-   "bottomLine": "The pass rush got home six times, but it didn't prevent the loss."
-  }
- ],
- "sources": [
-  {
-   "label": "BuffaloBills.com: Patriots 26, Bills 24 recap",
-   "note": "Dec. 6",
-   "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-  },
-  {
-   "label": "BuffaloBills.com: Bills reflect on second loss to the Patriots",
-   "note": "Dec. 6",
-   "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
-  },
-  {
-   "label": "Yahoo Sports: Bills vs. Packers injury update",
-   "note": "Dec. 7",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-  },
-  {
-   "label": "Yahoo Sports (Heavy): Rousseau injury news",
-   "note": "Dec. 7",
-   "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
-  }
- ]
+  ]
 }
