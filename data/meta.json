@@ -8,27 +8,27 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-11T02:06:02Z",
+ "lastAttempt": "2026-12-11T14:06:06Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-11T02:05:35Z",
+   "updatedAt": "2026-12-11T14:05:42Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-11T02:05:35Z",
+   "updatedAt": "2026-12-11T14:05:42Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-11T02:05:35Z",
+   "updatedAt": "2026-12-11T14:05:42Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-10T14:05:50Z",
+   "updatedAt": "2026-12-11T14:12:00Z",
    "status": "fresh",
-   "note": "Not due on PM run; kept morning odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-11T02:10:00Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-11T02:06:02Z",
+ "lastSuccess": "2026-12-11T14:06:06Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; Rousseau Thursday practice update",
- "date": "2026-12-10"
+ "lastMessage": "Odds re-read (Lindy's Five, 194 games; Bills unchanged at 60% No. 1 seed); ESPN data refreshed",
+ "date": "2026-12-11"
 }

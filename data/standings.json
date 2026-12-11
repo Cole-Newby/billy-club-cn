@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T02:05:35Z",
- "note": "Seeds and records: ESPN standings, Dec 10",
+ "updatedAt": "2026-12-11T14:05:42Z",
+ "note": "Seeds and records: ESPN standings, Dec 11",
  "afc": [
   {
    "seed": 1,
@@ -46,16 +46,16 @@
   },
   {
    "seed": 7,
-   "abbr": "NE",
-   "team": "New England Patriots",
+   "abbr": "CLE",
+   "team": "Cleveland Browns",
    "record": "7-5",
    "us": false
   },
   {
    "seed": 8,
-   "abbr": "CLE",
-   "team": "Cleveland Browns",
-   "record": "7-5",
+   "abbr": "NE",
+   "team": "New England Patriots",
+   "record": "7-6",
    "us": false
   },
   {

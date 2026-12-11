@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:05:50Z",
+  "updatedAt": "2026-12-11T14:12:00Z",
   "playoffs": 99.8,
   "division": 99,
   "firstSeed": 60,
@@ -44,8 +44,8 @@
     "ifWin": 70,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five has not moved since Tuesday: Buffalo at 60% for the No. 1 seed and near-certain for the playoffs and division at 10-2, with no new games played. Kansas City (19%) and Denver (13%) remain the closest chasers. Sunday night at Green Bay is the next swing game, and Greg Rousseau's knee (no practice Wednesday) is the main health question.",
-  "method": "Lindy's Five simulation (page re-read Dec. 10 AM, through 193 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
+  "take": "Lindy's Five is unchanged for Buffalo: 60% for the No. 1 seed and near-certain for the playoffs and division at 10-2. Kansas City (18%) and Denver (13%) remain the closest chasers, while New England and Cleveland slipped to about 52% to make the playoffs. Sunday night at Green Bay is the swing game, and Greg Rousseau's knee (no practice Wednesday or Thursday, day to day) is the main health question.",
+  "method": "Lindy's Five simulation (page re-read Dec. 11 AM, through 194 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
   "afc": [
     {
       "abbr": "BUF",
@@ -55,7 +55,7 @@
     {
       "abbr": "KC",
       "playoffPct": 99,
-      "firstSeedPct": 19
+      "firstSeedPct": 18
     },
     {
       "abbr": "DEN",
@@ -69,35 +69,35 @@
     },
     {
       "abbr": "CIN",
-      "playoffPct": 92,
+      "playoffPct": 93,
       "firstSeedPct": 2
     },
     {
       "abbr": "PIT",
-      "playoffPct": 91,
+      "playoffPct": 92,
       "firstSeedPct": 1
     },
     {
       "abbr": "NE",
-      "playoffPct": 66,
-      "firstSeedPct": 0.5
+      "playoffPct": 52,
+      "firstSeedPct": 0
     },
     {
       "abbr": "CLE",
-      "playoffPct": 44,
+      "playoffPct": 52,
       "firstSeedPct": 0
     },
     {
       "abbr": "HOU",
-      "playoffPct": 7,
+      "playoffPct": 8,
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "Odds: Lindy's Five, through Week 13",
+  "afcNote": "Odds: Lindy's Five, through 194 games (Week 13 results)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 10, through 193 games (unchanged from Dec. 9)",
+      "note": "Re-read Dec. 11, through 194 games: Buffalo unchanged at 60% for the No. 1 seed; New England and Cleveland dropped to 52%",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     }
   ]
