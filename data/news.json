@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:05:34Z",
+  "updatedAt": "2026-12-11T02:10:00Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -7,7 +7,7 @@
       "pos": "LB",
       "status": "questionable",
       "designation": "Questionable",
-      "updated": "Dec 9",
+      "updated": "Dec 10",
       "messages": [
         {
           "day": "Dec 7",
@@ -26,9 +26,15 @@
           "text": "Did not practice Wednesday and was the only Bill who sat out; coach Joe Brady gave no timeline and said the team will reassess Thursday.",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
+        },
+        {
+          "day": "Dec 10",
+          "text": "Did not practice again Thursday, his second straight missed session; Brady called him \"day to day.\" The final report comes Friday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
         }
       ],
-      "bottomLine": "Missed Wednesday's practice with the knee injury; Thursday's report is the next signal for Green Bay."
+      "bottomLine": "Missed Wednesday and Thursday practices with the knee injury; Friday's report is the next signal for Green Bay."
     },
     {
       "player": "O'Cyrus Torrence",
@@ -170,6 +176,16 @@
       "label": "SI.com: Week 14 Bills injury news",
       "note": "Dec. 9",
       "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
+    },
+    {
+      "label": "Yahoo Sports: Packers-Bills injury report",
+      "note": "Read Dec. 10",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
+    },
+    {
+      "label": "SI.com: Bills injuries, Week 14",
+      "note": "Read Dec. 10",
+      "url": "https://www.si.com/nfl/bills/onsi/injuries-week-14-bad-news-for-bills-pass-rush-with-tough-road-test-vs-packers-looming"
     }
   ]
 }

@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-10T14:06:18Z",
+ "lastAttempt": "2026-12-11T02:06:02Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-10T14:05:50Z",
+   "updatedAt": "2026-12-11T02:05:35Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-10T14:05:50Z",
+   "updatedAt": "2026-12-11T02:05:35Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-10T14:05:50Z",
+   "updatedAt": "2026-12-11T02:05:35Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-10T14:05:50Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept morning odds"
   },
   "news": {
-   "updatedAt": "2026-12-10T02:05:34Z",
+   "updatedAt": "2026-12-11T02:10:00Z",
    "status": "fresh",
    "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-10T14:05:50Z",
+   "updatedAt": "2026-12-11T02:10:00Z",
    "status": "fresh",
    "note": null
   }
  },
- "lastSuccess": "2026-12-10T14:06:18Z",
+ "lastSuccess": "2026-12-11T02:06:02Z",
  "lastResult": "ok",
- "lastMessage": "Odds re-verified (unchanged); Sanders injury note updated; ESPN data refreshed",
+ "lastMessage": "ESPN refresh; Rousseau Thursday practice update",
  "date": "2026-12-10"
 }
