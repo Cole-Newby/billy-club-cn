@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-11T14:06:06Z",
+ "lastAttempt": "2026-12-12T02:06:33Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-11T14:05:42Z",
+   "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-11T14:05:42Z",
+   "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-11T14:05:42Z",
+   "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-11T14:12:00Z",
    "status": "fresh",
-   "note": null
+   "note": "PM run, no game since last update; kept"
   },
   "news": {
-   "updatedAt": "2026-12-11T02:10:00Z",
+   "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
    "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-11T02:10:00Z",
+   "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
    "note": null
   }
  },
- "lastSuccess": "2026-12-11T14:06:06Z",
+ "lastSuccess": "2026-12-12T02:06:33Z",
  "lastResult": "ok",
- "lastMessage": "Odds re-read (Lindy's Five, 194 games; Bills unchanged at 60% No. 1 seed); ESPN data refreshed",
+ "lastMessage": "Rousseau ruled out for GB per Friday report; odds kept (not due)",
  "date": "2026-12-11"
 }

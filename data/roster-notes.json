@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:10:00Z",
+  "updatedAt": "2026-12-12T02:05:55Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -27,10 +27,10 @@
     },
     {
       "name": "Ed Oliver",
-      "note": "Veteran rest day Fri. (DNP); no game designation",
+      "note": "Veteran rest day Fri.; no game designation",
       "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04"
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+      "asOf": "2026-12-11"
     },
     {
       "name": "T.J. Sanders",
@@ -42,10 +42,10 @@
     },
     {
       "name": "Terrel Bernard",
-      "note": "Veteran rest day Fri. (DNP); no game designation",
+      "note": "Veteran rest day Fri.; no game designation",
       "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04"
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+      "asOf": "2026-12-11"
     },
     {
       "name": "Bradley Chubb",
@@ -56,11 +56,13 @@
     },
     {
       "name": "Greg Rousseau",
-      "note": "DNP Wed. and Thu.; Brady: day to day. Final Friday report pending",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html",
-      "asOf": "2026-12-10",
-      "injury": "Knee"
+      "note": "Has not practiced this week; ruled out for Sunday at Green Bay, not traveling. Brady hopes he returns for Week 15 vs. Bears",
+      "source": "BuffaloBills.com injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+      "asOf": "2026-12-11",
+      "injury": "Knee",
+      "status": "out",
+      "designation": "Out"
     },
     {
       "name": "Christian Benford",

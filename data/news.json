@@ -1,20 +1,14 @@
 {
-  "updatedAt": "2026-12-11T02:10:00Z",
+  "updatedAt": "2026-12-12T02:05:55Z",
   "threads": [
     {
       "player": "Greg Rousseau",
       "number": 15,
       "pos": "LB",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 10",
+      "status": "out",
+      "designation": "Out",
+      "updated": "Dec 11",
       "messages": [
-        {
-          "day": "Dec 7",
-          "text": "Hurt his knee against New England, briefly went to the medical tent and returned. He has 12 sacks, second-most in the NFL.",
-          "source": "Yahoo Sports (Democrat and Chronicle)",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-        },
         {
           "day": "Dec 7",
           "text": "Said he \"banged up my knee a little bit\"; his status for Sunday night at Green Bay is in question.",
@@ -32,9 +26,15 @@
           "text": "Did not practice again Thursday, his second straight missed session; Brady called him \"day to day.\" The final report comes Friday.",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
+        },
+        {
+          "day": "Dec 11",
+          "text": "Ruled out for Sunday at Green Bay with the knee injury and is not traveling; Brady hopes he returns for Week 15 vs. Chicago.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14"
         }
       ],
-      "bottomLine": "Missed Wednesday and Thursday practices with the knee injury; Friday's report is the next signal for Green Bay."
+      "bottomLine": "Out for Green Bay; Bradley Chubb is expected to take on a bigger pass-rush role, and Week 15 is the target return."
     },
     {
       "player": "O'Cyrus Torrence",
