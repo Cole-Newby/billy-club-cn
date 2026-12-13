@@ -8,20 +8,20 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-12T14:06:12Z",
+ "lastAttempt": "2026-12-13T02:06:13Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-12T14:05:45Z",
+   "updatedAt": "2026-12-13T02:05:51Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-12T14:05:45Z",
+   "updatedAt": "2026-12-13T02:05:51Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-12T14:05:45Z",
+   "updatedAt": "2026-12-13T02:05:51Z",
    "status": "fresh",
    "note": null
   },
@@ -33,7 +33,7 @@
   "news": {
    "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verified Bills news since the Dec 11 injury report; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-12T02:05:55Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-12T14:06:12Z",
+ "lastSuccess": "2026-12-13T02:06:13Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; odds re-verified unchanged (Lindy's Five 60% No. 1 seed)",
+ "lastMessage": "ESPN refresh only (record, schedule, roster, standings); odds, news and injury notes unchanged",
  "date": "2026-12-12"
 }
