@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:12:00Z",
+  "updatedAt": "2026-12-13T14:05:59Z",
   "playoffs": 99.8,
   "division": 99,
   "firstSeed": 60,
@@ -45,7 +45,7 @@
     "metric": "No. 1 seed"
   },
   "take": "Lindy's Five is unchanged for Buffalo: 60% for the No. 1 seed and near-certain for the playoffs and division at 10-2. Kansas City (18%) and Denver (13%) remain the closest chasers, while New England and Cleveland slipped to about 52% to make the playoffs. Sunday night at Green Bay is the swing game, and Greg Rousseau's knee (no practice Wednesday or Thursday, day to day) is the main health question.",
-  "method": "Lindy's Five simulation (page re-read Dec. 12 AM, through 194 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
+  "method": "Lindy's Five simulation (page re-read Dec. 13 AM, through 194 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
   "afc": [
     {
       "abbr": "BUF",
@@ -97,7 +97,7 @@
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 12, still through 194 games: Buffalo unchanged at 60% for the No. 1 seed",
+      "note": "Re-read Dec. 13, still through 194 games: Buffalo unchanged at 60% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     }
   ]

@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-13T02:06:13Z",
+ "lastAttempt": "2026-12-13T14:05:59Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-13T02:05:51Z",
+   "updatedAt": "2026-12-13T14:05:30Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-13T02:05:51Z",
+   "updatedAt": "2026-12-13T14:05:30Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-13T02:05:51Z",
+   "updatedAt": "2026-12-13T14:05:30Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-12T14:12:00Z",
+   "updatedAt": "2026-12-13T14:05:59Z",
    "status": "fresh",
    "note": null
   },
   "news": {
    "updatedAt": "2026-12-12T02:05:55Z",
-   "status": "fresh",
-   "note": "No new verified Bills news since the Dec 11 injury report; kept previous threads"
+   "status": "stale",
+   "note": "No new verified news found; kept Dec 12 threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-12T02:05:55Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-13T02:06:13Z",
- "lastResult": "ok",
- "lastMessage": "ESPN refresh only (record, schedule, roster, standings); odds, news and injury notes unchanged",
- "date": "2026-12-12"
+ "lastSuccess": "2026-12-13T14:05:59Z",
+ "lastResult": "partial",
+ "lastMessage": "Odds re-verified (Lindy's unchanged); ESPN data refreshed",
+ "date": "2026-12-13"
 }
