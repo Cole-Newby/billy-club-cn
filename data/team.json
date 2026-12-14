@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T14:05:30Z",
+ "updatedAt": "2026-12-14T02:05:50Z",
  "season": 2026,
  "week": 14,
  "team": {
@@ -191,7 +191,7 @@
    "home": true,
    "opp": "CHI",
    "oppName": "Chicago Bears",
-   "oppRecord": "10-2",
+   "oppRecord": "11-2",
    "tv": "CBS",
    "venue": "Highmark Stadium",
    "result": null
@@ -203,7 +203,7 @@
    "home": false,
    "opp": "DEN",
    "oppName": "Denver Broncos",
-   "oppRecord": "9-3",
+   "oppRecord": "10-3",
    "tv": "Netflix",
    "venue": "Empower Field at Mile High",
    "result": null
@@ -215,7 +215,7 @@
    "home": false,
    "opp": "MIA",
    "oppName": "Miami Dolphins",
-   "oppRecord": "1-11",
+   "oppRecord": "1-12",
    "tv": "CBS",
    "venue": "Hard Rock Stadium",
    "result": null
@@ -227,7 +227,7 @@
    "home": true,
    "opp": "NYJ",
    "oppName": "New York Jets",
-   "oppRecord": "4-8",
+   "oppRecord": "4-9",
    "tv": null,
    "venue": "Highmark Stadium",
    "result": null

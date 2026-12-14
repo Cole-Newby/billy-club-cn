@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T14:05:30Z",
+ "updatedAt": "2026-12-14T02:05:50Z",
  "note": "Seeds and records: ESPN standings, Dec 13",
  "afc": [
   {
@@ -13,20 +13,20 @@
    "seed": 2,
    "abbr": "DEN",
    "team": "Denver Broncos",
-   "record": "9-3",
+   "record": "10-3",
    "us": false
   },
   {
    "seed": 3,
-   "abbr": "JAX",
-   "team": "Jacksonville Jaguars",
-   "record": "8-4",
+   "abbr": "CIN",
+   "team": "Cincinnati Bengals",
+   "record": "9-4",
    "us": false
   },
   {
    "seed": 4,
-   "abbr": "PIT",
-   "team": "Pittsburgh Steelers",
+   "abbr": "JAX",
+   "team": "Jacksonville Jaguars",
    "record": "8-4",
    "us": false
   },
@@ -34,13 +34,13 @@
    "seed": 5,
    "abbr": "KC",
    "team": "Kansas City Chiefs",
-   "record": "9-3",
+   "record": "9-4",
    "us": false
   },
   {
    "seed": 6,
-   "abbr": "CIN",
-   "team": "Cincinnati Bengals",
+   "abbr": "PIT",
+   "team": "Pittsburgh Steelers",
    "record": "8-4",
    "us": false
   },
@@ -48,7 +48,7 @@
    "seed": 7,
    "abbr": "CLE",
    "team": "Cleveland Browns",
-   "record": "7-5",
+   "record": "8-5",
    "us": false
   },
   {
@@ -62,14 +62,14 @@
    "seed": 9,
    "abbr": "HOU",
    "team": "Houston Texans",
-   "record": "5-7",
+   "record": "5-8",
    "us": false
   },
   {
    "seed": 10,
    "abbr": "LV",
    "team": "Las Vegas Raiders",
-   "record": "5-7",
+   "record": "5-8",
    "us": false
   }
  ],

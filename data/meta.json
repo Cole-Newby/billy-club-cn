@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-13T14:05:59Z",
+ "lastAttempt": "2026-12-14T02:06:14Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-13T14:05:30Z",
+   "updatedAt": "2026-12-14T02:05:50Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-13T14:05:30Z",
+   "updatedAt": "2026-12-14T02:05:50Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-13T14:05:30Z",
+   "updatedAt": "2026-12-14T02:05:50Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-13T14:05:59Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due: no Bills game finished since Sunday AM odds"
   },
   "news": {
-   "updatedAt": "2026-12-12T02:05:55Z",
-   "status": "stale",
-   "note": "No new verified news found; kept Dec 12 threads"
+   "updatedAt": "2026-12-14T02:10:00Z",
+   "status": "fresh",
+   "note": null
   },
   "roster-notes": {
    "updatedAt": "2026-12-12T02:05:55Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-13T14:05:59Z",
- "lastResult": "partial",
- "lastMessage": "Odds re-verified (Lindy's unchanged); ESPN data refreshed",
+ "lastSuccess": "2026-12-14T02:06:14Z",
+ "lastResult": "ok",
+ "lastMessage": "ESPN refresh; Rousseau confirmed inactive at GB",
  "date": "2026-12-13"
 }
