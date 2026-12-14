@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-14T02:05:50Z",
+ "updatedAt": "2026-12-14T14:05:38Z",
  "season": 2026,
- "week": 14,
+ "week": 15,
  "team": {
-  "record": "10-2",
+  "record": "11-2",
   "division": "1st in AFC East",
   "divRecord": "2-2",
   "confRecord": "7-2",
-  "pf": 350,
-  "pa": 244,
-  "streak": "L1",
+  "pf": 390,
+  "pa": 281,
+  "streak": "W1",
   "currentSeed": 1,
   "coach": "Joe Brady"
  },
  "nextGame": {
-  "label": "Week 14",
-  "opponent": "Green Bay Packers",
-  "opp": "GB",
-  "oppRecord": "7-5",
-  "home": false,
-  "kickoff": "2026-12-14T01:20:00Z",
-  "tv": "NBC",
-  "venue": "Lambeau Field"
+  "label": "Week 15",
+  "opponent": "Chicago Bears",
+  "opp": "CHI",
+  "oppRecord": "11-2",
+  "home": true,
+  "kickoff": "2026-12-20T01:20:00Z",
+  "tv": "CBS",
+  "venue": "Highmark Stadium"
  },
  "schedule": [
   {
@@ -179,10 +179,10 @@
    "home": false,
    "opp": "GB",
    "oppName": "Green Bay Packers",
-   "oppRecord": "7-5",
+   "oppRecord": null,
    "tv": "NBC",
    "venue": "Lambeau Field",
-   "result": null
+   "result": "W 40-37"
   },
   {
    "wk": 15,

@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-14T02:06:14Z",
+ "lastAttempt": "2026-12-14T14:06:17Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-14T02:05:50Z",
+   "updatedAt": "2026-12-14T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-14T02:05:50Z",
+   "updatedAt": "2026-12-14T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-14T02:05:50Z",
+   "updatedAt": "2026-12-14T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-13T14:05:59Z",
+   "updatedAt": "2026-12-14T14:05:38Z",
    "status": "fresh",
-   "note": "Not due: no Bills game finished since Sunday AM odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-14T02:10:00Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verified news this run; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-12T02:05:55Z",
    "status": "fresh",
-   "note": null
+   "note": "Week 15 practice reports not yet out; kept notes"
   }
  },
- "lastSuccess": "2026-12-14T02:06:14Z",
+ "lastSuccess": "2026-12-14T14:06:17Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; Rousseau confirmed inactive at GB",
- "date": "2026-12-13"
+ "lastMessage": "Odds refreshed (No. 1 seed 60% to 76%); ESPN data updated",
+ "date": "2026-12-14"
 }

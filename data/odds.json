@@ -1,103 +1,108 @@
 {
-  "updatedAt": "2026-12-13T14:05:59Z",
-  "playoffs": 99.8,
-  "division": 99,
-  "firstSeed": 60,
-  "expectedSeed": 1.7,
+  "updatedAt": "2026-12-14T14:05:38Z",
+  "playoffs": 100,
+  "division": 99.5,
+  "firstSeed": 76,
+  "expectedSeed": 1.4,
   "seedDist": [
     {
-      "pct": 60,
+      "pct": 76,
       "seed": "1"
     },
     {
-      "pct": 24,
+      "pct": 14,
       "seed": "2"
     },
     {
-      "pct": 8,
+      "pct": 5,
       "seed": "3"
     },
     {
-      "pct": 4,
+      "pct": 2.5,
       "seed": "4"
     },
     {
-      "pct": 2.4,
+      "pct": 1.5,
       "seed": "5"
     },
     {
-      "pct": 1,
+      "pct": 0.7,
       "seed": "6"
     },
     {
-      "pct": 0.4,
+      "pct": 0.3,
       "seed": "7"
     },
     {
-      "pct": 0.2,
+      "pct": 0,
       "seed": "Out"
     }
   ],
   "swing": {
-    "game": "Sun at Green Bay",
-    "ifLose": 45,
-    "ifWin": 70,
+    "game": "Sat vs Chicago",
+    "ifLose": 58,
+    "ifWin": 84,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five is unchanged for Buffalo: 60% for the No. 1 seed and near-certain for the playoffs and division at 10-2. Kansas City (18%) and Denver (13%) remain the closest chasers, while New England and Cleveland slipped to about 52% to make the playoffs. Sunday night at Green Bay is the swing game, and Greg Rousseau's knee (no practice Wednesday or Thursday, day to day) is the main health question.",
-  "method": "Lindy's Five simulation (page re-read Dec. 13 AM, through 194 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
+  "take": "Lindy's Five now gives Buffalo a 76% chance at the No. 1 seed, up from 60% on Saturday, after Sunday night's 40-37 win at Green Bay. Denver (15%) is the only real chaser. Next is Saturday's home game against 11-2 Chicago; Greg Rousseau's knee, which kept him out at Green Bay, is the main health question.",
+  "method": "Lindy's Five simulation (page read Dec. 14, through 207 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
   "afc": [
     {
       "abbr": "BUF",
-      "playoffPct": 99.8,
-      "firstSeedPct": 60
+      "playoffPct": 100,
+      "firstSeedPct": 76
+    },
+    {
+      "abbr": "DEN",
+      "playoffPct": 99.5,
+      "firstSeedPct": 15
+    },
+    {
+      "abbr": "JAX",
+      "playoffPct": 99.5,
+      "firstSeedPct": 2
     },
     {
       "abbr": "KC",
       "playoffPct": 99,
-      "firstSeedPct": 18
-    },
-    {
-      "abbr": "DEN",
-      "playoffPct": 99,
-      "firstSeedPct": 13
-    },
-    {
-      "abbr": "JAX",
-      "playoffPct": 99,
-      "firstSeedPct": 5
+      "firstSeedPct": 4
     },
     {
       "abbr": "CIN",
-      "playoffPct": 93,
+      "playoffPct": 98,
       "firstSeedPct": 2
     },
     {
       "abbr": "PIT",
-      "playoffPct": 92,
+      "playoffPct": 91,
       "firstSeedPct": 1
     },
     {
-      "abbr": "NE",
-      "playoffPct": 52,
-      "firstSeedPct": 0
+      "abbr": "CLE",
+      "playoffPct": 67,
+      "firstSeedPct": 0.5
     },
     {
-      "abbr": "CLE",
-      "playoffPct": 52,
+      "abbr": "NE",
+      "playoffPct": 44,
       "firstSeedPct": 0
     },
     {
       "abbr": "HOU",
-      "playoffPct": 8,
+      "playoffPct": 2,
+      "firstSeedPct": 0
+    },
+    {
+      "abbr": "LV",
+      "playoffPct": 0.5,
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "Odds: Lindy's Five, through 194 games (Week 13 results)",
+  "afcNote": "Odds: Lindy's Five, through 207 games (Week 14 results)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 13, still through 194 games: Buffalo unchanged at 60% for the No. 1 seed",
+      "note": "Read Dec. 14, through 207 games: Buffalo 76% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     }
   ]
