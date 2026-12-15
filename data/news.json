@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:10:00Z",
+  "updatedAt": "2026-12-15T02:06:30Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -37,6 +37,81 @@
       "bottomLine": "Out for Green Bay; Bradley Chubb is expected to take on a bigger pass-rush role, and Week 15 is the target return."
     },
     {
+      "player": "Josh Allen",
+      "number": 17,
+      "pos": "QB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 13",
+      "messages": [
+        {
+          "day": "Dec 13",
+          "text": "Went 28-of-34 for 256 yards and four touchdowns in the 40-37 win at Green Bay.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 13",
+          "text": "His 237th regular-season passing TD tied Jim Kelly for the most in Bills history.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 13",
+          "text": "Scored the go-ahead touchdown on a 2-yard quarterback sneak with 21 seconds left, completing a comeback from a 17-point deficit.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+        }
+      ],
+      "bottomLine": "Tied Kelly's franchise mark and won it with a late sneak, a reversal of the failed sneaks in Week 13."
+    },
+    {
+      "player": "James Cook III",
+      "number": 4,
+      "pos": "RB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 13",
+      "messages": [
+        {
+          "day": "Dec 13",
+          "text": "Ran 14 times for 96 yards and a touchdown, and caught 3 passes for 21 yards and a score.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 13",
+          "text": "Has a rushing TD in 12 straight games, tying LaDainian Tomlinson and John Riggins for the longest such streak in a single NFL season.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+        }
+      ],
+      "bottomLine": "The rushing-TD streak is at 12 games and level with the single-season NFL record."
+    },
+    {
+      "player": "Dee Alford",
+      "number": 23,
+      "pos": "CB",
+      "status": "out",
+      "designation": "Out",
+      "updated": "Dec 13",
+      "messages": [
+        {
+          "day": "Dec 13",
+          "text": "The nickel cornerback was shaken up on a tackle attempt early in the second half at Green Bay and left the game.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+        },
+        {
+          "day": "Dec 13",
+          "text": "The team ruled him out with an arm injury; no longer-term timeline was given.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+        }
+      ],
+      "bottomLine": "Left the Green Bay game with an arm injury; his Week 15 availability is unknown until the practice reports."
+    },
+    {
       "player": "O'Cyrus Torrence",
       "number": 64,
       "pos": "G",
@@ -64,86 +139,6 @@
         }
       ],
       "bottomLine": "Back at practice in some capacity after the boot; the participation level isn't confirmed yet."
-    },
-    {
-      "player": "Josh Allen",
-      "number": 17,
-      "pos": "QB",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 6",
-      "messages": [
-        {
-          "day": "Dec 6",
-          "text": "Went 18-of-31 for 217 yards and 2 TDs and led Buffalo with 70 rushing yards on 8 carries in the 26-24 loss at New England.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 6",
-          "text": "Stopped twice on QB sneaks from the 1-yard line, turning the ball over on downs. Said \"Just didn't get a good enough push on my end.\"",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
-        }
-      ],
-      "bottomLine": "Big yardage day, but the failed goal-line sneaks decided a one-score loss."
-    },
-    {
-      "player": "James Cook III",
-      "number": 4,
-      "pos": "RB",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 6",
-      "messages": [
-        {
-          "day": "Dec 6",
-          "text": "Ran 15 times for 53 yards, with only 21 yards in the first half.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 6",
-          "text": "His 5-yard TD run gave Buffalo a 24-23 lead with 11:27 left in the fourth quarter. It was his 11th straight game with a rushing TD.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-        }
-      ],
-      "bottomLine": "The rushing-TD streak is at 11 games, but the run game was quiet early."
-    },
-    {
-      "player": "Dalton Kincaid",
-      "number": 86,
-      "pos": "TE",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 6",
-      "messages": [
-        {
-          "day": "Dec 6",
-          "text": "Caught a 7-yard TD for Buffalo's first points of the second half.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-        }
-      ],
-      "bottomLine": "Played and scored; no injury was mentioned in the team's recap."
-    },
-    {
-      "player": "Ed Oliver",
-      "number": 91,
-      "pos": "DT",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 6",
-      "messages": [
-        {
-          "day": "Dec 6",
-          "text": "Had 1.5 sacks as Buffalo recorded six against New England.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-        }
-      ],
-      "bottomLine": "The pass rush got home six times, but it didn't prevent the loss."
     }
   ],
   "sources": [
@@ -190,6 +185,16 @@
     {
       "label": "BuffaloBills.com: Bills inactives at Packers (Week 14)",
       "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
+    },
+    {
+      "label": "BuffaloBills.com: Bills 40, Packers 37 recap",
+      "note": "Dec. 13",
+      "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+    },
+    {
+      "label": "BuffaloBills.com: Injury update on Dee Alford",
+      "note": "Dec. 13",
+      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
     }
   ]
 }

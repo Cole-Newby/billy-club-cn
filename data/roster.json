@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T14:05:38Z",
+ "updatedAt": "2026-12-15T02:05:43Z",
  "players": [
   {
    "number": 17,
@@ -27,16 +27,14 @@
    "name": "Skyler Bell",
    "pos": "WR",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 74,
    "name": "Jude Bowry",
    "pos": "OT",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 79,
@@ -176,8 +174,8 @@
    "name": "Dee Alford",
    "pos": "CB",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 44,
@@ -296,16 +294,14 @@
    "name": "Landon Jackson",
    "pos": "DE",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 29,
    "name": "Jalon Kilgore",
    "pos": "S",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 91,

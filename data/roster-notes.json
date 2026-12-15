@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:05:55Z",
+  "updatedAt": "2026-12-15T02:06:30Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -95,6 +95,14 @@
       "url": "https://www.buffalobills.com/team/injury-report/",
       "asOf": "2026-12-04",
       "injury": "Non-football injury"
+    },
+    {
+      "name": "Dee Alford",
+      "note": "Left Week 14 game at Green Bay with arm injury; ruled out for the rest of the game",
+      "source": "BuffaloBills.com",
+      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford",
+      "asOf": "2026-12-13",
+      "injury": "Arm"
     }
   ]
 }

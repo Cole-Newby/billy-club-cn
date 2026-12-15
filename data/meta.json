@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-14T14:06:17Z",
+ "lastAttempt": "2026-12-15T02:06:35Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-14T14:05:38Z",
+   "updatedAt": "2026-12-15T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-14T14:05:38Z",
+   "updatedAt": "2026-12-15T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-14T14:05:38Z",
+   "updatedAt": "2026-12-15T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-14T14:05:38Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept Dec 14 odds"
   },
   "news": {
-   "updatedAt": "2026-12-14T02:10:00Z",
+   "updatedAt": "2026-12-15T02:06:30Z",
    "status": "fresh",
-   "note": "No new verified news this run; kept previous threads"
+   "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-12T02:05:55Z",
+   "updatedAt": "2026-12-15T02:06:30Z",
    "status": "fresh",
-   "note": "Week 15 practice reports not yet out; kept notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-14T14:06:17Z",
+ "lastSuccess": "2026-12-15T02:06:35Z",
  "lastResult": "ok",
- "lastMessage": "Odds refreshed (No. 1 seed 60% to 76%); ESPN data updated",
+ "lastMessage": "Week 14 recap news (Allen, Cook, Alford), Alford injury note; odds kept (updated after the game)",
  "date": "2026-12-14"
 }
