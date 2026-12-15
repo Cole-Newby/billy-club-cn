@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-15T02:06:35Z",
+ "lastAttempt": "2026-12-15T14:06:24Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-15T02:05:43Z",
+   "updatedAt": "2026-12-15T14:05:50Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-15T02:05:43Z",
+   "updatedAt": "2026-12-15T14:05:50Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-15T02:05:43Z",
+   "updatedAt": "2026-12-15T14:05:50Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-14T14:05:38Z",
+   "updatedAt": "2026-12-15T14:05:50Z",
    "status": "fresh",
-   "note": "Not due on PM run; kept Dec 14 odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-15T02:06:30Z",
    "status": "fresh",
-   "note": null
+   "note": "No new Bills news found since last update; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-15T02:06:30Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-15T02:06:35Z",
+ "lastSuccess": "2026-12-15T14:06:24Z",
  "lastResult": "ok",
- "lastMessage": "Week 14 recap news (Allen, Cook, Alford), Alford injury note; odds kept (updated after the game)",
- "date": "2026-12-14"
+ "lastMessage": "Odds refreshed from Lindy's Five (No. 1 seed 76% to 75%); ESPN data updated; no new news",
+ "date": "2026-12-15"
 }

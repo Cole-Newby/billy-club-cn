@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T02:05:43Z",
- "note": "Seeds and records: ESPN standings, Dec 14",
+ "updatedAt": "2026-12-15T14:05:50Z",
+ "note": "Seeds and records: ESPN standings, Dec 15",
  "afc": [
   {
    "seed": 1,
@@ -18,16 +18,16 @@
   },
   {
    "seed": 3,
-   "abbr": "CIN",
-   "team": "Cincinnati Bengals",
+   "abbr": "JAX",
+   "team": "Jacksonville Jaguars",
    "record": "9-4",
    "us": false
   },
   {
    "seed": 4,
-   "abbr": "JAX",
-   "team": "Jacksonville Jaguars",
-   "record": "8-4",
+   "abbr": "CIN",
+   "team": "Cincinnati Bengals",
+   "record": "9-4",
    "us": false
   },
   {
@@ -39,15 +39,15 @@
   },
   {
    "seed": 6,
-   "abbr": "PIT",
-   "team": "Pittsburgh Steelers",
-   "record": "8-4",
+   "abbr": "CLE",
+   "team": "Cleveland Browns",
+   "record": "8-5",
    "us": false
   },
   {
    "seed": 7,
-   "abbr": "CLE",
-   "team": "Cleveland Browns",
+   "abbr": "PIT",
+   "team": "Pittsburgh Steelers",
    "record": "8-5",
    "us": false
   },
