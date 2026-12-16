@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:06:30Z",
+  "updatedAt": "2026-12-16T14:05:38Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -56,13 +56,13 @@
     },
     {
       "name": "Greg Rousseau",
-      "note": "Has not practiced this week; ruled out for Sunday at Green Bay, not traveling. Brady hopes he returns for Week 15 vs. Bears",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
-      "asOf": "2026-12-11",
+      "note": "Limited in Tuesday's walkthrough after missing Week 14; trending toward a return for Saturday vs. Chicago (Wednesday report pending)",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice",
+      "asOf": "2026-12-15",
       "injury": "Knee",
-      "status": "out",
-      "designation": "Out"
+      "status": "questionable",
+      "designation": "Questionable"
     },
     {
       "name": "Christian Benford",

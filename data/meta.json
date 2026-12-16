@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-16T02:06:15Z",
+ "lastAttempt": "2026-12-16T14:06:31Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-16T02:05:33Z",
+   "updatedAt": "2026-12-16T14:05:39Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-16T02:05:33Z",
+   "updatedAt": "2026-12-16T14:05:39Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-16T02:05:33Z",
+   "updatedAt": "2026-12-16T14:05:39Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-15T14:05:50Z",
+   "updatedAt": "2026-12-16T14:05:38Z",
    "status": "fresh",
-   "note": "Not due: no Bills game since last update"
+   "note": null
   },
   "news": {
-   "updatedAt": "2026-12-16T02:10:00Z",
+   "updatedAt": "2026-12-16T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-15T02:06:30Z",
+   "updatedAt": "2026-12-16T14:05:38Z",
    "status": "fresh",
-   "note": "Not due: practice reports start Wednesday"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-16T02:06:15Z",
+ "lastSuccess": "2026-12-16T14:06:31Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; Alford to IR in news",
- "date": "2026-12-15"
+ "lastMessage": "No. 1 seed odds 75% to 71% (Lindy's + NGS); Rousseau limited in Tuesday walkthrough",
+ "date": "2026-12-16"
 }

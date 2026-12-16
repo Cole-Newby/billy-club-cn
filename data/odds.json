@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-15T14:05:50Z",
-  "playoffs": 100,
+  "updatedAt": "2026-12-16T14:05:38Z",
+  "playoffs": 99.5,
   "division": 99.5,
-  "firstSeed": 75,
+  "firstSeed": 71,
   "expectedSeed": 1.5,
   "seedDist": [
     {
-      "pct": 75,
+      "pct": 71,
       "seed": "1"
     },
     {
-      "pct": 14,
+      "pct": 16,
       "seed": "2"
     },
     {
-      "pct": 5,
+      "pct": 6,
       "seed": "3"
     },
     {
@@ -22,7 +22,7 @@
       "seed": "4"
     },
     {
-      "pct": 1.5,
+      "pct": 2,
       "seed": "5"
     },
     {
@@ -34,18 +34,18 @@
       "seed": "7"
     },
     {
-      "pct": 0,
+      "pct": 0.5,
       "seed": "Out"
     }
   ],
   "swing": {
     "game": "Sat vs Chicago",
-    "ifLose": 57,
-    "ifWin": 83,
+    "ifLose": 54,
+    "ifWin": 79,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five has Buffalo at 75% for the No. 1 seed, essentially unchanged from Sunday's 76% now that Monday's game is in the model. Denver (15%) is still the only real chaser. Saturday's home game against 11-2 Chicago is the next swing, and Greg Rousseau's knee is the main health question; the Bills hope he returns but no Week 15 practice report was available yet.",
-  "method": "Lindy's Five simulation (page read Dec. 15, through 208 games) supplies the playoff, division and No. 1 seed figures. The full seed distribution, expected seed and the win/lose swing are Claude's estimates built on that model; no other model was checked this run.",
+  "take": "Buffalo's No. 1 seed chance is about 71%, a blend of Lindy's Five (75%, unchanged) and Next Gen Stats (67%, as reported by SI). Denver (15% in Lindy's) is still the main chaser, and the Bills visit the Broncos on Christmas Day. Saturday's home game against 11-2 Chicago is the next swing; Greg Rousseau was limited in Tuesday's walkthrough, which keeps his return alive.",
+  "method": "Blend of Lindy's Five (page read Dec. 16, through 208 games: 75% No. 1 seed) and Next Gen Stats via SI.com (67%, article read Dec. 16; NFL.com's own page not reached), nudged to 71%. Playoff/division figures are Lindy's (>99%). The full seed distribution, expected seed and win/lose swing are Claude's estimates; no ESPN FPI or market odds were checked.",
   "afc": [
     {
       "abbr": "BUF",
@@ -98,12 +98,17 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "Odds: Lindy's Five, through 208 games (Week 14 results)",
+  "afcNote": "AFC odds: Lindy's Five, through 208 games (Week 14 results)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Read Dec. 15, through 208 games: Buffalo 75% for the No. 1 seed",
+      "note": "Read Dec. 16, through 208 games: Buffalo 75% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
+    },
+    {
+      "label": "SI.com: AFC playoff picture, Week 15",
+      "note": "Read Dec. 16, cites Next Gen Stats: 67% for the No. 1 seed",
+      "url": "https://www.si.com/nfl/bills/onsi/afc-playoff-picture-week-15-presents-clear-path-for-buffalo-bills-to-secure-no-1-seed"
     }
   ]
 }

@@ -1,20 +1,14 @@
 {
-  "updatedAt": "2026-12-16T02:10:00Z",
+  "updatedAt": "2026-12-16T14:05:38Z",
   "threads": [
     {
       "player": "Greg Rousseau",
       "number": 15,
       "pos": "LB",
-      "status": "out",
-      "designation": "Out",
-      "updated": "Dec 13",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 15",
       "messages": [
-        {
-          "day": "Dec 9",
-          "text": "Did not practice Wednesday and was the only Bill who sat out; coach Joe Brady gave no timeline and said the team will reassess Thursday.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
-        },
         {
           "day": "Dec 10",
           "text": "Did not practice again Thursday, his second straight missed session; Brady called him \"day to day.\" The final report comes Friday.",
@@ -32,9 +26,15 @@
           "text": "Listed among the Bills' inactives for Sunday night at Green Bay, as expected after Friday's ruling.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
+        },
+        {
+          "day": "Dec 15",
+          "text": "Limited in Tuesday's walkthrough, per NBC Sports, which expects him back in the pass-rush rotation for Week 15 vs. Chicago.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
         }
       ],
-      "bottomLine": "Out for Green Bay; Bradley Chubb is expected to take on a bigger pass-rush role, and Week 15 is the target return."
+      "bottomLine": "Limited in Tuesday's walkthrough and trending toward a return; Wednesday's full practice report is the next check."
     },
     {
       "player": "Josh Allen",
@@ -149,11 +149,6 @@
   ],
   "sources": [
     {
-      "label": "BuffaloBills.com: Patriots 26, Bills 24 recap",
-      "note": "Dec. 6",
-      "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-    },
-    {
       "label": "BuffaloBills.com: Bills reflect on second loss to the Patriots",
       "note": "Dec. 6",
       "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
@@ -206,6 +201,11 @@
       "label": "BuffaloBills.com: Couch signed, Alford placed on IR",
       "note": "Dec. 15",
       "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
+    },
+    {
+      "label": "NBC Sports: Rousseau returns to practice",
+      "note": "Dec. 15",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
     }
   ]
 }
