@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-15T14:06:24Z",
+ "lastAttempt": "2026-12-16T02:06:15Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-15T14:05:50Z",
+   "updatedAt": "2026-12-16T02:05:33Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-15T14:05:50Z",
+   "updatedAt": "2026-12-16T02:05:33Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-15T14:05:50Z",
+   "updatedAt": "2026-12-16T02:05:33Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-15T14:05:50Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due: no Bills game since last update"
   },
   "news": {
-   "updatedAt": "2026-12-15T02:06:30Z",
+   "updatedAt": "2026-12-16T02:10:00Z",
    "status": "fresh",
-   "note": "No new Bills news found since last update; kept previous threads"
+   "note": null
   },
   "roster-notes": {
    "updatedAt": "2026-12-15T02:06:30Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due: practice reports start Wednesday"
   }
  },
- "lastSuccess": "2026-12-15T14:06:24Z",
+ "lastSuccess": "2026-12-16T02:06:15Z",
  "lastResult": "ok",
- "lastMessage": "Odds refreshed from Lindy's Five (No. 1 seed 76% to 75%); ESPN data updated; no new news",
+ "lastMessage": "ESPN refresh; Alford to IR in news",
  "date": "2026-12-15"
 }

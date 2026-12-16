@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:06:30Z",
+  "updatedAt": "2026-12-16T02:10:00Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -93,8 +93,8 @@
       "number": 23,
       "pos": "CB",
       "status": "out",
-      "designation": "Out",
-      "updated": "Dec 13",
+      "designation": "IR",
+      "updated": "Dec 15",
       "messages": [
         {
           "day": "Dec 13",
@@ -107,9 +107,15 @@
           "text": "The team ruled him out with an arm injury; no longer-term timeline was given.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+        },
+        {
+          "day": "Dec 15",
+          "text": "Placed on injured reserve with an arm injury from the Week 14 win; he is out at least four games, which ends his regular season. Te'Cory Couch was signed to the 53-man roster.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
         }
       ],
-      "bottomLine": "Left the Green Bay game with an arm injury; his Week 15 availability is unknown until the practice reports."
+      "bottomLine": "Season over: on IR with an arm injury, with Te'Cory Couch taking his 53-man spot."
     },
     {
       "player": "O'Cyrus Torrence",
@@ -195,6 +201,11 @@
       "label": "BuffaloBills.com: Injury update on Dee Alford",
       "note": "Dec. 13",
       "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+    },
+    {
+      "label": "BuffaloBills.com: Couch signed, Alford placed on IR",
+      "note": "Dec. 15",
+      "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
     }
   ]
 }

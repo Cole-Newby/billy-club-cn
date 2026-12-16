@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:05:50Z",
+ "updatedAt": "2026-12-16T02:05:33Z",
  "players": [
   {
    "number": 17,
@@ -132,7 +132,8 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "unit": "Offense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 66,
@@ -168,14 +169,6 @@
    "pos": "G",
    "unit": "Offense",
    "status": "active"
-  },
-  {
-   "number": 23,
-   "name": "Dee Alford",
-   "pos": "CB",
-   "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
   },
   {
    "number": 44,
@@ -216,6 +209,13 @@
    "number": 9,
    "name": "Bradley Chubb",
    "pos": "LB",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 33,
+   "name": "Te'Cory Couch",
+   "pos": "CB",
    "unit": "Defense",
    "status": "active"
   },
@@ -389,6 +389,14 @@
    "status": "active"
   },
   {
+   "number": 23,
+   "name": "Dee Alford",
+   "pos": "CB",
+   "unit": "Reserve",
+   "status": "out",
+   "designation": "IR"
+  },
+  {
    "number": 92,
    "name": "Zane Durant",
    "pos": "DT",
@@ -435,13 +443,6 @@
    "status": "active"
   },
   {
-   "number": 33,
-   "name": "Te'Cory Couch",
-   "pos": "CB",
-   "unit": "Practice Squad",
-   "status": "active"
-  },
-  {
    "number": 20,
    "name": "Frank Gore Jr.",
    "pos": "RB",
@@ -459,13 +460,6 @@
    "number": 49,
    "name": "Keonta Jenkins",
    "pos": "LB",
-   "unit": "Practice Squad",
-   "status": "active"
-  },
-  {
-   "number": null,
-   "name": "Kader Kohou",
-   "pos": "CB",
    "unit": "Practice Squad",
    "status": "active"
   },
@@ -501,6 +495,13 @@
    "number": 25,
    "name": "Geno Stone",
    "pos": "S",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": null,
+   "name": "Reese Taylor",
+   "pos": "CB",
    "unit": "Practice Squad",
    "status": "active"
   },
