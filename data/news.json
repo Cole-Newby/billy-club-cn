@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:05:38Z",
+  "updatedAt": "2026-12-17T14:05:38Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -7,14 +7,8 @@
       "pos": "LB",
       "status": "questionable",
       "designation": "Questionable",
-      "updated": "Dec 15",
+      "updated": "Dec 16",
       "messages": [
-        {
-          "day": "Dec 10",
-          "text": "Did not practice again Thursday, his second straight missed session; Brady called him \"day to day.\" The final report comes Friday.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
-        },
         {
           "day": "Dec 11",
           "text": "Ruled out for Sunday at Green Bay with the knee injury and is not traveling; Brady hopes he returns for Week 15 vs. Chicago.",
@@ -32,6 +26,12 @@
           "text": "Limited in Tuesday's walkthrough, per NBC Sports, which expects him back in the pass-rush rotation for Week 15 vs. Chicago.",
           "source": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
+        },
+        {
+          "day": "Dec 16",
+          "text": "Limited in Tuesday's walk-through and Wednesday's practice after missing the Week 14 game at Green Bay with a knee injury.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
         }
       ],
       "bottomLine": "Limited in Tuesday's walkthrough and trending toward a return; Wednesday's full practice report is the next check."
@@ -42,7 +42,7 @@
       "pos": "QB",
       "status": "active",
       "designation": null,
-      "updated": "Dec 13",
+      "updated": "Dec 16",
       "messages": [
         {
           "day": "Dec 13",
@@ -61,6 +61,12 @@
           "text": "Scored the go-ahead touchdown on a 2-yard quarterback sneak with 21 seconds left, completing a comeback from a 17-point deficit.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 16",
+          "text": "Named AFC Offensive Player of the Week for Week 14.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
         }
       ],
       "bottomLine": "Tied Kelly's franchise mark and won it with a late sneak, a reversal of the failed sneaks in Week 13."
@@ -206,6 +212,16 @@
       "label": "NBC Sports: Rousseau returns to practice",
       "note": "Dec. 15",
       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
+    },
+    {
+      "label": "BuffaloBills.com: Top storylines, Bills vs. Bears (Week 15)",
+      "note": "Dec. 16",
+      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
+    },
+    {
+      "label": "BuffaloBills.com: Allen AFC Offensive Player of the Week",
+      "note": "Dec. 16 (headline on team news page)",
+      "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
     }
   ]
 }

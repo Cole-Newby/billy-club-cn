@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:05:38Z",
+  "updatedAt": "2026-12-17T14:05:38Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -56,10 +56,10 @@
     },
     {
       "name": "Greg Rousseau",
-      "note": "Limited in Tuesday's walkthrough after missing Week 14; trending toward a return for Saturday vs. Chicago (Wednesday report pending)",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice",
-      "asOf": "2026-12-15",
+      "note": "Limited in Tuesday's walk-through and Wednesday's practice after missing Week 14; hopes to return Saturday vs. Chicago (final report pending)",
+      "source": "BuffaloBills.com",
+      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
+      "asOf": "2026-12-16",
       "injury": "Knee",
       "status": "questionable",
       "designation": "Questionable"
@@ -98,10 +98,10 @@
     },
     {
       "name": "Dee Alford",
-      "note": "Left Week 14 game at Green Bay with arm injury; ruled out for the rest of the game",
+      "note": "Placed on injured reserve Tuesday with an arm injury that reportedly needs surgery; Te'Cory Couch promoted",
       "source": "BuffaloBills.com",
-      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford",
-      "asOf": "2026-12-13",
+      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
+      "asOf": "2026-12-16",
       "injury": "Arm"
     }
   ]
