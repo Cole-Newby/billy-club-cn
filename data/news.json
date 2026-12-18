@@ -1,227 +1,232 @@
 {
-  "updatedAt": "2026-12-17T14:05:38Z",
-  "threads": [
+ "updatedAt": "2026-12-18T02:05:36Z",
+ "threads": [
+  {
+   "player": "Greg Rousseau",
+   "number": 15,
+   "pos": "LB",
+   "status": "questionable",
+   "designation": "Questionable",
+   "updated": "Dec 17",
+   "messages": [
     {
-      "player": "Greg Rousseau",
-      "number": 15,
-      "pos": "LB",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 16",
-      "messages": [
-        {
-          "day": "Dec 11",
-          "text": "Ruled out for Sunday at Green Bay with the knee injury and is not traveling; Brady hopes he returns for Week 15 vs. Chicago.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14"
-        },
-        {
-          "day": "Dec 13",
-          "text": "Listed among the Bills' inactives for Sunday night at Green Bay, as expected after Friday's ruling.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
-        },
-        {
-          "day": "Dec 15",
-          "text": "Limited in Tuesday's walkthrough, per NBC Sports, which expects him back in the pass-rush rotation for Week 15 vs. Chicago.",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
-        },
-        {
-          "day": "Dec 16",
-          "text": "Limited in Tuesday's walk-through and Wednesday's practice after missing the Week 14 game at Green Bay with a knee injury.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
-        }
-      ],
-      "bottomLine": "Limited in Tuesday's walkthrough and trending toward a return; Wednesday's full practice report is the next check."
+     "day": "Dec 13",
+     "text": "Listed among the Bills' inactives for Sunday night at Green Bay, as expected after Friday's ruling.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
     },
     {
-      "player": "Josh Allen",
-      "number": 17,
-      "pos": "QB",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 16",
-      "messages": [
-        {
-          "day": "Dec 13",
-          "text": "Went 28-of-34 for 256 yards and four touchdowns in the 40-37 win at Green Bay.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 13",
-          "text": "His 237th regular-season passing TD tied Jim Kelly for the most in Bills history.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 13",
-          "text": "Scored the go-ahead touchdown on a 2-yard quarterback sneak with 21 seconds left, completing a comeback from a 17-point deficit.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 16",
-          "text": "Named AFC Offensive Player of the Week for Week 14.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
-        }
-      ],
-      "bottomLine": "Tied Kelly's franchise mark and won it with a late sneak, a reversal of the failed sneaks in Week 13."
+     "day": "Dec 15",
+     "text": "Limited in Tuesday's walkthrough, per NBC Sports, which expects him back in the pass-rush rotation for Week 15 vs. Chicago.",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
     },
     {
-      "player": "James Cook III",
-      "number": 4,
-      "pos": "RB",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 13",
-      "messages": [
-        {
-          "day": "Dec 13",
-          "text": "Ran 14 times for 96 yards and a touchdown, and caught 3 passes for 21 yards and a score.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 13",
-          "text": "Has a rushing TD in 12 straight games, tying LaDainian Tomlinson and John Riggins for the longest such streak in a single NFL season.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        }
-      ],
-      "bottomLine": "The rushing-TD streak is at 12 games and level with the single-season NFL record."
+     "day": "Dec 16",
+     "text": "Limited in Tuesday's walk-through and Wednesday's practice after missing the Week 14 game at Green Bay with a knee injury.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
     },
     {
-      "player": "Dee Alford",
-      "number": 23,
-      "pos": "CB",
-      "status": "out",
-      "designation": "IR",
-      "updated": "Dec 15",
-      "messages": [
-        {
-          "day": "Dec 13",
-          "text": "The nickel cornerback was shaken up on a tackle attempt early in the second half at Green Bay and left the game.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
-        },
-        {
-          "day": "Dec 13",
-          "text": "The team ruled him out with an arm injury; no longer-term timeline was given.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
-        },
-        {
-          "day": "Dec 15",
-          "text": "Placed on injured reserve with an arm injury from the Week 14 win; he is out at least four games, which ends his regular season. Te'Cory Couch was signed to the 53-man roster.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
-        }
-      ],
-      "bottomLine": "Season over: on IR with an arm injury, with Te'Cory Couch taking his 53-man spot."
-    },
-    {
-      "player": "O'Cyrus Torrence",
-      "number": 64,
-      "pos": "G",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 9",
-      "messages": [
-        {
-          "day": "Dec 7",
-          "text": "Played all 61 offensive snaps despite an ankle injury dating to the Nov. 15 win over the Jets.",
-          "source": "Yahoo Sports (Democrat and Chronicle)",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-        },
-        {
-          "day": "Dec 7",
-          "text": "Was seen wearing a walking boot on his right foot after the game.",
-          "source": "Yahoo Sports (Democrat and Chronicle)",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-        },
-        {
-          "day": "Dec 9",
-          "text": "Was participating in some capacity at Wednesday's practice, per SI, after the walking boot Sunday.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
-        }
-      ],
-      "bottomLine": "Back at practice in some capacity after the boot; the participation level isn't confirmed yet."
+     "day": "Dec 17",
+     "text": "Limited in Thursday's practice and listed questionable for Saturday vs. Chicago on the official report; the team held its final practice Thursday on the short week.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
     }
-  ],
-  "sources": [
+   ],
+   "bottomLine": "Questionable for Saturday after a limited week; a game-day call after missing Week 14."
+  },
+  {
+   "player": "Josh Allen",
+   "number": 17,
+   "pos": "QB",
+   "status": "active",
+   "designation": null,
+   "updated": "Dec 16",
+   "messages": [
     {
-      "label": "BuffaloBills.com: Bills reflect on second loss to the Patriots",
-      "note": "Dec. 6",
-      "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
+     "day": "Dec 13",
+     "text": "Went 28-of-34 for 256 yards and four touchdowns in the 40-37 win at Green Bay.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
     },
     {
-      "label": "Yahoo Sports: Bills vs. Packers injury update",
-      "note": "Dec. 7",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+     "day": "Dec 13",
+     "text": "His 237th regular-season passing TD tied Jim Kelly for the most in Bills history.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
     },
     {
-      "label": "Yahoo Sports (Heavy): Rousseau injury news",
-      "note": "Dec. 7",
-      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
+     "day": "Dec 13",
+     "text": "Scored the go-ahead touchdown on a 2-yard quarterback sneak with 21 seconds left, completing a comeback from a 17-point deficit.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
     },
     {
-      "label": "Yahoo Sports: Rousseau won't practice Wednesday",
-      "note": "Dec. 9",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
-    },
-    {
-      "label": "SI.com: Week 14 Bills injury news",
-      "note": "Dec. 9",
-      "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
-    },
-    {
-      "label": "Yahoo Sports: Packers-Bills injury report",
-      "note": "Read Dec. 10",
-      "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
-    },
-    {
-      "label": "SI.com: Bills injuries, Week 14",
-      "note": "Read Dec. 10",
-      "url": "https://www.si.com/nfl/bills/onsi/injuries-week-14-bad-news-for-bills-pass-rush-with-tough-road-test-vs-packers-looming"
-    },
-    {
-      "label": "BuffaloBills.com: Bills inactives at Packers (Week 14)",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
-    },
-    {
-      "label": "BuffaloBills.com: Bills 40, Packers 37 recap",
-      "note": "Dec. 13",
-      "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-    },
-    {
-      "label": "BuffaloBills.com: Injury update on Dee Alford",
-      "note": "Dec. 13",
-      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
-    },
-    {
-      "label": "BuffaloBills.com: Couch signed, Alford placed on IR",
-      "note": "Dec. 15",
-      "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
-    },
-    {
-      "label": "NBC Sports: Rousseau returns to practice",
-      "note": "Dec. 15",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
-    },
-    {
-      "label": "BuffaloBills.com: Top storylines, Bills vs. Bears (Week 15)",
-      "note": "Dec. 16",
-      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
-    },
-    {
-      "label": "BuffaloBills.com: Allen AFC Offensive Player of the Week",
-      "note": "Dec. 16 (headline on team news page)",
-      "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
+     "day": "Dec 16",
+     "text": "Named AFC Offensive Player of the Week for Week 14.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
     }
-  ]
+   ],
+   "bottomLine": "Tied Kelly's franchise mark and won it with a late sneak, a reversal of the failed sneaks in Week 13."
+  },
+  {
+   "player": "James Cook III",
+   "number": 4,
+   "pos": "RB",
+   "status": "active",
+   "designation": null,
+   "updated": "Dec 13",
+   "messages": [
+    {
+     "day": "Dec 13",
+     "text": "Ran 14 times for 96 yards and a touchdown, and caught 3 passes for 21 yards and a score.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+    },
+    {
+     "day": "Dec 13",
+     "text": "Has a rushing TD in 12 straight games, tying LaDainian Tomlinson and John Riggins for the longest such streak in a single NFL season.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+    }
+   ],
+   "bottomLine": "The rushing-TD streak is at 12 games and level with the single-season NFL record."
+  },
+  {
+   "player": "Dee Alford",
+   "number": 23,
+   "pos": "CB",
+   "status": "out",
+   "designation": "IR",
+   "updated": "Dec 15",
+   "messages": [
+    {
+     "day": "Dec 13",
+     "text": "The nickel cornerback was shaken up on a tackle attempt early in the second half at Green Bay and left the game.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+    },
+    {
+     "day": "Dec 13",
+     "text": "The team ruled him out with an arm injury; no longer-term timeline was given.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+    },
+    {
+     "day": "Dec 15",
+     "text": "Placed on injured reserve with an arm injury from the Week 14 win; he is out at least four games, which ends his regular season. Te'Cory Couch was signed to the 53-man roster.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
+    }
+   ],
+   "bottomLine": "Season over: on IR with an arm injury, with Te'Cory Couch taking his 53-man spot."
+  },
+  {
+   "player": "O'Cyrus Torrence",
+   "number": 64,
+   "pos": "G",
+   "status": "active",
+   "designation": null,
+   "updated": "Dec 9",
+   "messages": [
+    {
+     "day": "Dec 7",
+     "text": "Played all 61 offensive snaps despite an ankle injury dating to the Nov. 15 win over the Jets.",
+     "source": "Yahoo Sports (Democrat and Chronicle)",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+    },
+    {
+     "day": "Dec 7",
+     "text": "Was seen wearing a walking boot on his right foot after the game.",
+     "source": "Yahoo Sports (Democrat and Chronicle)",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+    },
+    {
+     "day": "Dec 9",
+     "text": "Was participating in some capacity at Wednesday's practice, per SI, after the walking boot Sunday.",
+     "source": "SI.com",
+     "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
+    }
+   ],
+   "bottomLine": "Back at practice in some capacity after the boot; the participation level isn't confirmed yet."
+  }
+ ],
+ "sources": [
+  {
+   "label": "BuffaloBills.com: Bills reflect on second loss to the Patriots",
+   "note": "Dec. 6",
+   "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
+  },
+  {
+   "label": "Yahoo Sports: Bills vs. Packers injury update",
+   "note": "Dec. 7",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+  },
+  {
+   "label": "Yahoo Sports (Heavy): Rousseau injury news",
+   "note": "Dec. 7",
+   "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
+  },
+  {
+   "label": "Yahoo Sports: Rousseau won't practice Wednesday",
+   "note": "Dec. 9",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
+  },
+  {
+   "label": "SI.com: Week 14 Bills injury news",
+   "note": "Dec. 9",
+   "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
+  },
+  {
+   "label": "Yahoo Sports: Packers-Bills injury report",
+   "note": "Read Dec. 10",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
+  },
+  {
+   "label": "SI.com: Bills injuries, Week 14",
+   "note": "Read Dec. 10",
+   "url": "https://www.si.com/nfl/bills/onsi/injuries-week-14-bad-news-for-bills-pass-rush-with-tough-road-test-vs-packers-looming"
+  },
+  {
+   "label": "BuffaloBills.com: Bills inactives at Packers (Week 14)",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
+  },
+  {
+   "label": "BuffaloBills.com: Bills 40, Packers 37 recap",
+   "note": "Dec. 13",
+   "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+  },
+  {
+   "label": "BuffaloBills.com: Injury update on Dee Alford",
+   "note": "Dec. 13",
+   "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
+  },
+  {
+   "label": "BuffaloBills.com: Couch signed, Alford placed on IR",
+   "note": "Dec. 15",
+   "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
+  },
+  {
+   "label": "NBC Sports: Rousseau returns to practice",
+   "note": "Dec. 15",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
+  },
+  {
+   "label": "BuffaloBills.com: Top storylines, Bills vs. Bears (Week 15)",
+   "note": "Dec. 16",
+   "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
+  },
+  {
+   "label": "BuffaloBills.com: Allen AFC Offensive Player of the Week",
+   "note": "Dec. 16 (headline on team news page)",
+   "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
+  },
+  {
+   "label": "BuffaloBills.com: Bills injury report vs. Bears (Week 15)",
+   "note": "Dec. 17",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
+  }
+ ]
 }

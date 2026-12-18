@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:05:38Z",
+ "updatedAt": "2026-12-18T02:05:36Z",
  "players": [
   {
    "number": 17,
@@ -132,8 +132,8 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "unit": "Offense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 66,
@@ -481,6 +481,13 @@
    "number": 72,
    "name": "Phidarian Mathis",
    "pos": "DT",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 31,
+   "name": "Dell Pettus",
+   "pos": "S",
    "unit": "Practice Squad",
    "status": "active"
   },

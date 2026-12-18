@@ -1,108 +1,118 @@
 {
-  "updatedAt": "2026-12-17T14:05:38Z",
-  "notes": [
-    {
-      "name": "James Cook III",
-      "note": "DNP Thu., full Fri.; no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Illness"
-    },
-    {
-      "name": "Dalton Kincaid",
-      "note": "Full practice Wed.-Fri.; no game designation for Week 13",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Thumb, ankle"
-    },
-    {
-      "name": "O'Cyrus Torrence",
-      "note": "Participated in some capacity Wed. (level not specified) after walking boot postgame",
-      "source": "SI.com",
-      "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence",
-      "asOf": "2026-12-09",
-      "injury": "Ankle"
-    },
-    {
-      "name": "Ed Oliver",
-      "note": "Veteran rest day Fri.; no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
-      "asOf": "2026-12-11"
-    },
-    {
-      "name": "T.J. Sanders",
-      "note": "Limited Wed. (shoulder); Week 14 designation not yet set",
-      "source": "SI.com",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-14-bills-packers-only-three-players-listed-but-key-pass-rusher-added",
-      "asOf": "2026-12-10",
-      "injury": "Shoulder"
-    },
-    {
-      "name": "Terrel Bernard",
-      "note": "Veteran rest day Fri.; no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
-      "asOf": "2026-12-11"
-    },
-    {
-      "name": "Bradley Chubb",
-      "note": "Veteran rest day Fri. (limited); no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "name": "Greg Rousseau",
-      "note": "Limited in Tuesday's walk-through and Wednesday's practice after missing Week 14; hopes to return Saturday vs. Chicago (final report pending)",
-      "source": "BuffaloBills.com",
-      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
-      "asOf": "2026-12-16",
-      "injury": "Knee",
-      "status": "questionable",
-      "designation": "Questionable"
-    },
-    {
-      "name": "Christian Benford",
-      "note": "Limited Wed.-Fri.; missed Weeks 11 and 12. Questionable Sun",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Groin"
-    },
-    {
-      "name": "Joshua Palmer",
-      "note": "Placed on IR Nov. 9; won't practice this week (Brady, Dec. 2)",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Hamstring"
-    },
-    {
-      "name": "Ar'maj Reed-Adams",
-      "note": "Placed on IR Nov. 17",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Back"
-    },
-    {
-      "name": "Dorian Strong",
-      "note": "On reserve/NFI since September",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Non-football injury"
-    },
-    {
-      "name": "Dee Alford",
-      "note": "Placed on injured reserve Tuesday with an arm injury that reportedly needs surgery; Te'Cory Couch promoted",
-      "source": "BuffaloBills.com",
-      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
-      "asOf": "2026-12-16",
-      "injury": "Arm"
-    }
-  ]
+ "updatedAt": "2026-12-18T02:05:36Z",
+ "notes": [
+  {
+   "name": "James Cook III",
+   "note": "DNP Thu., full Fri.; no game designation",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Illness"
+  },
+  {
+   "name": "Dalton Kincaid",
+   "note": "Full practice Wed.-Fri.; no game designation for Week 13",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Thumb, ankle"
+  },
+  {
+   "name": "O'Cyrus Torrence",
+   "note": "Participated in some capacity Wed. (level not specified) after walking boot postgame",
+   "source": "SI.com",
+   "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence",
+   "asOf": "2026-12-09",
+   "injury": "Ankle"
+  },
+  {
+   "name": "Ed Oliver",
+   "note": "Veteran rest day Fri.; no game designation",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+   "asOf": "2026-12-11"
+  },
+  {
+   "name": "T.J. Sanders",
+   "note": "Limited Wed. (shoulder); Week 14 designation not yet set",
+   "source": "SI.com",
+   "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-14-bills-packers-only-three-players-listed-but-key-pass-rusher-added",
+   "asOf": "2026-12-10",
+   "injury": "Shoulder"
+  },
+  {
+   "name": "Terrel Bernard",
+   "note": "Veteran rest day Fri.; no game designation",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+   "asOf": "2026-12-11"
+  },
+  {
+   "name": "Bradley Chubb",
+   "note": "Veteran rest day Fri. (limited); no game designation",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04"
+  },
+  {
+   "name": "Greg Rousseau",
+   "note": "Limited in Thursday's final practice of the week (short week); knee; questionable for Saturday vs. Chicago",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15",
+   "asOf": "2026-12-17",
+   "injury": "Knee",
+   "status": "questionable",
+   "designation": "Questionable"
+  },
+  {
+   "name": "Christian Benford",
+   "note": "Limited Wed.-Fri.; missed Weeks 11 and 12. Questionable Sun",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Groin"
+  },
+  {
+   "name": "Joshua Palmer",
+   "note": "Placed on IR Nov. 9; won't practice this week (Brady, Dec. 2)",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Hamstring"
+  },
+  {
+   "name": "Ar'maj Reed-Adams",
+   "note": "Placed on IR Nov. 17",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Back"
+  },
+  {
+   "name": "Dorian Strong",
+   "note": "On reserve/NFI since September",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Non-football injury"
+  },
+  {
+   "name": "Dee Alford",
+   "note": "Placed on injured reserve Tuesday with an arm injury that reportedly needs surgery; Te'Cory Couch promoted",
+   "source": "BuffaloBills.com",
+   "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
+   "asOf": "2026-12-16",
+   "injury": "Arm"
+  },
+  {
+   "name": "Keleki Latu",
+   "note": "Did not practice; ruled out for Saturday vs. Chicago",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15",
+   "asOf": "2026-12-17",
+   "injury": "Thumb",
+   "status": "out",
+   "designation": "Out"
+  }
+ ]
 }

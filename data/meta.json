@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-17T14:06:22Z",
+ "lastAttempt": "2026-12-18T02:06:00Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-17T14:05:38Z",
+   "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-17T14:05:38Z",
+   "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-17T14:05:38Z",
+   "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-17T14:05:38Z",
    "status": "fresh",
-   "note": "Lindy's unchanged; NGS/FPI/markets not re-checked"
+   "note": "Not due on PM run; kept Dec 17 odds"
   },
   "news": {
-   "updatedAt": "2026-12-17T14:05:38Z",
+   "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-17T14:05:38Z",
+   "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
    "note": null
   }
  },
- "lastSuccess": "2026-12-17T14:06:22Z",
+ "lastSuccess": "2026-12-18T02:06:00Z",
  "lastResult": "ok",
- "lastMessage": "Odds re-verified unchanged; Rousseau limited Wed, Alford to IR; news threads updated",
+ "lastMessage": "Week 15 injury report: Rousseau questionable, Latu out; ESPN data refreshed",
  "date": "2026-12-17"
 }
