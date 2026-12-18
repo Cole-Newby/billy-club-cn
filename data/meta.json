@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-18T02:06:00Z",
+ "lastAttempt": "2026-12-18T14:06:44Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-18T02:05:36Z",
+   "updatedAt": "2026-12-18T14:05:54Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-18T02:05:36Z",
+   "updatedAt": "2026-12-18T14:05:54Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-18T02:05:36Z",
+   "updatedAt": "2026-12-18T14:05:54Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-17T14:05:38Z",
+   "updatedAt": "2026-12-18T14:06:44Z",
    "status": "fresh",
-   "note": "Not due on PM run; kept Dec 17 odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verified news since last run; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-18T02:05:36Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-18T02:06:00Z",
+ "lastSuccess": "2026-12-18T14:06:44Z",
  "lastResult": "ok",
- "lastMessage": "Week 15 injury report: Rousseau questionable, Latu out; ESPN data refreshed",
- "date": "2026-12-17"
+ "lastMessage": "Odds updated from Lindy's Five (No. 1 seed 71% to 70%); ESPN data refreshed",
+ "date": "2026-12-18"
 }

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-17T14:05:38Z",
+  "updatedAt": "2026-12-18T14:06:44Z",
   "playoffs": 99.5,
   "division": 99.5,
-  "firstSeed": 71,
+  "firstSeed": 70,
   "expectedSeed": 1.5,
   "seedDist": [
     {
-      "pct": 71,
+      "pct": 70,
       "seed": "1"
     },
     {
-      "pct": 16,
+      "pct": 17,
       "seed": "2"
     },
     {
@@ -40,17 +40,17 @@
   ],
   "swing": {
     "game": "Sat vs Chicago",
-    "ifLose": 54,
-    "ifWin": 79,
+    "ifLose": 53,
+    "ifWin": 78,
     "metric": "No. 1 seed"
   },
-  "take": "Buffalo's No. 1 seed chance is about 71%, a blend of Lindy's Five (75%, unchanged) and Next Gen Stats (67%, as reported by SI). Denver (15% in Lindy's) is still the main chaser, and the Bills visit the Broncos on Christmas Day. Saturday's home game against 11-2 Chicago is the next swing; Greg Rousseau was limited in Tuesday's walkthrough, which keeps his return alive.",
-  "method": "Lindy's Five (re-read Dec. 17, 208 games, unchanged: 75% No. 1 seed) and Next Gen Stats via SI.com (67%, Dec. 16, not re-checked), blended to 71%. Playoff/division figures are Lindy's. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked.",
+  "take": "Buffalo's No. 1 seed chance is about 70%, a blend of Lindy's Five (74%, down a point after its latest update) and Next Gen Stats (67%, as reported by SI on Dec. 16, not re-checked). Denver (15% in Lindy's) is still the main chaser, and the Bills visit the Broncos on Christmas Day. Saturday's home game against 11-2 Chicago is the next swing; Greg Rousseau is questionable after a limited week.",
+  "method": "Lindy's Five (read Dec. 18, 209 games: 74% No. 1 seed, 100% playoffs) and Next Gen Stats via SI.com (67%, Dec. 16, not re-checked), blended to 70%. Playoff/division figures are Lindy's. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked.",
   "afc": [
     {
       "abbr": "BUF",
       "playoffPct": 100,
-      "firstSeedPct": 75
+      "firstSeedPct": 74
     },
     {
       "abbr": "DEN",
@@ -98,11 +98,11 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, through 208 games (Week 14 results)",
+  "afcNote": "AFC odds: Lindy's Five, through 209 games",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Read Dec. 16, through 208 games: Buffalo 75% for the No. 1 seed",
+      "note": "Read Dec. 18, through 209 games: Buffalo 74% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {
