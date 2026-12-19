@@ -8,32 +8,32 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-18T14:06:44Z",
+ "lastAttempt": "2026-12-19T02:06:15Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-18T14:05:54Z",
+   "updatedAt": "2026-12-19T02:05:58Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-18T14:05:54Z",
+   "updatedAt": "2026-12-19T02:05:58Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-18T14:05:54Z",
+   "updatedAt": "2026-12-19T02:05:58Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-18T14:06:44Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept Dec 18 odds"
   },
   "news": {
    "updatedAt": "2026-12-18T02:05:36Z",
    "status": "fresh",
-   "note": "No new verified news since last run; kept previous threads"
+   "note": "No new news found beyond Thursday's final injury report; kept existing threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-18T02:05:36Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-18T14:06:44Z",
+ "lastSuccess": "2026-12-19T02:06:15Z",
  "lastResult": "ok",
- "lastMessage": "Odds updated from Lindy's Five (No. 1 seed 71% to 70%); ESPN data refreshed",
+ "lastMessage": "ESPN data refreshed; odds, news and injury notes unchanged (final Week 15 report already reflected)",
  "date": "2026-12-18"
 }
