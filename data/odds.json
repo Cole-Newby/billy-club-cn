@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:06:44Z",
+  "updatedAt": "2026-12-19T14:20:00Z",
   "playoffs": 99.5,
   "division": 99.5,
   "firstSeed": 70,
@@ -44,8 +44,8 @@
     "ifWin": 78,
     "metric": "No. 1 seed"
   },
-  "take": "Buffalo's No. 1 seed chance is about 70%, a blend of Lindy's Five (74%, down a point after its latest update) and Next Gen Stats (67%, as reported by SI on Dec. 16, not re-checked). Denver (15% in Lindy's) is still the main chaser, and the Bills visit the Broncos on Christmas Day. Saturday's home game against 11-2 Chicago is the next swing; Greg Rousseau is questionable after a limited week.",
-  "method": "Lindy's Five (read Dec. 18, 209 games: 74% No. 1 seed, 100% playoffs) and Next Gen Stats via SI.com (67%, Dec. 16, not re-checked), blended to 70%. Playoff/division figures are Lindy's. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked.",
+  "take": "Buffalo's No. 1 seed chance is about 70%, a blend of Lindy's Five (74%, unchanged on a Dec. 19 re-read) and Next Gen Stats (67%, as reported by SI on Dec. 16, not re-checked). Denver (15% in Lindy's) is still the main chaser, and the Bills visit the Broncos on Christmas Day. Tonight's home game against 11-2 Chicago is the next swing; Greg Rousseau is questionable after a limited week.",
+  "method": "Lindy's Five (re-read Dec. 19; no new games, unchanged, 209 games: 74% No. 1 seed, 100% playoffs) and Next Gen Stats via SI.com (67%, Dec. 16, not re-checked), blended to 70%. Playoff/division figures are Lindy's. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked.",
   "afc": [
     {
       "abbr": "BUF",
@@ -102,7 +102,7 @@
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Read Dec. 18, through 209 games: Buffalo 74% for the No. 1 seed",
+      "note": "Re-read Dec. 19, through 209 games: Buffalo 74% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {

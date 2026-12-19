@@ -126,5 +126,13 @@
   "division": 99.5,
   "firstSeed": 70,
   "expectedSeed": 1.5
+ },
+ {
+  "date": "2026-12-19",
+  "record": "11-2",
+  "playoffs": 99.5,
+  "division": 99.5,
+  "firstSeed": 70,
+  "expectedSeed": 1.5
  }
 ]
