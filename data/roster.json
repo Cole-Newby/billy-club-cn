@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T14:05:41Z",
+ "updatedAt": "2026-12-20T02:05:43Z",
  "players": [
   {
    "number": 17,
@@ -27,14 +27,16 @@
    "name": "Skyler Bell",
    "pos": "WR",
    "unit": "Offense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 74,
    "name": "Jude Bowry",
    "pos": "OT",
    "unit": "Offense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 79,
@@ -294,14 +296,16 @@
    "name": "Landon Jackson",
    "pos": "DE",
    "unit": "Defense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 29,
    "name": "Jalon Kilgore",
    "pos": "S",
    "unit": "Defense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 91,
@@ -322,15 +326,16 @@
    "name": "Greg Rousseau",
    "pos": "LB",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 98,
    "name": "T.J. Sanders",
    "pos": "DT",
    "unit": "Defense",
-   "status": "active"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 56,

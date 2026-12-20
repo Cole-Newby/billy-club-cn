@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-19T14:06:23Z",
+ "lastAttempt": "2026-12-20T02:06:02Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-19T14:05:41Z",
+   "updatedAt": "2026-12-20T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-19T14:05:41Z",
+   "updatedAt": "2026-12-20T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-19T14:05:41Z",
+   "updatedAt": "2026-12-20T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-19T14:20:00Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; game in progress, kept Dec 19 odds"
   },
   "news": {
-   "updatedAt": "2026-12-18T02:05:36Z",
-   "status": "stale",
-   "note": "No new verified news this run; kept Dec. 17 threads"
+   "updatedAt": "2026-12-20T02:08:00Z",
+   "status": "fresh",
+   "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-18T02:05:36Z",
+   "updatedAt": "2026-12-20T02:08:00Z",
    "status": "fresh",
-   "note": "Official report unchanged since Dec. 17; kept notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-19T14:06:23Z",
- "lastResult": "partial",
- "lastMessage": "ESPN refresh; odds re-verified (Lindy's unchanged at 74% No. 1 seed)",
+ "lastSuccess": "2026-12-20T02:06:02Z",
+ "lastResult": "ok",
+ "lastMessage": "Week 15 inactives: Rousseau, Latu, Sanders out vs. CHI; ESPN data refreshed",
  "date": "2026-12-19"
 }
