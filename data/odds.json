@@ -1,81 +1,81 @@
 {
-  "updatedAt": "2026-12-19T14:20:00Z",
-  "playoffs": 99.5,
-  "division": 99.5,
-  "firstSeed": 70,
-  "expectedSeed": 1.5,
+  "updatedAt": "2026-12-20T14:05:31Z",
+  "playoffs": 100,
+  "division": 100,
+  "firstSeed": 86,
+  "expectedSeed": 1.2,
   "seedDist": [
     {
-      "pct": 70,
-      "seed": "1"
+      "seed": "1",
+      "pct": 86
     },
     {
-      "pct": 17,
-      "seed": "2"
+      "seed": "2",
+      "pct": 9
     },
     {
-      "pct": 6,
-      "seed": "3"
+      "seed": "3",
+      "pct": 3
     },
     {
-      "pct": 3,
-      "seed": "4"
+      "seed": "4",
+      "pct": 2
     },
     {
-      "pct": 2,
-      "seed": "5"
+      "seed": "5",
+      "pct": 0
     },
     {
-      "pct": 1,
-      "seed": "6"
+      "seed": "6",
+      "pct": 0
     },
     {
-      "pct": 0.5,
-      "seed": "7"
+      "seed": "7",
+      "pct": 0
     },
     {
-      "pct": 0.5,
-      "seed": "Out"
+      "seed": "Out",
+      "pct": 0
     }
   ],
   "swing": {
-    "game": "Sat vs Chicago",
-    "ifLose": 53,
-    "ifWin": 78,
+    "game": "Fri at Denver",
+    "ifWin": 95,
+    "ifLose": 70,
     "metric": "No. 1 seed"
   },
-  "take": "Buffalo's No. 1 seed chance is about 70%, a blend of Lindy's Five (74%, unchanged on a Dec. 19 re-read) and Next Gen Stats (67%, as reported by SI on Dec. 16, not re-checked). Denver (15% in Lindy's) is still the main chaser, and the Bills visit the Broncos on Christmas Day. Tonight's home game against 11-2 Chicago is the next swing; Greg Rousseau is questionable after a limited week.",
-  "method": "Lindy's Five (re-read Dec. 19; no new games, unchanged, 209 games: 74% No. 1 seed, 100% playoffs) and Next Gen Stats via SI.com (67%, Dec. 16, not re-checked), blended to 70%. Playoff/division figures are Lindy's. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked.",
+  "take": "Buffalo's No. 1 seed chance rose to about 86% after Saturday's 34-28 win over Chicago, which also clinched the AFC East, per Lindy's Five. Denver (9%) is the only real chaser, and the Bills visit the Broncos on Christmas Day, the next big swing. Greg Rousseau, T.J. Sanders and Landon Jackson (concussion) are the injuries to watch.",
+  "method": "Lindy's Five (read Dec. 20, through 211 games, after the Bears game): 86% No. 1 seed, 100% playoffs and division. The Next Gen Stats figure (67%) predates Saturday's game, so it was not blended in. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked. 'Out' is 0 because the division is clinched.",
   "afc": [
     {
       "abbr": "BUF",
       "playoffPct": 100,
-      "firstSeedPct": 74
+      "firstSeedPct": 86
     },
     {
       "abbr": "DEN",
       "playoffPct": 99.5,
-      "firstSeedPct": 15
+      "firstSeedPct": 9
     },
     {
       "abbr": "JAX",
       "playoffPct": 99.5,
-      "firstSeedPct": 5
+      "firstSeedPct": 2
     },
     {
       "abbr": "KC",
       "playoffPct": 99,
-      "firstSeedPct": 4
+      "firstSeedPct": 1
     },
     {
       "abbr": "CIN",
       "playoffPct": 98,
-      "firstSeedPct": 2
+      "firstSeedPct": 1
     },
     {
       "abbr": "PIT",
       "playoffPct": 87,
-      "firstSeedPct": 0
+      "firstSeedPct": 0.5
     },
     {
       "abbr": "CLE",
@@ -84,7 +84,7 @@
     },
     {
       "abbr": "NE",
-      "playoffPct": 47,
+      "playoffPct": 46,
       "firstSeedPct": 0
     },
     {
@@ -98,17 +98,17 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, through 209 games",
+  "afcNote": "AFC odds: Lindy's Five, through 211 games (rounded; '>99%' shown as 99.5, '<1%' as 0.5)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 19, through 209 games: Buffalo 74% for the No. 1 seed",
+      "note": "Read Dec. 20, through 211 games: Buffalo 86% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {
-      "label": "SI.com: AFC playoff picture, Week 15",
-      "note": "Read Dec. 16, cites Next Gen Stats: 67% for the No. 1 seed",
-      "url": "https://www.si.com/nfl/bills/onsi/afc-playoff-picture-week-15-presents-clear-path-for-buffalo-bills-to-secure-no-1-seed"
+      "label": "BuffaloBills.com: Bills clinch 2026 AFC East title",
+      "note": "Headline seen Dec. 20",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title"
     }
   ]
 }

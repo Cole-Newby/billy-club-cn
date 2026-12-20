@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-20T02:05:43Z",
+ "updatedAt": "2026-12-20T14:05:31Z",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "team": {
-  "record": "11-2",
+  "record": "12-2",
   "division": "1st in AFC East",
   "divRecord": "2-2",
   "confRecord": "7-2",
-  "pf": 390,
-  "pa": 281,
-  "streak": "W1",
+  "pf": 424,
+  "pa": 309,
+  "streak": "W2",
   "currentSeed": 1,
   "coach": "Joe Brady"
  },
  "nextGame": {
-  "label": "Week 15",
-  "opponent": "Chicago Bears",
-  "opp": "CHI",
-  "oppRecord": "11-2",
-  "home": true,
-  "kickoff": "2026-12-20T01:20:00Z",
-  "tv": "CBS",
-  "venue": "Highmark Stadium"
+  "label": "Week 16",
+  "opponent": "Denver Broncos",
+  "opp": "DEN",
+  "oppRecord": "10-3",
+  "home": false,
+  "kickoff": "2026-12-25T21:30:00Z",
+  "tv": "Netflix",
+  "venue": "Empower Field at Mile High"
  },
  "schedule": [
   {
@@ -191,10 +191,10 @@
    "home": true,
    "opp": "CHI",
    "oppName": "Chicago Bears",
-   "oppRecord": "11-2",
+   "oppRecord": null,
    "tv": "CBS",
    "venue": "Highmark Stadium",
-   "result": null
+   "result": "W 34-28"
   },
   {
    "wk": 16,

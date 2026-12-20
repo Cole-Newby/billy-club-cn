@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:08:00Z",
+  "updatedAt": "2026-12-20T14:05:31Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -113,6 +113,14 @@
       "injury": "Thumb",
       "status": "out",
       "designation": "Out"
+    },
+    {
+      "name": "Landon Jackson",
+      "note": "Left Saturday's game vs. Chicago on the opening drive; downgraded to out (concussion)",
+      "source": "BuffaloBills.com",
+      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson",
+      "asOf": "2026-12-19",
+      "injury": "Concussion"
     }
   ]
 }

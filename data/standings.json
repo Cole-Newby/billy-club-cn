@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-20T02:05:43Z",
- "note": "Seeds and records: ESPN standings, Dec 19",
+ "updatedAt": "2026-12-20T14:05:31Z",
+ "note": "Seeds and records: ESPN standings, Dec 20",
  "afc": [
   {
    "seed": 1,
    "abbr": "BUF",
    "team": "Buffalo Bills",
-   "record": "11-2",
+   "record": "12-2",
    "us": true
   },
   {

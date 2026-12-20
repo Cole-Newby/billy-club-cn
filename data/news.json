@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:08:00Z",
+  "updatedAt": "2026-12-20T14:05:31Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -42,34 +42,22 @@
       "pos": "QB",
       "status": "active",
       "designation": null,
-      "updated": "Dec 16",
+      "updated": "Dec 19",
       "messages": [
         {
-          "day": "Dec 13",
-          "text": "Went 28-of-34 for 256 yards and four touchdowns in the 40-37 win at Green Bay.",
+          "day": "Dec 19",
+          "text": "Went 17-of-28 for 296 yards and four touchdowns in the 34-28 win over Chicago, adding 47 rushing yards.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
         },
         {
-          "day": "Dec 13",
-          "text": "His 237th regular-season passing TD tied Jim Kelly for the most in Bills history.",
+          "day": "Dec 19",
+          "text": "Passed Jim Kelly for the most completions in Bills history (2,875).",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 13",
-          "text": "Scored the go-ahead touchdown on a 2-yard quarterback sneak with 21 seconds left, completing a comeback from a 17-point deficit.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 16",
-          "text": "Named AFC Offensive Player of the Week for Week 14.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
+          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
         }
       ],
-      "bottomLine": "Tied Kelly's franchise mark and won it with a late sneak, a reversal of the failed sneaks in Week 13."
+      "bottomLine": "Four touchdowns and another franchise mark in the win that clinched the AFC East."
     },
     {
       "player": "James Cook III",
@@ -77,22 +65,16 @@
       "pos": "RB",
       "status": "active",
       "designation": null,
-      "updated": "Dec 13",
+      "updated": "Dec 19",
       "messages": [
         {
-          "day": "Dec 13",
-          "text": "Ran 14 times for 96 yards and a touchdown, and caught 3 passes for 21 yards and a score.",
+          "day": "Dec 19",
+          "text": "Ran 20 times for 115 yards, including a 48-yard run, in the win over Chicago.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 13",
-          "text": "Has a rushing TD in 12 straight games, tying LaDainian Tomlinson and John Riggins for the longest such streak in a single NFL season.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
         }
       ],
-      "bottomLine": "The rushing-TD streak is at 12 games and level with the single-season NFL record."
+      "bottomLine": "Topped 100 yards again as Buffalo moved to 12-2."
     },
     {
       "player": "Dee Alford",
@@ -124,33 +106,44 @@
       "bottomLine": "Season over: on IR with an arm injury, with Te'Cory Couch taking his 53-man spot."
     },
     {
-      "player": "O'Cyrus Torrence",
-      "number": 64,
-      "pos": "G",
+      "player": "DJ Moore",
+      "number": 2,
+      "pos": "WR",
       "status": "active",
       "designation": null,
-      "updated": "Dec 9",
+      "updated": "Dec 19",
       "messages": [
         {
-          "day": "Dec 7",
-          "text": "Played all 61 offensive snaps despite an ankle injury dating to the Nov. 15 win over the Jets.",
-          "source": "Yahoo Sports (Democrat and Chronicle)",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+          "day": "Dec 19",
+          "text": "Caught six passes for 113 yards and two touchdowns against Chicago.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
         },
         {
-          "day": "Dec 7",
-          "text": "Was seen wearing a walking boot on his right foot after the game.",
-          "source": "Yahoo Sports (Democrat and Chronicle)",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-        },
-        {
-          "day": "Dec 9",
-          "text": "Was participating in some capacity at Wednesday's practice, per SI, after the walking boot Sunday.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
+          "day": "Dec 19",
+          "text": "Khalil Shakir added five catches for 130 yards and a 36-yard screen touchdown.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
         }
       ],
-      "bottomLine": "Back at practice in some capacity after the boot; the participation level isn't confirmed yet."
+      "bottomLine": "Moore's two scores helped Buffalo rally from a 14-0 deficit."
+    },
+    {
+      "player": "Landon Jackson",
+      "number": 94,
+      "pos": "DE",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 19",
+      "messages": [
+        {
+          "day": "Dec 19",
+          "text": "Shaken up on the opening drive vs. Chicago and downgraded to out with a concussion.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
+        }
+      ],
+      "bottomLine": "Concussion protocol is the thing to watch before the Denver game."
     }
   ],
   "sources": [
@@ -232,6 +225,16 @@
       "label": "BuffaloBills.com: Bills inactives vs. Bears (Week 15)",
       "note": "Dec. 19",
       "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
+    },
+    {
+      "label": "BuffaloBills.com: Bills 34, Bears 28 recap",
+      "note": "Dec. 19",
+      "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+    },
+    {
+      "label": "BuffaloBills.com: Injury update on Landon Jackson",
+      "note": "Dec. 19",
+      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
     }
   ]
 }

@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-20T02:06:02Z",
+ "lastAttempt": "2026-12-20T14:06:36Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-20T02:05:43Z",
+   "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-20T02:05:43Z",
+   "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-20T02:05:43Z",
+   "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-19T14:20:00Z",
+   "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
-   "note": "Not due on PM run; game in progress, kept Dec 19 odds"
+   "note": "Seed distribution and swing are estimates; NGS/FPI/markets not checked"
   },
   "news": {
-   "updatedAt": "2026-12-20T02:08:00Z",
+   "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
    "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-20T02:08:00Z",
+   "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
    "note": null
   }
  },
- "lastSuccess": "2026-12-20T02:06:02Z",
+ "lastSuccess": "2026-12-20T14:06:36Z",
  "lastResult": "ok",
- "lastMessage": "Week 15 inactives: Rousseau, Latu, Sanders out vs. CHI; ESPN data refreshed",
- "date": "2026-12-19"
+ "lastMessage": "Odds updated after Bears win (No. 1 seed 70% to 86%), Jackson concussion note, news refreshed",
+ "date": "2026-12-20"
 }
