@@ -8,30 +8,30 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-20T14:06:36Z",
+ "lastAttempt": "2026-12-21T02:06:05Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-20T14:05:31Z",
+   "updatedAt": "2026-12-21T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-20T14:05:31Z",
+   "updatedAt": "2026-12-21T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-20T14:05:31Z",
+   "updatedAt": "2026-12-21T02:05:36Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
-   "note": "Seed distribution and swing are estimates; NGS/FPI/markets not checked"
+   "note": "Not due on PM run; kept earlier odds"
   },
   "news": {
-   "updatedAt": "2026-12-20T14:05:31Z",
+   "updatedAt": "2026-12-21T02:08:00Z",
    "status": "fresh",
    "note": null
   },
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-20T14:06:36Z",
+ "lastSuccess": "2026-12-21T02:06:05Z",
  "lastResult": "ok",
- "lastMessage": "Odds updated after Bears win (No. 1 seed 70% to 86%), Jackson concussion note, news refreshed",
+ "lastMessage": "ESPN refresh; news updated with Dec 20 coaching notes (Rousseau, Cook)",
  "date": "2026-12-20"
 }

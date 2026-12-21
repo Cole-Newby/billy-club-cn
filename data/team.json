@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:05:31Z",
+ "updatedAt": "2026-12-21T02:05:36Z",
  "season": 2026,
  "week": 16,
  "team": {
@@ -17,7 +17,7 @@
   "label": "Week 16",
   "opponent": "Denver Broncos",
   "opp": "DEN",
-  "oppRecord": "10-3",
+  "oppRecord": "11-3",
   "home": false,
   "kickoff": "2026-12-25T21:30:00Z",
   "tv": "Netflix",
@@ -203,7 +203,7 @@
    "home": false,
    "opp": "DEN",
    "oppName": "Denver Broncos",
-   "oppRecord": "10-3",
+   "oppRecord": "11-3",
    "tv": "Netflix",
    "venue": "Empower Field at Mile High",
    "result": null
@@ -215,7 +215,7 @@
    "home": false,
    "opp": "MIA",
    "oppName": "Miami Dolphins",
-   "oppRecord": "1-12",
+   "oppRecord": "1-13",
    "tv": "CBS",
    "venue": "Hard Rock Stadium",
    "result": null
@@ -227,7 +227,7 @@
    "home": true,
    "opp": "NYJ",
    "oppName": "New York Jets",
-   "oppRecord": "4-9",
+   "oppRecord": "5-9",
    "tv": null,
    "venue": "Highmark Stadium",
    "result": null

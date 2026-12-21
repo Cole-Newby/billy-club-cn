@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:05:31Z",
+  "updatedAt": "2026-12-21T02:08:00Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -7,7 +7,7 @@
       "pos": "LB",
       "status": "out",
       "designation": "Out",
-      "updated": "Dec 19",
+      "updated": "Dec 20",
       "messages": [
         {
           "day": "Dec 15",
@@ -32,9 +32,15 @@
           "text": "Listed among the Bills' inactives for Saturday vs. Chicago, his second straight missed game with the knee injury.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
+        },
+        {
+          "day": "Dec 20",
+          "text": "Coach Joe Brady said he was \"close\" for the Bears game; the team aims to have him back for the Christmas Day game at Denver but will take it day by day.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
         }
       ],
-      "bottomLine": "Out for a second straight game with a knee injury after a limited week."
+      "bottomLine": "Out for a second straight game; the team is hopeful he returns at Denver on Dec. 25."
     },
     {
       "player": "Josh Allen",
@@ -65,13 +71,19 @@
       "pos": "RB",
       "status": "active",
       "designation": null,
-      "updated": "Dec 19",
+      "updated": "Dec 20",
       "messages": [
         {
           "day": "Dec 19",
           "text": "Ran 20 times for 115 yards, including a 48-yard run, in the win over Chicago.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 20",
+          "text": "His 12-game touchdown streak ended, one short of the NFL record; he leads the NFL with 1,441 rushing yards and has 13 rushing TDs through 14 games.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
         }
       ],
       "bottomLine": "Topped 100 yards again as Buffalo moved to 12-2."
@@ -235,6 +247,11 @@
       "label": "BuffaloBills.com: Injury update on Landon Jackson",
       "note": "Dec. 19",
       "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
+    },
+    {
+      "label": "BuffaloBills.com: Coaching notes (Rousseau, Brady, Denver)",
+      "note": "Dec. 20",
+      "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
     }
   ]
 }
