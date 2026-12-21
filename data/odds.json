@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-20T14:05:31Z",
+  "updatedAt": "2026-12-21T14:05:32Z",
   "playoffs": 100,
   "division": 100,
-  "firstSeed": 86,
-  "expectedSeed": 1.2,
+  "firstSeed": 82,
+  "expectedSeed": 1.3,
   "seedDist": [
     {
       "seed": "1",
-      "pct": 86
+      "pct": 82
     },
     {
       "seed": "2",
-      "pct": 9
+      "pct": 12
     },
     {
       "seed": "3",
-      "pct": 3
+      "pct": 4
     },
     {
       "seed": "4",
@@ -40,27 +40,27 @@
   ],
   "swing": {
     "game": "Fri at Denver",
-    "ifWin": 95,
-    "ifLose": 70,
+    "ifWin": 94,
+    "ifLose": 66,
     "metric": "No. 1 seed"
   },
-  "take": "Buffalo's No. 1 seed chance rose to about 86% after Saturday's 34-28 win over Chicago, which also clinched the AFC East, per Lindy's Five. Denver (9%) is the only real chaser, and the Bills visit the Broncos on Christmas Day, the next big swing. Greg Rousseau, T.J. Sanders and Landon Jackson (concussion) are the injuries to watch.",
-  "method": "Lindy's Five (read Dec. 20, through 211 games, after the Bears game): 86% No. 1 seed, 100% playoffs and division. The Next Gen Stats figure (67%) predates Saturday's game, so it was not blended in. Seed distribution, expected seed and swing are Claude's estimates; no FPI or markets checked. 'Out' is 0 because the division is clinched.",
+  "take": "Buffalo's No. 1 seed chance slipped to about 82% from 86% in Lindy's Five after Sunday's results; Denver (13%) is the main chaser and hosts the Bills on Christmas Day, the next big swing. Greg Rousseau (knee) is still unconfirmed for that game, with Coach Brady hopeful. Landon Jackson (concussion) and T.J. Sanders are also worth watching.",
+  "method": "Lindy's Five (read Dec. 21, through 223 games): 82% No. 1 seed, 100% playoffs and division. Seed distribution, expected seed and the win/lose swing are Claude's estimates built around that figure; no FPI or markets checked. 'Out' is 0 because the division is clinched.",
   "afc": [
     {
       "abbr": "BUF",
       "playoffPct": 100,
-      "firstSeedPct": 86
+      "firstSeedPct": 82
     },
     {
       "abbr": "DEN",
-      "playoffPct": 99.5,
-      "firstSeedPct": 9
+      "playoffPct": 100,
+      "firstSeedPct": 13
     },
     {
       "abbr": "JAX",
-      "playoffPct": 99.5,
-      "firstSeedPct": 2
+      "playoffPct": 100,
+      "firstSeedPct": 3
     },
     {
       "abbr": "KC",
@@ -69,27 +69,27 @@
     },
     {
       "abbr": "CIN",
-      "playoffPct": 98,
-      "firstSeedPct": 1
+      "playoffPct": 97,
+      "firstSeedPct": 0
     },
     {
       "abbr": "PIT",
-      "playoffPct": 87,
-      "firstSeedPct": 0.5
+      "playoffPct": 89,
+      "firstSeedPct": 0
     },
     {
       "abbr": "CLE",
-      "playoffPct": 68,
+      "playoffPct": 58,
       "firstSeedPct": 0
     },
     {
       "abbr": "NE",
-      "playoffPct": 46,
+      "playoffPct": 57,
       "firstSeedPct": 0
     },
     {
       "abbr": "HOU",
-      "playoffPct": 2,
+      "playoffPct": 0.5,
       "firstSeedPct": 0
     },
     {
@@ -98,11 +98,11 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, through 211 games (rounded; '>99%' shown as 99.5, '<1%' as 0.5)",
+  "afcNote": "AFC odds: Lindy's Five, through 223 games (rounded; '<1%' shown as 0.5)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Read Dec. 20, through 211 games: Buffalo 86% for the No. 1 seed",
+      "note": "Read Dec. 21, through 223 games: Buffalo 82% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {
