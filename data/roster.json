@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:05:39Z",
+ "updatedAt": "2026-12-22T14:05:48Z",
  "players": [
   {
    "number": 17,
@@ -132,8 +132,8 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 66,
@@ -323,8 +323,8 @@
    "name": "Greg Rousseau",
    "pos": "LB",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 98,
