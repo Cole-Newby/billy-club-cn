@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:05:32Z",
+ "updatedAt": "2026-12-22T02:05:39Z",
  "players": [
   {
    "number": 17,
@@ -27,16 +27,14 @@
    "name": "Skyler Bell",
    "pos": "WR",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 74,
    "name": "Jude Bowry",
    "pos": "OT",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 79,
@@ -304,8 +302,7 @@
    "name": "Jalon Kilgore",
    "pos": "S",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 91,
@@ -334,8 +331,7 @@
    "name": "T.J. Sanders",
    "pos": "DT",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 56,
@@ -355,13 +351,6 @@
    "number": 96,
    "name": "Deone Walker",
    "pos": "DT",
-   "unit": "Defense",
-   "status": "active"
-  },
-  {
-   "number": 27,
-   "name": "Tre'Davious White",
-   "pos": "CB",
    "unit": "Defense",
    "status": "active"
   },
@@ -527,6 +516,13 @@
   {
    "number": 41,
    "name": "Kani Walker",
+   "pos": "CB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 27,
+   "name": "Tre'Davious White",
    "pos": "CB",
    "unit": "Practice Squad",
    "status": "active"

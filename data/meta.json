@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-21T14:05:55Z",
+ "lastAttempt": "2026-12-22T02:05:57Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-21T14:05:32Z",
+   "updatedAt": "2026-12-22T02:05:39Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-21T14:05:32Z",
+   "updatedAt": "2026-12-22T02:05:39Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-21T14:05:32Z",
+   "updatedAt": "2026-12-22T02:05:39Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-21T14:05:32Z",
    "status": "fresh",
-   "note": null
+   "note": "PM run, no Bills game since last update; kept Dec 21 odds"
   },
   "news": {
    "updatedAt": "2026-12-21T02:08:00Z",
    "status": "fresh",
-   "note": "No new verified news since last update; kept Dec 20 threads"
+   "note": "No new Bills news beyond existing threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-20T14:05:31Z",
    "status": "fresh",
-   "note": "No new official injury report yet; kept previous notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-21T14:05:55Z",
+ "lastSuccess": "2026-12-22T02:05:57Z",
  "lastResult": "ok",
- "lastMessage": "Odds refreshed (No. 1 seed 86% to 82%); ESPN data updated",
+ "lastMessage": "ESPN feeds refreshed; odds, injury notes and news unchanged (nothing new verified)",
  "date": "2026-12-21"
 }
