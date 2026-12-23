@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:05:31Z",
+  "updatedAt": "2026-12-23T14:05:34Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -34,10 +34,10 @@
     },
     {
       "name": "T.J. Sanders",
-      "note": "Shoulder; inactive for Saturday vs. Chicago",
-      "source": "BuffaloBills.com inactives",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15",
-      "asOf": "2026-12-19",
+      "note": "Full Tue.",
+      "source": "SI.com Week 16 injury report",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
+      "asOf": "2026-12-22",
       "injury": "Shoulder"
     },
     {
@@ -56,13 +56,11 @@
     },
     {
       "name": "Greg Rousseau",
-      "note": "Limited in Thursday's practice; knee; inactive for Saturday vs. Chicago",
-      "source": "BuffaloBills.com inactives",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15",
-      "asOf": "2026-12-19",
-      "injury": "Knee",
-      "status": "out",
-      "designation": "Out"
+      "note": "Limited Tue.; no game designation yet for Christmas Day at Denver",
+      "source": "SI.com Week 16 injury report",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
+      "asOf": "2026-12-22",
+      "injury": "Knee"
     },
     {
       "name": "Christian Benford",
@@ -106,21 +104,29 @@
     },
     {
       "name": "Keleki Latu",
-      "note": "Thumb; inactive for Saturday vs. Chicago",
-      "source": "BuffaloBills.com inactives",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15",
-      "asOf": "2026-12-19",
+      "note": "DNP Tue.; hasn't practiced since the Dec. 13 game",
+      "source": "SI.com Week 16 injury report",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
+      "asOf": "2026-12-22",
       "injury": "Thumb",
       "status": "out",
       "designation": "Out"
     },
     {
       "name": "Landon Jackson",
-      "note": "Left Saturday's game vs. Chicago on the opening drive; downgraded to out (concussion)",
-      "source": "BuffaloBills.com",
-      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson",
-      "asOf": "2026-12-19",
+      "note": "DNP Tue. (concussion protocol); unlikely on the short week",
+      "source": "SI.com Week 16 injury report",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
+      "asOf": "2026-12-22",
       "injury": "Concussion"
+    },
+    {
+      "name": "Greg Gaines",
+      "note": "DNP Tue.",
+      "source": "SI.com Week 16 injury report",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
+      "asOf": "2026-12-22",
+      "injury": "Ankle"
     }
   ]
 }

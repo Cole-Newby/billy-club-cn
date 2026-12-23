@@ -1,26 +1,14 @@
 {
-  "updatedAt": "2026-12-21T02:08:00Z",
+  "updatedAt": "2026-12-23T14:05:34Z",
   "threads": [
     {
       "player": "Greg Rousseau",
       "number": 15,
       "pos": "LB",
-      "status": "out",
-      "designation": "Out",
-      "updated": "Dec 20",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 22",
       "messages": [
-        {
-          "day": "Dec 15",
-          "text": "Limited in Tuesday's walkthrough, per NBC Sports, which expects him back in the pass-rush rotation for Week 15 vs. Chicago.",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
-        },
-        {
-          "day": "Dec 16",
-          "text": "Limited in Tuesday's walk-through and Wednesday's practice after missing the Week 14 game at Green Bay with a knee injury.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
-        },
         {
           "day": "Dec 17",
           "text": "Limited in Thursday's practice and listed questionable for Saturday vs. Chicago on the official report; the team held its final practice Thursday on the short week.",
@@ -38,9 +26,15 @@
           "text": "Coach Joe Brady said he was \"close\" for the Bears game; the team aims to have him back for the Christmas Day game at Denver but will take it day by day.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
+        },
+        {
+          "day": "Dec 22",
+          "text": "Limited in Tuesday's practice and sounded optimistic about playing at Denver on Christmas Day; no game designation yet.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
         }
       ],
-      "bottomLine": "Out for a second straight game; the team is hopeful he returns at Denver on Dec. 25."
+      "bottomLine": "Trending toward a return at Denver on Dec. 25, but not cleared yet."
     },
     {
       "player": "Josh Allen",
@@ -146,13 +140,19 @@
       "pos": "DE",
       "status": "questionable",
       "designation": "Questionable",
-      "updated": "Dec 19",
+      "updated": "Dec 22",
       "messages": [
         {
           "day": "Dec 19",
           "text": "Shaken up on the opening drive vs. Chicago and downgraded to out with a concussion.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
+        },
+        {
+          "day": "Dec 22",
+          "text": "Did not practice Tuesday while in the concussion protocol; unlikely to play on the short week.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
         }
       ],
       "bottomLine": "Concussion protocol is the thing to watch before the Denver game."
@@ -252,6 +252,11 @@
       "label": "BuffaloBills.com: Coaching notes (Rousseau, Brady, Denver)",
       "note": "Dec. 20",
       "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
+    },
+    {
+      "label": "SI.com: Bills Week 16 injury report",
+      "note": "Dec. 22",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
     }
   ]
 }
