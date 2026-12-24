@@ -8,20 +8,20 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-23T14:06:16Z",
+ "lastAttempt": "2026-12-24T02:06:01Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-23T14:05:35Z",
+   "updatedAt": "2026-12-24T02:05:48Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-23T14:05:35Z",
+   "updatedAt": "2026-12-24T02:05:48Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-23T14:05:35Z",
+   "updatedAt": "2026-12-24T02:05:48Z",
    "status": "fresh",
    "note": null
   },
@@ -33,7 +33,7 @@
   "news": {
    "updatedAt": "2026-12-23T14:05:34Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verified Bills news found beyond Tuesday's; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-23T14:05:34Z",
@@ -41,8 +41,8 @@
    "note": null
   }
  },
- "lastSuccess": "2026-12-23T14:06:16Z",
+ "lastSuccess": "2026-12-24T02:06:01Z",
  "lastResult": "ok",
- "lastMessage": "Lindy's Five odds re-read (83% No. 1 seed); Week 16 injury notes and Rousseau/Jackson news",
+ "lastMessage": "ESPN record, roster and standings refreshed; odds, injury notes and news unchanged",
  "date": "2026-12-23"
 }
