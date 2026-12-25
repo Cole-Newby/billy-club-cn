@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T02:05:35Z",
- "note": "Seeds and records: ESPN standings, Dec 24",
+ "updatedAt": "2026-12-25T14:05:43Z",
+ "note": "Seeds and records: ESPN standings, Dec 25",
  "afc": [
   {
    "seed": 1,
@@ -62,7 +62,7 @@
    "seed": 9,
    "abbr": "HOU",
    "team": "Houston Texans",
-   "record": "5-9",
+   "record": "6-9",
    "us": false
   },
   {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:05:34Z",
+  "updatedAt": "2026-12-25T14:05:43Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -56,11 +56,13 @@
     },
     {
       "name": "Greg Rousseau",
-      "note": "Limited Tue.; no game designation yet for Christmas Day at Denver",
-      "source": "SI.com Week 16 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
-      "asOf": "2026-12-22",
-      "injury": "Knee"
+      "note": "Limited Wed.; questionable for Christmas Day at Denver (game-time decision, per Brady)",
+      "source": "BuffaloBills.com injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+      "asOf": "2026-12-24",
+      "injury": "Knee",
+      "status": "questionable",
+      "designation": "Questionable"
     },
     {
       "name": "Christian Benford",
@@ -104,29 +106,43 @@
     },
     {
       "name": "Keleki Latu",
-      "note": "DNP Tue.; hasn't practiced since the Dec. 13 game",
-      "source": "SI.com Week 16 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
-      "asOf": "2026-12-22",
+      "note": "DNP Wed.; out vs. Denver",
+      "source": "BuffaloBills.com injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+      "asOf": "2026-12-24",
       "injury": "Thumb",
       "status": "out",
       "designation": "Out"
     },
     {
       "name": "Landon Jackson",
-      "note": "DNP Tue. (concussion protocol); unlikely on the short week",
-      "source": "SI.com Week 16 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
-      "asOf": "2026-12-22",
-      "injury": "Concussion"
+      "note": "DNP Wed.; out vs. Denver",
+      "source": "BuffaloBills.com injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+      "asOf": "2026-12-24",
+      "injury": "Concussion",
+      "status": "out",
+      "designation": "Out"
     },
     {
       "name": "Greg Gaines",
-      "note": "DNP Tue.",
-      "source": "SI.com Week 16 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos",
-      "asOf": "2026-12-22",
-      "injury": "Ankle"
+      "note": "Placed on IR; out for the rest of the regular season",
+      "source": "BuffaloBills.com injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+      "asOf": "2026-12-24",
+      "injury": "Ankle",
+      "status": "out",
+      "designation": "IR"
+    },
+    {
+      "name": "Zane Durant",
+      "note": "Full Wed.; listed out vs. Denver; on IR and within his practice window to return",
+      "source": "BuffaloBills.com injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+      "asOf": "2026-12-24",
+      "injury": "Neck",
+      "status": "out",
+      "designation": "IR"
     }
   ]
 }

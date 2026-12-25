@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-25T02:06:14Z",
+ "lastAttempt": "2026-12-25T14:06:14Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-25T02:05:35Z",
+   "updatedAt": "2026-12-25T14:05:43Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-25T02:05:35Z",
+   "updatedAt": "2026-12-25T14:05:43Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-25T02:05:35Z",
+   "updatedAt": "2026-12-25T14:05:43Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-24T14:20:00Z",
+   "updatedAt": "2026-12-25T14:05:43Z",
    "status": "fresh",
    "note": null
   },
   "news": {
    "updatedAt": "2026-12-25T02:10:00Z",
    "status": "fresh",
-   "note": null
+   "note": "Not refreshed this run; kept previous threads"
   },
   "roster-notes": {
-   "updatedAt": "2026-12-23T14:05:34Z",
+   "updatedAt": "2026-12-25T14:05:43Z",
    "status": "fresh",
-   "note": "No dated Week 16 Thursday report verified; kept Dec 22 notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-25T02:06:14Z",
+ "lastSuccess": "2026-12-25T14:06:14Z",
  "lastResult": "ok",
- "lastMessage": "ESPN feeds refreshed; Jackson status aligned to roster",
- "date": "2026-12-24"
+ "lastMessage": "ESPN refresh; Week 16 injury report; odds re-verified unchanged",
+ "date": "2026-12-25"
 }
