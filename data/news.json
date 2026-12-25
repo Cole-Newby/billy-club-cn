@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:05:34Z",
+  "updatedAt": "2026-12-25T02:10:00Z",
   "threads": [
     {
       "player": "Greg Rousseau",
@@ -138,8 +138,8 @@
       "player": "Landon Jackson",
       "number": 94,
       "pos": "DE",
-      "status": "questionable",
-      "designation": "Questionable",
+      "status": "out",
+      "designation": "Out",
       "updated": "Dec 22",
       "messages": [
         {

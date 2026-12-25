@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:05:39Z",
+ "updatedAt": "2026-12-25T02:05:35Z",
  "players": [
   {
    "number": 17,
@@ -132,8 +132,8 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "unit": "Offense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 66,
@@ -245,8 +245,8 @@
    "name": "Greg Gaines",
    "pos": "DT",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "IR"
   },
   {
    "number": 1,
@@ -295,13 +295,20 @@
    "name": "Landon Jackson",
    "pos": "DE",
    "unit": "Defense",
-   "status": "questionable",
-   "designation": "Questionable"
+   "status": "out",
+   "designation": "Out"
   },
   {
    "number": 29,
    "name": "Jalon Kilgore",
    "pos": "S",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 72,
+   "name": "Phidarian Mathis",
+   "pos": "DT",
    "unit": "Defense",
    "status": "active"
   },
@@ -352,6 +359,13 @@
    "number": 96,
    "name": "Deone Walker",
    "pos": "DT",
+   "unit": "Defense",
+   "status": "active"
+  },
+  {
+   "number": 27,
+   "name": "Tre'Davious White",
+   "pos": "CB",
    "unit": "Defense",
    "status": "active"
   },
@@ -473,13 +487,6 @@
    "status": "active"
   },
   {
-   "number": 72,
-   "name": "Phidarian Mathis",
-   "pos": "DT",
-   "unit": "Practice Squad",
-   "status": "active"
-  },
-  {
    "number": 31,
    "name": "Dell Pettus",
    "pos": "S",
@@ -517,13 +524,6 @@
   {
    "number": 41,
    "name": "Kani Walker",
-   "pos": "CB",
-   "unit": "Practice Squad",
-   "status": "active"
-  },
-  {
-   "number": 27,
-   "name": "Tre'Davious White",
    "pos": "CB",
    "unit": "Practice Squad",
    "status": "active"

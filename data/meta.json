@@ -8,20 +8,20 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-24T14:06:21Z",
+ "lastAttempt": "2026-12-25T02:06:14Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-24T14:05:39Z",
+   "updatedAt": "2026-12-25T02:05:35Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-24T14:05:39Z",
+   "updatedAt": "2026-12-25T02:05:35Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-24T14:05:39Z",
+   "updatedAt": "2026-12-25T02:05:35Z",
    "status": "fresh",
    "note": null
   },
@@ -31,18 +31,18 @@
    "note": null
   },
   "news": {
-   "updatedAt": "2026-12-23T14:05:34Z",
+   "updatedAt": "2026-12-25T02:10:00Z",
    "status": "fresh",
-   "note": "No new verified news this run; kept Dec 22-23 threads"
+   "note": null
   },
   "roster-notes": {
    "updatedAt": "2026-12-23T14:05:34Z",
    "status": "fresh",
-   "note": "Only Tuesday report verified; kept notes"
+   "note": "No dated Week 16 Thursday report verified; kept Dec 22 notes"
   }
  },
- "lastSuccess": "2026-12-24T14:06:21Z",
+ "lastSuccess": "2026-12-25T02:06:14Z",
  "lastResult": "ok",
- "lastMessage": "Odds re-verified (unchanged); ESPN data refreshed",
+ "lastMessage": "ESPN feeds refreshed; Jackson status aligned to roster",
  "date": "2026-12-24"
 }
