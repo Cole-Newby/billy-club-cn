@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:05:43Z",
+  "updatedAt": "2026-12-26T14:05:52Z",
   "playoffs": 100,
   "division": 100,
   "firstSeed": 98,
@@ -45,7 +45,7 @@
     "metric": "No. 1 seed"
   },
   "take": "Buffalo's 24-20 win at Denver on Christmas Day lifted its No. 1 seed odds from 83% to 98% in Lindy's Five. The Bills are 13-2 with the division and a playoff spot already clinched. Denver (11-4) drops to under 1%; Buffalo can lock up the top seed at Miami on Jan. 3, though DJ Moore's knee is worth watching.",
-  "method": "Lindy's Five (read Dec. 25 after the Denver game): 98% No. 1 seed, 100% playoffs and division. Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is Claude's estimate (no model publishes it). No FPI or markets checked this run. 'Out' is 0 because the division is clinched.",
+  "method": "Lindy's Five (re-read Dec. 26; unchanged: 98% No. 1 seed, 100% playoffs and division, through 228 games): 98% No. 1 seed, 100% playoffs and division. Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is Claude's estimate (no model publishes it). No FPI or markets checked this run. 'Out' is 0 because the division is clinched.",
   "afc": [
     {
       "abbr": "BUF",
@@ -102,7 +102,7 @@
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Read Dec. 25 post-game: Buffalo 98% for the No. 1 seed",
+      "note": "Re-read Dec. 26: Buffalo 98% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {

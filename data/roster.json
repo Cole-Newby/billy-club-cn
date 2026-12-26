@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:05:43Z",
+ "updatedAt": "2026-12-26T14:05:34Z",
  "players": [
   {
    "number": 17,
@@ -120,7 +120,8 @@
    "name": "Dalton Kincaid",
    "pos": "TE",
    "unit": "Offense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 88,
@@ -149,7 +150,8 @@
    "name": "DJ Moore",
    "pos": "WR",
    "unit": "Offense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 10,

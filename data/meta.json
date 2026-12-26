@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-26T02:06:40Z",
+ "lastAttempt": "2026-12-26T14:05:57Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-26T02:05:43Z",
+   "updatedAt": "2026-12-26T14:05:34Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-26T02:05:43Z",
+   "updatedAt": "2026-12-26T14:05:34Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-26T02:05:43Z",
+   "updatedAt": "2026-12-26T14:05:34Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-26T02:05:43Z",
+   "updatedAt": "2026-12-26T14:05:52Z",
    "status": "fresh",
    "note": null
   },
   "news": {
    "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
-   "note": null
+   "note": "No new verified Bills news since last update; kept Dec 25 threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
-   "note": null
+   "note": "Week 17 injury report not yet published; kept notes"
   }
  },
- "lastSuccess": "2026-12-26T02:06:40Z",
+ "lastSuccess": "2026-12-26T14:05:57Z",
  "lastResult": "ok",
- "lastMessage": "Post-Denver odds (No. 1 seed 83% to 98%), Moore knee note, new news threads",
- "date": "2026-12-25"
+ "lastMessage": "Odds re-verified (Lindy's unchanged, 98% No. 1 seed); ESPN data refreshed",
+ "date": "2026-12-26"
 }
