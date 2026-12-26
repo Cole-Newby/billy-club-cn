@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-25T14:05:43Z",
+ "updatedAt": "2026-12-26T02:05:43Z",
  "season": 2026,
- "week": 16,
+ "week": 17,
  "team": {
-  "record": "12-2",
+  "record": "13-2",
   "division": "1st in AFC East",
   "divRecord": "2-2",
-  "confRecord": "7-2",
-  "pf": 424,
-  "pa": 309,
-  "streak": "W2",
+  "confRecord": "8-2",
+  "pf": 448,
+  "pa": 329,
+  "streak": "W3",
   "currentSeed": 1,
   "coach": "Joe Brady"
  },
  "nextGame": {
-  "label": "Week 16",
-  "opponent": "Denver Broncos",
-  "opp": "DEN",
-  "oppRecord": "11-3",
+  "label": "Week 17",
+  "opponent": "Miami Dolphins",
+  "opp": "MIA",
+  "oppRecord": "1-13",
   "home": false,
-  "kickoff": "2026-12-25T21:30:00Z",
-  "tv": "Netflix",
-  "venue": "Empower Field at Mile High"
+  "kickoff": "2027-01-03T18:00:00Z",
+  "tv": "CBS",
+  "venue": "Hard Rock Stadium"
  },
  "schedule": [
   {
@@ -203,10 +203,10 @@
    "home": false,
    "opp": "DEN",
    "oppName": "Denver Broncos",
-   "oppRecord": "11-3",
+   "oppRecord": null,
    "tv": "Netflix",
    "venue": "Empower Field at Mile High",
-   "result": null
+   "result": "W 24-20"
   },
   {
    "wk": 17,

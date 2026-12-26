@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-25T14:05:43Z",
+  "updatedAt": "2026-12-26T02:05:43Z",
   "playoffs": 100,
   "division": 100,
-  "firstSeed": 83,
-  "expectedSeed": 1.3,
+  "firstSeed": 98,
+  "expectedSeed": 1.0,
   "seedDist": [
     {
       "seed": "1",
-      "pct": 83
+      "pct": 98
     },
     {
       "seed": "2",
-      "pct": 11
+      "pct": 2
     },
     {
       "seed": "3",
-      "pct": 4
+      "pct": 0
     },
     {
       "seed": "4",
-      "pct": 2
+      "pct": 0
     },
     {
       "seed": "5",
@@ -39,38 +39,38 @@
     }
   ],
   "swing": {
-    "game": "Fri at Denver",
-    "ifWin": 94,
-    "ifLose": 67,
+    "game": "Jan. 3 at Miami",
+    "ifWin": 100,
+    "ifLose": 94,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five is unchanged at 83% for the No. 1 seed, with the division and a playoff spot at 100%. Denver (13%) is the main chaser and hosts the Bills today. Rousseau is questionable (knee) and a game-time decision; Latu and Jackson are out.",
-  "method": "Lindy's Five (re-read Dec. 25, unchanged from Dec. 24): 83% No. 1 seed, 100% playoffs and division. Seed distribution, expected seed and the win/lose swing are Claude's estimates built around that figure; no FPI or markets checked. 'Out' is 0 because the division is clinched.",
+  "take": "Buffalo's 24-20 win at Denver on Christmas Day lifted its No. 1 seed odds from 83% to 98% in Lindy's Five. The Bills are 13-2 with the division and a playoff spot already clinched. Denver (11-4) drops to under 1%; Buffalo can lock up the top seed at Miami on Jan. 3, though DJ Moore's knee is worth watching.",
+  "method": "Lindy's Five (read Dec. 25 after the Denver game): 98% No. 1 seed, 100% playoffs and division. Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is Claude's estimate (no model publishes it). No FPI or markets checked this run. 'Out' is 0 because the division is clinched.",
   "afc": [
     {
       "abbr": "BUF",
       "playoffPct": 100,
-      "firstSeedPct": 83
+      "firstSeedPct": 98
     },
     {
       "abbr": "DEN",
-      "playoffPct": 100,
-      "firstSeedPct": 13
+      "playoffPct": 99.5,
+      "firstSeedPct": 0.5
     },
     {
       "abbr": "JAX",
       "playoffPct": 100,
-      "firstSeedPct": 3
+      "firstSeedPct": 1
     },
     {
       "abbr": "KC",
       "playoffPct": 97,
-      "firstSeedPct": 0.5
+      "firstSeedPct": 0
     },
     {
       "abbr": "CIN",
       "playoffPct": 94,
-      "firstSeedPct": 0.5
+      "firstSeedPct": 0
     },
     {
       "abbr": "PIT",
@@ -79,12 +79,12 @@
     },
     {
       "abbr": "CLE",
-      "playoffPct": 46,
+      "playoffPct": 45,
       "firstSeedPct": 0
     },
     {
       "abbr": "NE",
-      "playoffPct": 79,
+      "playoffPct": 80,
       "firstSeedPct": 0
     },
     {
@@ -98,17 +98,17 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, Dec. 25 (rounded; '<1%' shown as 0.5)",
+  "afcNote": "AFC odds: Lindy's Five, Dec. 25 after the Denver game (rounded; '<1%' shown as 0.5)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 25: Buffalo 83% for the No. 1 seed (unchanged)",
+      "note": "Read Dec. 25 post-game: Buffalo 98% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {
-      "label": "BuffaloBills.com: Bills clinch 2026 AFC East title",
-      "note": "Headline seen Dec. 20",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title"
+      "label": "BuffaloBills.com: Bills 24, Broncos 20 recap",
+      "note": "Dec. 25",
+      "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
     }
   ]
 }

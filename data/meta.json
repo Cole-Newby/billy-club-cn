@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-25T14:06:14Z",
+ "lastAttempt": "2026-12-26T02:06:40Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-25T14:05:43Z",
+   "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-25T14:05:43Z",
+   "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-25T14:05:43Z",
+   "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-25T14:05:43Z",
+   "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
    "note": null
   },
   "news": {
-   "updatedAt": "2026-12-25T02:10:00Z",
+   "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
-   "note": "Not refreshed this run; kept previous threads"
+   "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-25T14:05:43Z",
+   "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
    "note": null
   }
  },
- "lastSuccess": "2026-12-25T14:06:14Z",
+ "lastSuccess": "2026-12-26T02:06:40Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh; Week 16 injury report; odds re-verified unchanged",
+ "lastMessage": "Post-Denver odds (No. 1 seed 83% to 98%), Moore knee note, new news threads",
  "date": "2026-12-25"
 }

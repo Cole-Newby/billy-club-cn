@@ -177,10 +177,10 @@
  },
  {
   "date": "2026-12-25",
-  "record": "12-2",
+  "record": "13-2",
   "playoffs": 100,
   "division": 100,
-  "firstSeed": 83,
-  "expectedSeed": 1.3
+  "firstSeed": 98,
+  "expectedSeed": 1.0
  }
 ]

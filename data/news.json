@@ -1,40 +1,28 @@
 {
-  "updatedAt": "2026-12-25T02:10:00Z",
+  "updatedAt": "2026-12-26T02:05:43Z",
   "threads": [
     {
-      "player": "Greg Rousseau",
-      "number": 15,
-      "pos": "LB",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 22",
+      "player": "DJ Moore",
+      "number": 2,
+      "pos": "WR",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 25",
       "messages": [
         {
-          "day": "Dec 17",
-          "text": "Limited in Thursday's practice and listed questionable for Saturday vs. Chicago on the official report; the team held its final practice Thursday on the short week.",
+          "day": "Dec 25",
+          "text": "Caught a 46-yard touchdown from Josh Allen with 1:30 left to put Buffalo up 24-20 at Denver.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
+          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
         },
         {
-          "day": "Dec 19",
-          "text": "Listed among the Bills' inactives for Saturday vs. Chicago, his second straight missed game with the knee injury.",
+          "day": "Dec 25",
+          "text": "Was hurt earlier when brought down awkwardly, a knee injury that led to a fumble Denver recovered; he returned late in the game.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
-        },
-        {
-          "day": "Dec 20",
-          "text": "Coach Joe Brady said he was \"close\" for the Bears game; the team aims to have him back for the Christmas Day game at Denver but will take it day by day.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
-        },
-        {
-          "day": "Dec 22",
-          "text": "Limited in Tuesday's practice and sounded optimistic about playing at Denver on Christmas Day; no game designation yet.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
         }
       ],
-      "bottomLine": "Trending toward a return at Denver on Dec. 25, but not cleared yet."
+      "bottomLine": "Game-winner in Denver, but the knee is worth watching before Miami."
     },
     {
       "player": "Josh Allen",
@@ -42,97 +30,62 @@
       "pos": "QB",
       "status": "active",
       "designation": null,
-      "updated": "Dec 19",
+      "updated": "Dec 25",
       "messages": [
         {
-          "day": "Dec 19",
-          "text": "Went 17-of-28 for 296 yards and four touchdowns in the 34-28 win over Chicago, adding 47 rushing yards.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+          "day": "Dec 25",
+          "text": "Went 26-of-39 for 291 yards and three touchdowns in the 24-20 win at Denver.",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
         },
         {
-          "day": "Dec 19",
-          "text": "Passed Jim Kelly for the most completions in Bills history (2,875).",
+          "day": "Dec 25",
+          "text": "Extended a streak of four straight seasons with 25+ passing touchdowns and 12+ rushing touchdowns, which the team says no other player has done.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
         }
       ],
-      "bottomLine": "Four touchdowns and another franchise mark in the win that clinched the AFC East."
+      "bottomLine": "Led a fourth-quarter comeback to keep Buffalo at 13-2."
     },
     {
-      "player": "James Cook III",
-      "number": 4,
-      "pos": "RB",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 20",
-      "messages": [
-        {
-          "day": "Dec 19",
-          "text": "Ran 20 times for 115 yards, including a 48-yard run, in the win over Chicago.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 20",
-          "text": "His 12-game touchdown streak ended, one short of the NFL record; he leads the NFL with 1,441 rushing yards and has 13 rushing TDs through 14 games.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
-        }
-      ],
-      "bottomLine": "Topped 100 yards again as Buffalo moved to 12-2."
-    },
-    {
-      "player": "Dee Alford",
-      "number": 23,
-      "pos": "CB",
-      "status": "out",
-      "designation": "IR",
-      "updated": "Dec 15",
-      "messages": [
-        {
-          "day": "Dec 13",
-          "text": "The nickel cornerback was shaken up on a tackle attempt early in the second half at Green Bay and left the game.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
-        },
-        {
-          "day": "Dec 13",
-          "text": "The team ruled him out with an arm injury; no longer-term timeline was given.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
-        },
-        {
-          "day": "Dec 15",
-          "text": "Placed on injured reserve with an arm injury from the Week 14 win; he is out at least four games, which ends his regular season. Te'Cory Couch was signed to the 53-man roster.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
-        }
-      ],
-      "bottomLine": "Season over: on IR with an arm injury, with Te'Cory Couch taking his 53-man spot."
-    },
-    {
-      "player": "DJ Moore",
-      "number": 2,
+      "player": "Khalil Shakir",
+      "number": 10,
       "pos": "WR",
       "status": "active",
       "designation": null,
-      "updated": "Dec 19",
+      "updated": "Dec 25",
       "messages": [
         {
-          "day": "Dec 19",
-          "text": "Caught six passes for 113 yards and two touchdowns against Chicago.",
+          "day": "Dec 25",
+          "text": "Led Buffalo with seven catches for 103 yards and a touchdown, including the 7-yard score that tied the game at 17.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
         },
         {
-          "day": "Dec 19",
-          "text": "Khalil Shakir added five catches for 130 yards and a 36-yard screen touchdown.",
+          "day": "Dec 25",
+          "text": "Has 100+ receiving yards in consecutive games for the first time and passed 900 yards for the season.",
           "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
         }
       ],
-      "bottomLine": "Moore's two scores helped Buffalo rally from a 14-0 deficit."
+      "bottomLine": "Allen's most reliable target in the comeback."
+    },
+    {
+      "player": "Terrel Bernard",
+      "number": 8,
+      "pos": "LB",
+      "status": "active",
+      "designation": null,
+      "updated": "Dec 25",
+      "messages": [
+        {
+          "day": "Dec 25",
+          "text": "Forced a late fumble that Amani Hooker recovered to seal the win at Denver.",
+          "source": "BuffaloBills.com",
+          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+        }
+      ],
+      "bottomLine": "His forced fumble ended Denver's last chance."
     },
     {
       "player": "Landon Jackson",
@@ -155,69 +108,10 @@
           "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
         }
       ],
-      "bottomLine": "Concussion protocol is the thing to watch before the Denver game."
+      "bottomLine": "Still listed out; no new update found in this run."
     }
   ],
   "sources": [
-    {
-      "label": "BuffaloBills.com: Bills reflect on second loss to the Patriots",
-      "note": "Dec. 6",
-      "url": "https://www.buffalobills.com/news/didn-t-finish-at-the-level-that-s-expected-the-bills-reflect-on-second-loss-of-the-season-to-the-patriots"
-    },
-    {
-      "label": "Yahoo Sports: Bills vs. Packers injury update",
-      "note": "Dec. 7",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-    },
-    {
-      "label": "Yahoo Sports (Heavy): Rousseau injury news",
-      "note": "Dec. 7",
-      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-handed-concerning-injury-050857748.html"
-    },
-    {
-      "label": "Yahoo Sports: Rousseau won't practice Wednesday",
-      "note": "Dec. 9",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-greg-rousseau-wont-practice-201438131.html"
-    },
-    {
-      "label": "SI.com: Week 14 Bills injury news",
-      "note": "Dec. 9",
-      "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence"
-    },
-    {
-      "label": "Yahoo Sports: Packers-Bills injury report",
-      "note": "Read Dec. 10",
-      "url": "https://sports.yahoo.com/nfl/articles/packers-bills-injury-report-two-221814413.html"
-    },
-    {
-      "label": "SI.com: Bills injuries, Week 14",
-      "note": "Read Dec. 10",
-      "url": "https://www.si.com/nfl/bills/onsi/injuries-week-14-bad-news-for-bills-pass-rush-with-tough-road-test-vs-packers-looming"
-    },
-    {
-      "label": "BuffaloBills.com: Bills inactives at Packers (Week 14)",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14"
-    },
-    {
-      "label": "BuffaloBills.com: Bills 40, Packers 37 recap",
-      "note": "Dec. 13",
-      "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-    },
-    {
-      "label": "BuffaloBills.com: Injury update on Dee Alford",
-      "note": "Dec. 13",
-      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-dee-alford"
-    },
-    {
-      "label": "BuffaloBills.com: Couch signed, Alford placed on IR",
-      "note": "Dec. 15",
-      "url": "https://www.buffalobills.com/news/bills-sign-db-te-cory-couch-to-the-53-man-roster-place-cb-dee-alford-on-ir-and-swap-practice-squad-cbs"
-    },
-    {
-      "label": "NBC Sports: Rousseau returns to practice",
-      "note": "Dec. 15",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
-    },
     {
       "label": "BuffaloBills.com: Top storylines, Bills vs. Bears (Week 15)",
       "note": "Dec. 16",
@@ -257,6 +151,16 @@
       "label": "SI.com: Bills Week 16 injury report",
       "note": "Dec. 22",
       "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+    },
+    {
+      "label": "BuffaloBills.com: Bills 24, Broncos 20 recap",
+      "note": "Dec. 25",
+      "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+    },
+    {
+      "label": "FOX Sports: Bills-Broncos box score",
+      "note": "Dec. 25",
+      "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
     }
   ]
 }

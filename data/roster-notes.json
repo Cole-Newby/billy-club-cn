@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:05:43Z",
+  "updatedAt": "2026-12-26T02:05:43Z",
   "notes": [
     {
       "name": "James Cook III",
@@ -56,13 +56,11 @@
     },
     {
       "name": "Greg Rousseau",
-      "note": "Limited Wed.; questionable for Christmas Day at Denver (game-time decision, per Brady)",
+      "note": "Questionable for Christmas Day at Denver (game-time decision, per Brady); the Dec. 25 recap doesn't mention his status",
       "source": "BuffaloBills.com injury report",
       "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
       "asOf": "2026-12-24",
-      "injury": "Knee",
-      "status": "questionable",
-      "designation": "Questionable"
+      "injury": "Knee"
     },
     {
       "name": "Christian Benford",
@@ -143,6 +141,14 @@
       "injury": "Neck",
       "status": "out",
       "designation": "IR"
+    },
+    {
+      "name": "DJ Moore",
+      "note": "Hurt his knee on an awkward tackle at Denver, returned and caught the game-winning TD; no official update yet",
+      "source": "BuffaloBills.com",
+      "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights",
+      "asOf": "2026-12-25",
+      "injury": "Knee"
     }
   ]
 }
