@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:05:34Z",
+ "updatedAt": "2026-12-27T02:05:48Z",
  "note": "Seeds and records: ESPN standings, Dec 26",
  "afc": [
   {
@@ -27,7 +27,7 @@
    "seed": 4,
    "abbr": "CIN",
    "team": "Cincinnati Bengals",
-   "record": "9-5",
+   "record": "10-5",
    "us": false
   },
   {

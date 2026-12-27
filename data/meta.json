@@ -8,20 +8,20 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-26T14:05:57Z",
+ "lastAttempt": "2026-12-27T02:06:01Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-26T14:05:34Z",
+   "updatedAt": "2026-12-27T02:05:48Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-26T14:05:34Z",
+   "updatedAt": "2026-12-27T02:05:48Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-26T14:05:34Z",
+   "updatedAt": "2026-12-27T02:05:48Z",
    "status": "fresh",
    "note": null
   },
@@ -33,16 +33,16 @@
   "news": {
    "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
-   "note": "No new verified Bills news since last update; kept Dec 25 threads"
+   "note": "No new verified Bills news found since Dec 25; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
-   "note": "Week 17 injury report not yet published; kept notes"
+   "note": null
   }
  },
- "lastSuccess": "2026-12-26T14:05:57Z",
+ "lastSuccess": "2026-12-27T02:06:01Z",
  "lastResult": "ok",
- "lastMessage": "Odds re-verified (Lindy's unchanged, 98% No. 1 seed); ESPN data refreshed",
+ "lastMessage": "ESPN record, schedule, roster, standings refreshed",
  "date": "2026-12-26"
 }

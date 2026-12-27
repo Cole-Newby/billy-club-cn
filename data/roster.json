@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:05:34Z",
+ "updatedAt": "2026-12-27T02:05:48Z",
  "players": [
   {
    "number": 17,
@@ -312,13 +312,6 @@
    "designation": "Out"
   },
   {
-   "number": 72,
-   "name": "Phidarian Mathis",
-   "pos": "DT",
-   "unit": "Defense",
-   "status": "active"
-  },
-  {
    "number": 91,
    "name": "Ed Oliver",
    "pos": "DT",
@@ -364,13 +357,6 @@
    "number": 96,
    "name": "Deone Walker",
    "pos": "DT",
-   "unit": "Defense",
-   "status": "active"
-  },
-  {
-   "number": 27,
-   "name": "Tre'Davious White",
-   "pos": "CB",
    "unit": "Defense",
    "status": "active"
   },
@@ -492,6 +478,13 @@
    "status": "active"
   },
   {
+   "number": 72,
+   "name": "Phidarian Mathis",
+   "pos": "DT",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
    "number": 31,
    "name": "Dell Pettus",
    "pos": "S",
@@ -529,6 +522,13 @@
   {
    "number": 41,
    "name": "Kani Walker",
+   "pos": "CB",
+   "unit": "Practice Squad",
+   "status": "active"
+  },
+  {
+   "number": 27,
+   "name": "Tre'Davious White",
    "pos": "CB",
    "unit": "Practice Squad",
    "status": "active"
