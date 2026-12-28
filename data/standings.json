@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:05:36Z",
+ "updatedAt": "2026-12-28T02:05:37Z",
  "note": "Seeds and records: ESPN standings, Dec 27",
  "afc": [
   {
@@ -34,34 +34,34 @@
    "seed": 5,
    "abbr": "KC",
    "team": "Kansas City Chiefs",
-   "record": "9-5",
+   "record": "10-5",
    "us": false
   },
   {
    "seed": 6,
    "abbr": "PIT",
    "team": "Pittsburgh Steelers",
-   "record": "8-5-1",
+   "record": "8-6-1",
    "us": false
   },
   {
    "seed": 7,
    "abbr": "NE",
    "team": "New England Patriots",
-   "record": "8-6",
+   "record": "8-7",
    "us": false
   },
   {
    "seed": 8,
    "abbr": "CLE",
    "team": "Cleveland Browns",
-   "record": "8-6",
+   "record": "8-7",
    "us": false
   },
   {
    "seed": 9,
-   "abbr": "HOU",
-   "team": "Houston Texans",
+   "abbr": "NYJ",
+   "team": "New York Jets",
    "record": "6-9",
    "us": false
   },
@@ -69,7 +69,7 @@
    "seed": 10,
    "abbr": "LV",
    "team": "Las Vegas Raiders",
-   "record": "5-9",
+   "record": "6-9",
    "us": false
   }
  ],

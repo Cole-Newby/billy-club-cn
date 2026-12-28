@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:05:36Z",
+ "updatedAt": "2026-12-28T02:05:37Z",
  "season": 2026,
  "week": 17,
  "team": {
@@ -17,7 +17,7 @@
   "label": "Week 17",
   "opponent": "Miami Dolphins",
   "opp": "MIA",
-  "oppRecord": "1-13",
+  "oppRecord": "1-14",
   "home": false,
   "kickoff": "2027-01-03T18:00:00Z",
   "tv": "CBS",
@@ -215,7 +215,7 @@
    "home": false,
    "opp": "MIA",
    "oppName": "Miami Dolphins",
-   "oppRecord": "1-13",
+   "oppRecord": "1-14",
    "tv": "CBS",
    "venue": "Hard Rock Stadium",
    "result": null
@@ -227,7 +227,7 @@
    "home": true,
    "opp": "NYJ",
    "oppName": "New York Jets",
-   "oppRecord": "5-9",
+   "oppRecord": "6-9",
    "tv": null,
    "venue": "Highmark Stadium",
    "result": null
