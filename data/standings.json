@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T02:05:37Z",
- "note": "Seeds and records: ESPN standings, Dec 27",
+ "updatedAt": "2026-12-28T14:05:38Z",
+ "note": "Seeds and records: ESPN standings, Dec 28",
  "afc": [
   {
    "seed": 1,
@@ -20,7 +20,7 @@
    "seed": 3,
    "abbr": "JAX",
    "team": "Jacksonville Jaguars",
-   "record": "10-4",
+   "record": "11-4",
    "us": false
   },
   {

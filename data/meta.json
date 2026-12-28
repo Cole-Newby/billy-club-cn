@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-28T02:05:53Z",
+ "lastAttempt": "2026-12-28T14:06:09Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-28T02:05:37Z",
+   "updatedAt": "2026-12-28T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-28T02:05:37Z",
+   "updatedAt": "2026-12-28T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-28T02:05:37Z",
+   "updatedAt": "2026-12-28T14:05:38Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-27T14:05:53Z",
+   "updatedAt": "2026-12-28T14:06:00Z",
    "status": "fresh",
    "note": null
   },
   "news": {
    "updatedAt": "2026-12-26T02:05:43Z",
    "status": "stale",
-   "note": "No new verifiable Bills news found; kept Dec 25 threads"
+   "note": "No new verified news; kept Dec. 25 threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-26T02:05:43Z",
    "status": "fresh",
-   "note": null
+   "note": "No new official injury report found; kept previous notes"
   }
  },
- "lastSuccess": "2026-12-28T02:05:53Z",
+ "lastSuccess": "2026-12-28T14:06:09Z",
  "lastResult": "partial",
- "lastMessage": "ESPN data refreshed (record, schedule, roster, standings); odds, injury notes and news unchanged",
- "date": "2026-12-27"
+ "lastMessage": "Lindy's Five No. 1 seed odds 98% to 97%; ESPN data refreshed",
+ "date": "2026-12-28"
 }
