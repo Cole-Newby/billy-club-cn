@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:05:38Z",
+ "updatedAt": "2026-12-29T02:05:41Z",
  "players": [
   {
    "number": 17,
@@ -27,16 +27,14 @@
    "name": "Skyler Bell",
    "pos": "WR",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 74,
    "name": "Jude Bowry",
    "pos": "OT",
    "unit": "Offense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 79,
@@ -70,6 +68,13 @@
    "number": 53,
    "name": "Lloyd Cushenberry III",
    "pos": "C",
+   "unit": "Offense",
+   "status": "active"
+  },
+  {
+   "number": 84,
+   "name": "Zach Davidson",
+   "pos": "TE",
    "unit": "Offense",
    "status": "active"
   },
@@ -228,8 +233,7 @@
    "name": "Mike Danna",
    "pos": "DE",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 52,
@@ -308,8 +312,7 @@
    "name": "Jalon Kilgore",
    "pos": "S",
    "unit": "Defense",
-   "status": "out",
-   "designation": "Out"
+   "status": "active"
   },
   {
    "number": 91,
