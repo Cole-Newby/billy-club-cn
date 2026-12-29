@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:06:00Z",
+  "updatedAt": "2026-12-29T14:06:00Z",
   "playoffs": 100,
   "division": 100,
   "firstSeed": 97,
@@ -44,8 +44,8 @@
     "ifLose": 94,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five trimmed Buffalo's No. 1 seed odds slightly, from 98% to 97%, as of its latest update (239 games). The Bills are 13-2 with the division and a playoff spot already clinched. A win at Miami on Jan. 3 would lock up the top seed; DJ Moore's left knee is still listed as questionable and I found no new official update.",
-  "method": "Lindy's Five (re-read Dec. 28; 97% No. 1 seed, 100% playoffs and division, through 239 games; page shows no date). Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is carried over from Dec. 27 (Claude's estimate; no model publishes it). No FPI or markets checked this run.",
+  "take": "Lindy's Five held Buffalo's No. 1 seed odds at 97% on Dec. 29 (now through 240 games). The Bills are 13-2 with the division and a playoff spot clinched. A win at Miami on Jan. 3 would lock up the top seed; I found no new official update on DJ Moore's knee, so his questionable status stands.",
+  "method": "Lindy's Five (re-read Dec. 29; 97% No. 1 seed, 100% playoffs and division, through 240 games; page shows no date). Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is carried over from Dec. 27 (Claude's estimate; no model publishes it). No FPI or markets checked this run.",
   "afc": [
     {
       "abbr": "BUF",
@@ -98,7 +98,7 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, Dec. 28 (rounded; '<1%' shown as 0.5, '>99%' as 99.5)",
+  "afcNote": "AFC odds: Lindy's Five, Dec. 29 (rounded; '<1%' shown as 0.5, '>99%' as 99.5)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
