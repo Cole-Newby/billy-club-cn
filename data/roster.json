@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:05:41Z",
+ "updatedAt": "2026-12-31T02:05:40Z",
  "players": [
   {
    "number": 17,
@@ -133,7 +133,8 @@
    "name": "Dawson Knox",
    "pos": "TE",
    "unit": "Offense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 83,
@@ -198,7 +199,8 @@
    "name": "Terrel Bernard",
    "pos": "LB",
    "unit": "Defense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 24,
@@ -333,7 +335,8 @@
    "name": "Greg Rousseau",
    "pos": "LB",
    "unit": "Defense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 98,
@@ -347,7 +350,8 @@
    "name": "Javon Solomon",
    "pos": "LB",
    "unit": "Defense",
-   "status": "active"
+   "status": "questionable",
+   "designation": "Questionable"
   },
   {
    "number": 45,
