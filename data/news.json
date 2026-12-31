@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:15:00Z",
+  "updatedAt": "2026-12-31T14:12:00Z",
   "threads": [
     {
       "player": "DJ Moore",
@@ -7,7 +7,7 @@
       "pos": "WR",
       "status": "questionable",
       "designation": "Questionable",
-      "updated": "Dec 28",
+      "updated": "Dec 30",
       "messages": [
         {
           "day": "Dec 25",
@@ -26,9 +26,15 @@
           "text": "Has more receiving yards in the final two minutes of regulation or overtime than any player since 2018 (604 yards on 31 catches).",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
+        },
+        {
+          "day": "Dec 30",
+          "text": "Did not practice Wednesday with a knee injury; no game designation yet.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
         }
       ],
-      "bottomLine": "Encouraging knee news, but his Miami status hinges on this week's practices."
+      "bottomLine": "Missed Wednesday's practice; his Miami status depends on the rest of the week."
     },
     {
       "player": "Josh Allen",
@@ -82,7 +88,7 @@
       "pos": "TE",
       "status": "questionable",
       "designation": "Questionable",
-      "updated": "Dec 28",
+      "updated": "Dec 30",
       "messages": [
         {
           "day": "Dec 28",
@@ -95,6 +101,12 @@
           "text": "Brady said the staff will see how he looks at Wednesday's practice.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
+        },
+        {
+          "day": "Dec 30",
+          "text": "Limited in Wednesday's practice with a hip injury; no game designation.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
         }
       ],
       "bottomLine": "Hip looks like a day-to-day issue; watch the practice reports."
@@ -105,13 +117,19 @@
       "pos": "LB",
       "status": "questionable",
       "designation": "Questionable",
-      "updated": "Dec 25",
+      "updated": "Dec 30",
       "messages": [
         {
           "day": "Dec 25",
           "text": "Forced a late fumble that Amani Hooker recovered to seal the win at Denver.",
           "source": "BuffaloBills.com",
           "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+        },
+        {
+          "day": "Dec 30",
+          "text": "Limited Wednesday with a chest injury; no game designation.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
         }
       ],
       "bottomLine": "His forced fumble ended Denver's last chance."
@@ -120,9 +138,9 @@
       "player": "Landon Jackson",
       "number": 94,
       "pos": "DE",
-      "status": "out",
-      "designation": "Out",
-      "updated": "Dec 22",
+      "status": "questionable",
+      "designation": "Questionable",
+      "updated": "Dec 30",
       "messages": [
         {
           "day": "Dec 19",
@@ -135,9 +153,15 @@
           "text": "Did not practice Tuesday while in the concussion protocol; unlikely to play on the short week.",
           "source": "SI.com",
           "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+        },
+        {
+          "day": "Dec 30",
+          "text": "Full participation Wednesday (concussion); no game designation listed.",
+          "source": "SI.com",
+          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
         }
       ],
-      "bottomLine": "Still listed out; no new update found in this run."
+      "bottomLine": "Back at full practice after the concussion."
     }
   ],
   "sources": [

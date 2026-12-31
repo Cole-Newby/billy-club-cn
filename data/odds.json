@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:06:17Z",
+  "updatedAt": "2026-12-31T14:12:00Z",
   "playoffs": 100,
   "division": 100,
   "firstSeed": 97,
@@ -44,8 +44,8 @@
     "ifLose": 94,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five still has Buffalo at 97% for the No. 1 seed (Dec. 30), unchanged from Dec. 29, with the playoffs and division clinched at 100%. A win at Miami on Jan. 3 would lock up the top seed. I could not read a new official update on DJ Moore's knee this run, so his status is unchanged.",
-  "method": "Lindy's Five (re-read Dec. 30; 97% No. 1 seed, 100% playoffs and division, through 240 games; page shows no date). Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is carried over from Dec. 27 (Claude's estimate; no model publishes it). No FPI or markets checked this run.",
+  "take": "Lindy's Five still has Buffalo at 97% for the No. 1 seed (Dec. 31), unchanged from Dec. 30, with the playoffs and division clinched. A win at Miami on Jan. 3 would lock up the top seed. DJ Moore did not practice Wednesday with a knee injury, which is worth watching.",
+  "method": "Lindy's Five (re-read Dec. 31; 97% No. 1 seed, 100% playoffs and division, through 240 games; page shows no date). Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is carried over from Dec. 27 (Claude's estimate; no model publishes it). No FPI or markets checked this run.",
   "afc": [
     {
       "abbr": "BUF",
@@ -98,11 +98,11 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, Dec. 30 (rounded; '<1%' shown as 0.5, '>99%' as 99.5)",
+  "afcNote": "AFC odds: Lindy's Five, Dec. 31 (rounded; '<1%' shown as 0.5, '>99%' as 99.5)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 30: Buffalo 97% for the No. 1 seed",
+      "note": "Re-read Dec. 31: Buffalo 97% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {
