@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T14:12:00Z",
+  "updatedAt": "2027-01-01T14:05:39Z",
   "playoffs": 100,
   "division": 100,
-  "firstSeed": 97,
+  "firstSeed": 98,
   "expectedSeed": 1.0,
   "seedDist": [
     {
       "seed": "1",
-      "pct": 97
+      "pct": 98
     },
     {
       "seed": "2",
-      "pct": 3
+      "pct": 2
     },
     {
       "seed": "3",
@@ -41,21 +41,21 @@
   "swing": {
     "game": "Jan. 3 at Miami",
     "ifWin": 100,
-    "ifLose": 94,
+    "ifLose": 95,
     "metric": "No. 1 seed"
   },
-  "take": "Lindy's Five still has Buffalo at 97% for the No. 1 seed (Dec. 31), unchanged from Dec. 30, with the playoffs and division clinched. A win at Miami on Jan. 3 would lock up the top seed. DJ Moore did not practice Wednesday with a knee injury, which is worth watching.",
-  "method": "Lindy's Five (re-read Dec. 31; 97% No. 1 seed, 100% playoffs and division, through 240 games; page shows no date). Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is carried over from Dec. 27 (Claude's estimate; no model publishes it). No FPI or markets checked this run.",
+  "take": "Lindy's Five now has Buffalo at 98% for the No. 1 seed (Jan. 1), up a point from Dec. 31, with the playoffs and division clinched. A win at Miami on Jan. 3 would lock up the top seed. DJ Moore's knee (did not practice Wednesday) is the item to watch; no newer official injury report was found this run.",
+  "method": "Lindy's Five (read Jan. 1; 98% No. 1 seed, 100% playoffs and division, through 241 games; page shows no date). Seed distribution and expected seed are Claude's estimates built around that figure; the win/lose swing is Claude's estimate (no model publishes it). No FPI or markets checked this run.",
   "afc": [
     {
       "abbr": "BUF",
       "playoffPct": 100,
-      "firstSeedPct": 97
+      "firstSeedPct": 98
     },
     {
       "abbr": "DEN",
       "playoffPct": 100,
-      "firstSeedPct": 1
+      "firstSeedPct": 0.5
     },
     {
       "abbr": "JAX",
@@ -84,7 +84,7 @@
     },
     {
       "abbr": "NE",
-      "playoffPct": 73,
+      "playoffPct": 72,
       "firstSeedPct": 0
     },
     {
@@ -98,11 +98,11 @@
       "firstSeedPct": 0
     }
   ],
-  "afcNote": "AFC odds: Lindy's Five, Dec. 31 (rounded; '<1%' shown as 0.5, '>99%' as 99.5)",
+  "afcNote": "AFC odds: Lindy's Five, Jan. 1 (rounded; '<1%' shown as 0.5, '>99%' as 99.5)",
   "sources": [
     {
       "label": "Lindy's Five: NFL playoff odds",
-      "note": "Re-read Dec. 31: Buffalo 97% for the No. 1 seed",
+      "note": "Read Jan. 1: Buffalo 98% for the No. 1 seed",
       "url": "https://www.lindysfive.com/nfl/playoff-odds"
     },
     {

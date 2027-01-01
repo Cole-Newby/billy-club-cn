@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2027-01-01T02:05:59Z",
+ "lastAttempt": "2027-01-01T14:06:09Z",
  "sections": {
   "team": {
-   "updatedAt": "2027-01-01T02:05:31Z",
+   "updatedAt": "2027-01-01T14:05:39Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2027-01-01T02:05:31Z",
+   "updatedAt": "2027-01-01T14:05:39Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2027-01-01T02:05:31Z",
+   "updatedAt": "2027-01-01T14:05:39Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
-   "updatedAt": "2026-12-31T14:12:00Z",
+   "updatedAt": "2027-01-01T14:05:39Z",
    "status": "fresh",
-   "note": "Not due on PM run; kept earlier odds"
+   "note": null
   },
   "news": {
    "updatedAt": "2026-12-31T14:12:00Z",
    "status": "fresh",
-   "note": "No verified new Bills news found this run; kept previous threads"
+   "note": "No new verified news found; kept Dec 30 threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-31T14:12:00Z",
    "status": "fresh",
-   "note": "Thursday Week 17 injury report not found; kept Wednesday notes"
+   "note": "No newer official injury report found; kept notes"
   }
  },
- "lastSuccess": "2027-01-01T02:05:59Z",
+ "lastSuccess": "2027-01-01T14:06:09Z",
  "lastResult": "ok",
- "lastMessage": "ESPN refresh only (record, schedule, roster, standings)",
- "date": "2026-12-31"
+ "lastMessage": "Odds refreshed (Lindy's 98% No.1 seed); ESPN data updated",
+ "date": "2027-01-01"
 }
