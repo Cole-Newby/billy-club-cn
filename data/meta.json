@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2026-12-31T14:06:18Z",
+ "lastAttempt": "2027-01-01T02:05:59Z",
  "sections": {
   "team": {
-   "updatedAt": "2026-12-31T14:05:45Z",
+   "updatedAt": "2027-01-01T02:05:31Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2026-12-31T14:05:45Z",
+   "updatedAt": "2027-01-01T02:05:31Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2026-12-31T14:05:45Z",
+   "updatedAt": "2027-01-01T02:05:31Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2026-12-31T14:12:00Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept earlier odds"
   },
   "news": {
    "updatedAt": "2026-12-31T14:12:00Z",
    "status": "fresh",
-   "note": "News limited to Wednesday injury report; no wider news search"
+   "note": "No verified new Bills news found this run; kept previous threads"
   },
   "roster-notes": {
    "updatedAt": "2026-12-31T14:12:00Z",
    "status": "fresh",
-   "note": null
+   "note": "Thursday Week 17 injury report not found; kept Wednesday notes"
   }
  },
- "lastSuccess": "2026-12-31T14:06:18Z",
+ "lastSuccess": "2027-01-01T02:05:59Z",
  "lastResult": "ok",
- "lastMessage": "Odds unchanged (Lindy's 97% No.1 seed); Wed. Week 17 injury report added",
+ "lastMessage": "ESPN refresh only (record, schedule, roster, standings)",
  "date": "2026-12-31"
 }
