@@ -1,229 +1,240 @@
 {
-  "updatedAt": "2026-12-31T14:12:00Z",
-  "threads": [
+ "updatedAt": "2027-01-02T02:05:31Z",
+ "threads": [
+  {
+   "player": "DJ Moore",
+   "number": 2,
+   "pos": "WR",
+   "status": "out",
+   "designation": "Out",
+   "updated": "Jan 1",
+   "messages": [
     {
-      "player": "DJ Moore",
-      "number": 2,
-      "pos": "WR",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 30",
-      "messages": [
-        {
-          "day": "Dec 25",
-          "text": "Caught a 46-yard touchdown from Josh Allen with 1:30 left to put Buffalo up 24-20 at Denver.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 28",
-          "text": "Brady said the knee injury \"didn't look good\" on replay but the news since has been good; the staff will see how he looks at Wednesday's practice.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
-        },
-        {
-          "day": "Dec 28",
-          "text": "Has more receiving yards in the final two minutes of regulation or overtime than any player since 2018 (604 yards on 31 catches).",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
-        },
-        {
-          "day": "Dec 30",
-          "text": "Did not practice Wednesday with a knee injury; no game designation yet.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
-        }
-      ],
-      "bottomLine": "Missed Wednesday's practice; his Miami status depends on the rest of the week."
+     "day": "Dec 28",
+     "text": "Brady said the knee injury \"didn't look good\" on replay but the news since has been good; the staff will see how he looks at Wednesday's practice.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
     },
     {
-      "player": "Josh Allen",
-      "number": 17,
-      "pos": "QB",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 25",
-      "messages": [
-        {
-          "day": "Dec 25",
-          "text": "Went 26-of-39 for 291 yards and three touchdowns in the 24-20 win at Denver.",
-          "source": "FOX Sports",
-          "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
-        },
-        {
-          "day": "Dec 25",
-          "text": "Extended a streak of four straight seasons with 25+ passing touchdowns and 12+ rushing touchdowns, which the team says no other player has done.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
-        }
-      ],
-      "bottomLine": "Led a fourth-quarter comeback to keep Buffalo at 13-2."
+     "day": "Dec 28",
+     "text": "Has more receiving yards in the final two minutes of regulation or overtime than any player since 2018 (604 yards on 31 catches).",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
     },
     {
-      "player": "Khalil Shakir",
-      "number": 10,
-      "pos": "WR",
-      "status": "active",
-      "designation": null,
-      "updated": "Dec 30",
-      "messages": [
-        {
-          "day": "Dec 25",
-          "text": "Led Buffalo with seven catches for 103 yards and a touchdown, including the 7-yard score that tied the game at 17.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 30",
-          "text": "Has his first pair of back-to-back 100-yard receiving games, against Chicago and Denver.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17"
-        }
-      ],
-      "bottomLine": "Allen's most reliable target in the comeback."
+     "day": "Dec 30",
+     "text": "Did not practice Wednesday with a knee injury; no game designation yet.",
+     "source": "SI.com",
+     "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
     },
     {
-      "player": "Dalton Kincaid",
-      "number": 86,
-      "pos": "TE",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 30",
-      "messages": [
-        {
-          "day": "Dec 28",
-          "text": "Had a hip injury at the end of the Denver game; Brady reported good news on him.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
-        },
-        {
-          "day": "Dec 28",
-          "text": "Brady said the staff will see how he looks at Wednesday's practice.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
-        },
-        {
-          "day": "Dec 30",
-          "text": "Limited in Wednesday's practice with a hip injury; no game designation.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
-        }
-      ],
-      "bottomLine": "Hip looks like a day-to-day issue; watch the practice reports."
-    },
-    {
-      "player": "Terrel Bernard",
-      "number": 8,
-      "pos": "LB",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 30",
-      "messages": [
-        {
-          "day": "Dec 25",
-          "text": "Forced a late fumble that Amani Hooker recovered to seal the win at Denver.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
-        },
-        {
-          "day": "Dec 30",
-          "text": "Limited Wednesday with a chest injury; no game designation.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
-        }
-      ],
-      "bottomLine": "His forced fumble ended Denver's last chance."
-    },
-    {
-      "player": "Landon Jackson",
-      "number": 94,
-      "pos": "DE",
-      "status": "questionable",
-      "designation": "Questionable",
-      "updated": "Dec 30",
-      "messages": [
-        {
-          "day": "Dec 19",
-          "text": "Shaken up on the opening drive vs. Chicago and downgraded to out with a concussion.",
-          "source": "BuffaloBills.com",
-          "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
-        },
-        {
-          "day": "Dec 22",
-          "text": "Did not practice Tuesday while in the concussion protocol; unlikely to play on the short week.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
-        },
-        {
-          "day": "Dec 30",
-          "text": "Full participation Wednesday (concussion); no game designation listed.",
-          "source": "SI.com",
-          "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
-        }
-      ],
-      "bottomLine": "Back at full practice after the concussion."
+     "day": "Jan 1",
+     "text": "Ruled out for Sunday's game at Miami with a knee injury.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027"
     }
-  ],
-  "sources": [
+   ],
+   "bottomLine": "Out at Miami; Shakir and the rest of the receivers take on more work."
+  },
+  {
+   "player": "Dalton Kincaid",
+   "number": 86,
+   "pos": "TE",
+   "status": "questionable",
+   "designation": "Questionable",
+   "updated": "Jan 1",
+   "messages": [
     {
-      "label": "BuffaloBills.com: Allen AFC Offensive Player of the Week",
-      "note": "Dec. 16 (headline on team news page)",
-      "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
+     "day": "Dec 28",
+     "text": "Had a hip injury at the end of the Denver game; Brady reported good news on him.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
     },
     {
-      "label": "BuffaloBills.com: Bills injury report vs. Bears (Week 15)",
-      "note": "Dec. 17",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
+     "day": "Dec 28",
+     "text": "Brady said the staff will see how he looks at Wednesday's practice.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
     },
     {
-      "label": "BuffaloBills.com: Bills inactives vs. Bears (Week 15)",
-      "note": "Dec. 19",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
+     "day": "Dec 30",
+     "text": "Limited in Wednesday's practice with a hip injury; no game designation.",
+     "source": "SI.com",
+     "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
     },
     {
-      "label": "BuffaloBills.com: Bills 34, Bears 28 recap",
-      "note": "Dec. 19",
-      "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
-    },
-    {
-      "label": "BuffaloBills.com: Injury update on Landon Jackson",
-      "note": "Dec. 19",
-      "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
-    },
-    {
-      "label": "BuffaloBills.com: Coaching notes (Rousseau, Brady, Denver)",
-      "note": "Dec. 20",
-      "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
-    },
-    {
-      "label": "SI.com: Bills Week 16 injury report",
-      "note": "Dec. 22",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
-    },
-    {
-      "label": "BuffaloBills.com: Bills 24, Broncos 20 recap",
-      "note": "Dec. 25",
-      "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
-    },
-    {
-      "label": "FOX Sports: Bills-Broncos box score",
-      "note": "Dec. 25",
-      "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
-    },
-    {
-      "label": "BuffaloBills.com: Bills notebook (Moore, Kincaid, No. 1 seed)",
-      "note": "Dec. 28",
-      "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
-    },
-    {
-      "label": "BuffaloBills.com: Top storylines, Bills vs. Dolphins (Week 17)",
-      "note": "Dec. 30",
-      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17"
-    },
-    {
-      "label": "SI.com: Bills stock report, Week 17",
-      "note": "Dec. 28",
-      "url": "https://www.si.com/nfl/bills/onsi/stock-report-week-17-bills-joe-brady-dj-moore-among-risers-as-pass-rush-crashes"
+     "day": "Jan 1",
+     "text": "Listed questionable for Sunday at Miami with a hip injury.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027"
     }
-  ]
+   ],
+   "bottomLine": "Questionable for Miami; Knox and Latu are both out at tight end."
+  },
+  {
+   "player": "Josh Allen",
+   "number": 17,
+   "pos": "QB",
+   "status": "active",
+   "designation": null,
+   "updated": "Dec 25",
+   "messages": [
+    {
+     "day": "Dec 25",
+     "text": "Went 26-of-39 for 291 yards and three touchdowns in the 24-20 win at Denver.",
+     "source": "FOX Sports",
+     "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
+    },
+    {
+     "day": "Dec 25",
+     "text": "Extended a streak of four straight seasons with 25+ passing touchdowns and 12+ rushing touchdowns, which the team says no other player has done.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+    }
+   ],
+   "bottomLine": "Led a fourth-quarter comeback to keep Buffalo at 13-2."
+  },
+  {
+   "player": "Khalil Shakir",
+   "number": 10,
+   "pos": "WR",
+   "status": "active",
+   "designation": null,
+   "updated": "Dec 30",
+   "messages": [
+    {
+     "day": "Dec 25",
+     "text": "Led Buffalo with seven catches for 103 yards and a touchdown, including the 7-yard score that tied the game at 17.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+    },
+    {
+     "day": "Dec 30",
+     "text": "Has his first pair of back-to-back 100-yard receiving games, against Chicago and Denver.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17"
+    }
+   ],
+   "bottomLine": "Allen's most reliable target in the comeback."
+  },
+  {
+   "player": "Landon Jackson",
+   "number": 94,
+   "pos": "DE",
+   "status": "questionable",
+   "designation": "Questionable",
+   "updated": "Jan 1",
+   "messages": [
+    {
+     "day": "Dec 19",
+     "text": "Shaken up on the opening drive vs. Chicago and downgraded to out with a concussion.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
+    },
+    {
+     "day": "Dec 22",
+     "text": "Did not practice Tuesday while in the concussion protocol; unlikely to play on the short week.",
+     "source": "SI.com",
+     "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+    },
+    {
+     "day": "Dec 30",
+     "text": "Full participation Wednesday (concussion); no game designation listed.",
+     "source": "SI.com",
+     "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions"
+    },
+    {
+     "day": "Jan 1",
+     "text": "Listed questionable for Sunday at Miami.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027"
+    }
+   ],
+   "bottomLine": "Questionable for Miami after returning to practice."
+  },
+  {
+   "player": "Terrel Bernard",
+   "number": 8,
+   "pos": "LB",
+   "status": "active",
+   "designation": null,
+   "updated": "Jan 1",
+   "messages": [
+    {
+     "day": "Dec 25",
+     "text": "Forced a late fumble that Amani Hooker recovered to seal the win at Denver.",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+    }
+   ],
+   "bottomLine": "His forced fumble ended Denver's last chance; he is not on the Week 17 game-status list."
+  }
+ ],
+ "sources": [
+  {
+   "label": "BuffaloBills.com: Allen AFC Offensive Player of the Week",
+   "note": "Dec. 16 (headline on team news page)",
+   "url": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
+  },
+  {
+   "label": "BuffaloBills.com: Bills injury report vs. Bears (Week 15)",
+   "note": "Dec. 17",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
+  },
+  {
+   "label": "BuffaloBills.com: Bills inactives vs. Bears (Week 15)",
+   "note": "Dec. 19",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
+  },
+  {
+   "label": "BuffaloBills.com: Bills 34, Bears 28 recap",
+   "note": "Dec. 19",
+   "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+  },
+  {
+   "label": "BuffaloBills.com: Injury update on Landon Jackson",
+   "note": "Dec. 19",
+   "url": "https://www.buffalobills.com/news/bills-issue-injury-update-on-landon-jackson"
+  },
+  {
+   "label": "BuffaloBills.com: Coaching notes (Rousseau, Brady, Denver)",
+   "note": "Dec. 20",
+   "url": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
+  },
+  {
+   "label": "SI.com: Bills Week 16 injury report",
+   "note": "Dec. 22",
+   "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-greg-rousseau-dl-availability-update-vs-broncos"
+  },
+  {
+   "label": "BuffaloBills.com: Bills 24, Broncos 20 recap",
+   "note": "Dec. 25",
+   "url": "https://www.buffalobills.com/news/bills-24-broncos-20-final-score-recap-highlights"
+  },
+  {
+   "label": "FOX Sports: Bills-Broncos box score",
+   "note": "Dec. 25",
+   "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
+  },
+  {
+   "label": "BuffaloBills.com: Bills notebook (Moore, Kincaid, No. 1 seed)",
+   "note": "Dec. 28",
+   "url": "https://www.buffalobills.com/news/bills-notebook-a-crazy-dj-moore-stat-injury-updates-thoughts-on-potential-no-1-seed"
+  },
+  {
+   "label": "BuffaloBills.com: Top storylines, Bills vs. Dolphins (Week 17)",
+   "note": "Dec. 30",
+   "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-17"
+  },
+  {
+   "label": "SI.com: Bills stock report, Week 17",
+   "note": "Dec. 28",
+   "url": "https://www.si.com/nfl/bills/onsi/stock-report-week-17-bills-joe-brady-dj-moore-among-risers-as-pass-rush-crashes"
+  },
+  {
+   "label": "BuffaloBills.com: Bills Week 17 injury report at Dolphins",
+   "note": "Jan. 1",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027"
+  }
+ ]
 }

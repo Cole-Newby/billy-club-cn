@@ -1,173 +1,117 @@
 {
-  "updatedAt": "2026-12-31T14:12:00Z",
-  "notes": [
-    {
-      "name": "James Cook III",
-      "note": "DNP Thu., full Fri.; no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Illness"
-    },
-    {
-      "name": "O'Cyrus Torrence",
-      "note": "Participated in some capacity Wed. (level not specified) after walking boot postgame",
-      "source": "SI.com",
-      "url": "https://www.si.com/nfl/bills/onsi/week-14-positive-bills-injury-news-overshadowed-by-sacks-leader-practice-absence",
-      "asOf": "2026-12-09",
-      "injury": "Ankle"
-    },
-    {
-      "name": "Ed Oliver",
-      "note": "Veteran rest day Fri.; no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
-      "asOf": "2026-12-11"
-    },
-    {
-      "name": "Bradley Chubb",
-      "note": "Veteran rest day Fri. (limited); no game designation",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "name": "Christian Benford",
-      "note": "Limited Wed.-Fri.; missed Weeks 11 and 12. Questionable Sun",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Groin"
-    },
-    {
-      "name": "Joshua Palmer",
-      "note": "Placed on IR Nov. 9; won't practice this week (Brady, Dec. 2)",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Hamstring"
-    },
-    {
-      "name": "Ar'maj Reed-Adams",
-      "note": "Placed on IR Nov. 17",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Back"
-    },
-    {
-      "name": "Dorian Strong",
-      "note": "On reserve/NFI since September",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/team/injury-report/",
-      "asOf": "2026-12-04",
-      "injury": "Non-football injury"
-    },
-    {
-      "name": "Dee Alford",
-      "note": "Placed on injured reserve Tuesday with an arm injury that reportedly needs surgery; Te'Cory Couch promoted",
-      "source": "BuffaloBills.com",
-      "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
-      "asOf": "2026-12-16",
-      "injury": "Arm"
-    },
-    {
-      "name": "Greg Gaines",
-      "note": "Placed on IR; out for the rest of the regular season",
-      "source": "BuffaloBills.com injury report",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
-      "asOf": "2026-12-24",
-      "injury": "Ankle",
-      "status": "out",
-      "designation": "IR"
-    },
-    {
-      "name": "Terrel Bernard",
-      "note": "Limited Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Chest"
-    },
-    {
-      "name": "DeWayne Carter",
-      "note": "Limited Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Calf"
-    },
-    {
-      "name": "Zane Durant",
-      "note": "Full Wed.; on IR",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Neck"
-    },
-    {
-      "name": "Landon Jackson",
-      "note": "Full Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Concussion"
-    },
-    {
-      "name": "Dalton Kincaid",
-      "note": "Limited Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Hip"
-    },
-    {
-      "name": "Dawson Knox",
-      "note": "Did not practice Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Ankle, knee"
-    },
-    {
-      "name": "Keleki Latu",
-      "note": "Did not practice Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Thumb"
-    },
-    {
-      "name": "DJ Moore",
-      "note": "Did not practice Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Knee"
-    },
-    {
-      "name": "Greg Rousseau",
-      "note": "Limited Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Knee"
-    },
-    {
-      "name": "T.J. Sanders",
-      "note": "Full Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Shoulder"
-    },
-    {
-      "name": "Javon Solomon",
-      "note": "Limited Wed.; no game designation",
-      "source": "SI.com Week 17 injury report",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-17-bills-dolphins-dj-moore-dalton-kincaid-amongst-six-additions",
-      "asOf": "2026-12-30",
-      "injury": "Groin"
-    }
-  ]
+ "updatedAt": "2027-01-02T02:05:31Z",
+ "notes": [
+  {
+   "name": "DJ Moore",
+   "note": "Ruled out for Sunday at Miami",
+   "injury": "Knee",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Keleki Latu",
+   "note": "Ruled out for Sunday at Miami",
+   "injury": "Thumb",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Dawson Knox",
+   "note": "Ruled out for Sunday at Miami",
+   "injury": "Ankle/Knee",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Dalton Kincaid",
+   "note": "Questionable for Sunday at Miami",
+   "injury": "Hip",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "DeWayne Carter",
+   "note": "Questionable for Sunday at Miami",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Landon Jackson",
+   "note": "Questionable for Sunday at Miami",
+   "injury": "Concussion",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Javon Solomon",
+   "note": "Questionable for Sunday at Miami",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Zane Durant",
+   "note": "Listed questionable on the team's Week 17 report (ESPN shows IR)",
+   "status": "questionable",
+   "designation": "Questionable",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Greg Rousseau",
+   "note": "No designation; Brady said he \"will be good\" to play Sunday",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-week-17-injury-report-at-dolphins-2027",
+   "asOf": "2027-01-01"
+  },
+  {
+   "name": "Joshua Palmer",
+   "note": "Placed on IR Nov. 9; won't practice this week (Brady, Dec. 2)",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Hamstring"
+  },
+  {
+   "name": "Ar'maj Reed-Adams",
+   "note": "Placed on IR Nov. 17",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Back"
+  },
+  {
+   "name": "Dorian Strong",
+   "note": "On reserve/NFI since September",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/team/injury-report/",
+   "asOf": "2026-12-04",
+   "injury": "Non-football injury"
+  },
+  {
+   "name": "Dee Alford",
+   "note": "Placed on injured reserve Tuesday with an arm injury that reportedly needs surgery; Te'Cory Couch promoted",
+   "source": "BuffaloBills.com",
+   "url": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
+   "asOf": "2026-12-16",
+   "injury": "Arm"
+  },
+  {
+   "name": "Greg Gaines",
+   "note": "Placed on IR; out for the rest of the regular season",
+   "source": "BuffaloBills.com injury report",
+   "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+   "asOf": "2026-12-24",
+   "injury": "Ankle",
+   "status": "out",
+   "designation": "IR"
+  }
+ ]
 }

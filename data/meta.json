@@ -8,41 +8,41 @@
   "news": 36,
   "roster-notes": 120
  },
- "lastAttempt": "2027-01-01T14:06:09Z",
+ "lastAttempt": "2027-01-02T02:06:17Z",
  "sections": {
   "team": {
-   "updatedAt": "2027-01-01T14:05:39Z",
+   "updatedAt": "2027-01-02T02:05:31Z",
    "status": "fresh",
    "note": null
   },
   "roster": {
-   "updatedAt": "2027-01-01T14:05:39Z",
+   "updatedAt": "2027-01-02T02:05:31Z",
    "status": "fresh",
    "note": null
   },
   "standings": {
-   "updatedAt": "2027-01-01T14:05:39Z",
+   "updatedAt": "2027-01-02T02:05:31Z",
    "status": "fresh",
    "note": null
   },
   "odds": {
    "updatedAt": "2027-01-01T14:05:39Z",
    "status": "fresh",
-   "note": null
+   "note": "Not due on PM run; kept earlier odds"
   },
   "news": {
-   "updatedAt": "2026-12-31T14:12:00Z",
+   "updatedAt": "2027-01-02T02:05:31Z",
    "status": "fresh",
-   "note": "No new verified news found; kept Dec 30 threads"
+   "note": null
   },
   "roster-notes": {
-   "updatedAt": "2026-12-31T14:12:00Z",
+   "updatedAt": "2027-01-02T02:05:31Z",
    "status": "fresh",
-   "note": "No newer official injury report found; kept notes"
+   "note": null
   }
  },
- "lastSuccess": "2027-01-01T14:06:09Z",
+ "lastSuccess": "2027-01-02T02:06:17Z",
  "lastResult": "ok",
- "lastMessage": "Odds refreshed (Lindy's 98% No.1 seed); ESPN data updated",
+ "lastMessage": "Week 17 injury report (Moore out; Kincaid, Jackson questionable) and news; odds unchanged",
  "date": "2027-01-01"
 }
